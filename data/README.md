@@ -14,7 +14,6 @@ Pipeline manifests and per-run metadata. Paths are defined in `mfg/common/paths.
 | `filled_metadata.csv` | The metadata hand-off of 2026-11-12, one row per run: the sample type with its basis and the record or DOI it rests on (D60); BioSample fields, filled depth and temperature, and satellite values. Its columns already in `joined_metadata.csv` were dropped (D72), so the figures join the two on `run_accession`. Read by `figures/metadata_summary.sh` and the tests | outside this repository; its code is not here yet |
 | `sample_type_inclusion.csv` | One row per sample type: its run count and `include` (yes/no). These set the manifest's sample types (D61) and `analysis_include` in `joined_metadata.csv` (D60) | by hand; the tests check the run counts |
 | `joined_metadata_README.md` | What each column of `joined_metadata.csv` means and how it was calculated, in column order | by hand; `tests/test_metadata.py` checks it against the CSV header |
-| `NOTES.md` | Observations about the data worth keeping, with the date and the files they rest on | by hand |
 
 ## Excluded runs
 
