@@ -12,20 +12,17 @@ RESULTS = ROOT / "results"
 ALL_ASSEMBLIES = DATA / "contigs.txt"
 # The pipeline's manifest: a fixed list of 50 small or medium runs of the included sample types (D73, D75).
 MANIFEST = DATA / "contigs_included.txt"
-# ENA coordinates, dates and sequencing metadata per run (setup/fetch_sample_metadata.sh; v1 results/srr_corr.csv).
+# ENA coordinates, dates and sequencing metadata per run (fetched once from the ENA Portal API, D76).
 SAMPLE_METADATA = DATA / "sample_metadata.csv"
-# Curated per-run metadata (environment, material, continent) from R; joined to SAMPLE_METADATA by mfg.metadata.join.
-CLEANED_METADATA = DATA / "cleaned_metadata.RDS"
+# The curated R metadata joined to SAMPLE_METADATA, with basins, assembly statistics and sample types (data/README.md).
 JOINED_METADATA = DATA / "joined_metadata.csv"
-# Each run's ocean region and basin from its ENA coordinates, as the site map draws them (D50); read by the join.
+# Each run's ocean region and basin from its ENA coordinates, as the site map draws them (D50).
 RUN_BASINS = RESULTS / "site_map" / "run_basins.csv"
-# Contigs, assembled bp, mapped reads and SPAdes read pairs per run (mfg.metadata.assembly_stats, D59); read by the join.
-ASSEMBLY_STATS = RESULTS / "assembly_stats" / "assembly_stats.tsv"
 # The metadata hand-off of 2026-11-12: each run's sample type with the record or paper it rests on (D60), plus the
 # filled BioSample and satellite fields; its columns copied from JOINED_METADATA were dropped (D72).
 FILLED_METADATA = DATA / "filled_metadata.csv"
-# Which sample types stay in the analysis: the user edits its include column (yes/no); the join, the tests and the
-# metadata summary read it (D60, D61).
+# Which sample types stay in the analysis: the user edits its include column (yes/no); the tests and the metadata
+# summary read it (D60, D61).
 SAMPLE_TYPE_INCLUSION = DATA / "sample_type_inclusion.csv"
 ## === END: Directories === ##
 

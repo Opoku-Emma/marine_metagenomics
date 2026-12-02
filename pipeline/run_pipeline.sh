@@ -15,14 +15,6 @@ for stage in $STAGES; do
 done
 ## === END: Stages === ##
 
-## === START: Manifest === ##
-# Without MANIFEST, rewrite data/contigs_included.txt (stage.sh's default) from data/sample_type_inclusion.csv (D61).
-if [[ -z "${MANIFEST:-}" ]]; then
-    source pipeline/lib/stage.sh
-    project_python mfg.metadata.manifest
-fi
-## === END: Manifest === ##
-
 ## === START: Run === ##
 # Stages run in ORDER, whatever order STAGES lists them in.
 for stage in $ORDER; do

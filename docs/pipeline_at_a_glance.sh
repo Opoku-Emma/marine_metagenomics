@@ -3,8 +3,8 @@
 # A reading aid, not the pipeline: pipeline/NN_*.sh run these for every assembly of a manifest; config/ holds the values.
 
 # Not meant to be run as is. Each step needs its own pixi environment (envs/<tool>/). The heavy steps need ~160-450 GB
-# of memory (README, Hardware): 03, 04 and 06 load the 86 GB UniProtKB, 05 holds eggNOG in memory. Values copied
-# from config/ on 2026-10-19; if they differ, config/ wins.
+# of memory: 03, 04 and 06 load the 86 GB UniProtKB, 05 holds eggNOG in memory. Values copied from config/ on
+# 2026-10-19; if they differ, config/ wins.
 
 ## --- Which samples run (D61, D75) --- ##
 # data/contigs_included.txt, a fixed list of 50 runs of the included sample types, is the manifest every stage reads;

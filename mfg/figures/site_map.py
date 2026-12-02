@@ -177,7 +177,7 @@ def main() -> None:
         return
     located["region"] = [assign_region(la, lo) for la, lo in zip(located.lat, located.lon)]
     located["basin"] = [basin(la, lo) for la, lo in zip(located.lat, located.lon)]
-    # Every run, so the join can tell "no coordinates" (empty basin) from a stale table (missing run).
+    # Every run, so a run without coordinates (empty basin) stays apart from a run missing from the table.
     groups = df[["run_accession", "lat", "lon"]].merge(located[["run_accession", "region", "basin"]],
                                                        on="run_accession", how="left", validate="one_to_one")
     RUN_BASINS.parent.mkdir(parents=True, exist_ok=True)

@@ -21,7 +21,7 @@ I start from one metaSPAdes assembly per SRA run (run IDs in `data/contigs.txt`)
 | 05 | Annotates the function of each protein | eggNOG-mapper, dbCAN, MEROPS |
 | 06\* | Reviews the evidence behind each fungal call and draws the taxonomy trees | MMseqs2, ggtree |
 
-\* These run only when you ask for them by name (step 7). A plain run does 01 to 05.
+* These run only when you ask for them by name (step 7). A plain run does 01 to 05.
 
 If you want to see the exact tool call behind each stage on a single sample, read
 [docs/pipeline_at_a_glance.sh](docs/pipeline_at_a_glance.sh). Every parameter lives in `config/`.
@@ -40,15 +40,8 @@ pre-built databases and the installed environments, which are too large to go in
 
 ```bash
 cd /sciclone/scr10/eopoku/PhD/projects/marine_metagenomics_v1
-mkdir -p logs/slurm          # every job writes its log here; Slurm cannot start a job's log without this folder
 ```
 
-Everything that computes runs as a Slurm job on the `gz` partition, because the login nodes are not for computing.
-Each script you submit, the pipeline's `slurm/run_pipeline.sbatch` and the `figures/` and `setup/` scripts, carries
-its own CPU, memory and time request in its `#SBATCH` lines. Submit from this folder: `sbatch <script>` prints a
-job ID, and the job writes `logs/slurm/<script name>_<jobid>.out` and `.err`.
-
-The code alone is also on GitHub ([Opoku-Emma/marine_metagenomics](https://github.com/Opoku-Emma/marine_metagenomics)), but a fresh clone has no data, so it cannot run as is.
 
 ## Step 2. Install pixi and the tool environments
 
@@ -137,8 +130,7 @@ You can skip this whole section if you only want the default run.
 
 ## Step 4. Check the assemblies
 
-The assemblies are already in place: `assemblies` points to the folder that holds them, one folder per run with a
-gzipped FASTA inside, `assemblies/<run>/<run>_contigs.fasta.gz`. To check:
+The assemblies are already in place: `assemblies` points to the folder that holds them. To check:
 
 ```bash
 ls assemblies/SRR6344684/                      # SRR6344684_contigs.fasta.gz, plus its coverage table and SPAdes log
@@ -150,9 +142,8 @@ Start with three small assemblies. They are the ones I used to check the code, a
 case: it has no contig of 5 kb or longer, so there is nothing to classify. The pipeline records that in a
 `status.tsv` file and moves on; it is not an error.
 
-The login nodes are not for computing, so every run goes through Slurm. `slurm/run_pipeline.sbatch` asks for one
-node on the `gz` partition with 32 CPUs and 500 GB of memory, which is enough for MetaEuk (see
-[Hardware](#hardware)), for up to 48 hours, and runs `pipeline/run_pipeline.sh` on it. Submit it from this folder:
+`slurm/run_pipeline.sbatch` asks for one node on the `gz` partition with 32 CPUs and 500 GB of memory, which is
+enough for MetaEuk, for up to 48 hours, and runs `pipeline/run_pipeline.sh` on it. Submit it from this folder:
 
 ```bash
 head -n 3 data/test_contigs.txt > my_test_runs.txt
@@ -164,15 +155,9 @@ squeue -u $USER                                # is the job queued (PD) or runni
 
 `MANIFEST` is the list of runs to process; the job sees it because `sbatch` passes your settings on to the job.
 `sbatch` prints a job ID. The progress goes to `logs/slurm/mfg_pipeline_<jobid>.out` and errors to the matching
-`.err`, which is the first place to look if something fails. To follow it while it runs:
+`.err`, which is the first place to look if something fails. 
 
-```bash
-tail -f logs/slurm/mfg_pipeline_<jobid>.out    # Ctrl-C stops watching, not the job
-```
-
-All stages on these three assemblies took me a couple of hours on a 16-core node; most of that is loading UniProtKB,
-once per assembly per stage. When the job finishes you should have `output/01_inventory/`, `output/02_eukrep/`, ...
-with one folder per run inside.
+ When the job finishes you should have `output/01_inventory/`, `output/02_eukrep/`, with one folder per run inside.
 
 ## Step 6. The main run
 
@@ -182,9 +167,7 @@ MANIFEST=data/contigs_included.txt sbatch slurm/run_pipeline.sbatch
 
 `data/contigs_included.txt` is a fixed list of the **50 runs** in my main run, one run ID per line. I chose them from
 the sample types I include in the analysis (`include = yes` in `data/sample_type_inclusion.csv`: seawater and the
-unreviewed runs), among the smaller two thirds of those assemblies by size. The list never changes, so you process
-exactly the runs I did. It is also what the pipeline uses when `MANIFEST` is not set, but I name it here so it is
-clear which runs go in.
+unreviewed runs), among the smaller two thirds of those assemblies by size.
 
 To run every assembly in the dataset, including the sample types I leave out, use the full list:
 
@@ -287,38 +270,6 @@ taxonomy calls can differ from mine.
 **Anything else.** Start from the job's log, `logs/slurm/mfg_pipeline_<jobid>.out`, and its `.err`. It names the
 stage and run that failed, and the tool's own error is printed just above.
 
-## Hardware
-
-Threads and memory each stage used, or peaked at, on my full run with the settings in `config/`. The UniProtKB
-stages load the whole database for every assembly (~7 min), so their memory does not depend on the assembly's size.
-
-| Stage | Threads | Memory | Notes |
-|---|---|---|---|
-| 01, 02 | 1 | < 16 GB | seconds to minutes per assembly |
-| 03 MetaEuk | 32 | ~450 GB | `METAEUK_SPLIT_MEMORY_LIMIT=380G` |
-| 04, 06 MMseqs2 vs UniProtKB | 16 | ~190 GB | |
-| 04b EUKulele | 16 | ~50 GB | |
-| 04c, 04d | 16 | ~270 GB, ~180 GB | |
-| 05 eggNOG-mapper | 32 | ~160 GB | eggNOG held in memory (~45 GB) |
-
-Disk: UniProtKB ~90 GB (several hundred GB while building), eggNOG ~48 GB.
-
-## Rebuilding the run metadata (optional)
-
-The metadata tables in `data/` are already in the repository, and the pipeline does not need you to rebuild them.
-If you want to, run these three in this order (the join stops if a table is missing a run).
-`--dependency=afterok:<jobid>` holds a job until the one before it has finished without error:
-
-```bash
-ena_job=$(sbatch --parsable setup/fetch_sample_metadata.sh)               # dates, coordinates, sequencing details from ENA
-map_job=$(sbatch --parsable --dependency=afterok:$ena_job figures/site_map.sh)   # assigns each run to an ocean basin
-sbatch --dependency=afterok:$map_job setup/assembly_stats.sh              # assembly size and mapped reads, then the join
-```
-
-`setup/assembly_stats.sh` also reads each run's `<run>_coverage.tsv.gz` and `<run>_spades.log.gz`, next to its
-contigs. What each column of the joined table means is in [data/joined_metadata_README.md](data/joined_metadata_README.md),
-and what every file in `data/` is, in [data/README.md](data/README.md).
-
 ## Inputs and manifests
 
 | File | What it lists |
@@ -343,5 +294,3 @@ docs/       pipeline_at_a_glance.sh: each stage's tool call on one sample
 results/    figures (SVG + PDF) and summary tables from my run
 ```
 
-Versions, databases and parameters are described in [METHODS.md](METHODS.md), and the reason behind each method
-and threshold in [DECISIONS.md](DECISIONS.md) (the D-numbers you will see in code comments and config).

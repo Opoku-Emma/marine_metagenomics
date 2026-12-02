@@ -35,7 +35,8 @@ FILL = {
 
 # Canvas and the one column, in inches: the eukaryote path only (D65; simplified figure, user 2026-10-22: no question
 # margin, reference, retained or check boxes).
-WIDTH_IN, HEIGHT_IN = 4.9, 11.3
+# The top ends just above the output block (machine learning step dropped, user 2026-12-02).
+WIDTH_IN, HEIGHT_IN = 4.9, 10.4
 EUK_X, EUK_W = 2.45, 3.85
 # Bottoms of the stacked rows, one pitch apart.
 ROW_H, ROW_PITCH, FIRST_ROW = 0.87, 1.3, 4.22
@@ -146,7 +147,7 @@ def main() -> None:
     # predict detail: "homology-guided, intron-aware (MetaEuk)"
     arrow(ax, top(eukaryotic), bottom(predict))
 
-    # Every predicted protein is annotated (D41, D47), so the fungal set carries its function into the ML data.
+    # Every predicted protein is annotated (D41, D47), so the fungal set carries its function.
     annotate = block(ax, EUK_X, ROWS["annotate"], EUK_W, ROW_H, "Protein annotation",
                      "every predicted protein: KEGG, GO, COG, Pfam (eggNOG-mapper),\n"
                      "CAZymes (dbCAN), peptidases (MEROPS)", FILL["annotate"])
@@ -163,12 +164,6 @@ def main() -> None:
 
     output = block(ax, EUK_X, ROWS["output"], EUK_W, 0.72, "Curated fungal protein set", None, FILL["output"])
     arrow(ax, top(triage), bottom(output))
-    ml_y = top(output)[1] + 0.2
-    ax.text(EUK_X, ml_y + 0.68, "Machine learning", ha="center", va="center", fontsize=9.5, fontweight="bold",
-            color=INK)
-    ax.text(EUK_X, ml_y + 0.06, "protein sequences &\nfunctional annotations", ha="center",
-            va="bottom", fontsize=7.2, color=INK_SECONDARY, linespacing=1.3)
-    arrow(ax, top(output), (EUK_X, ml_y))
 
     save(fig, OUT_DIR / "pipeline_overview")
     print(f"Wrote {OUT_DIR}/pipeline_overview.svg and .pdf")

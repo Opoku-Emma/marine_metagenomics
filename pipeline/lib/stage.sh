@@ -7,7 +7,7 @@
 source config/environments.sh
 source config/pipeline.sh
 source config/resources.sh
-# Included sample types by default (mfg.metadata.manifest, D61); data/contigs.txt lists every assembly.
+# The fixed 50-run list by default (D75); data/contigs.txt lists every assembly.
 MANIFEST="${MANIFEST:-data/contigs_included.txt}"
 THREADS="${THREADS:-$DEFAULT_THREADS}"
 ## === END: Settings === ##
