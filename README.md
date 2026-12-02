@@ -141,9 +141,7 @@ ls assemblies/SRR6344684/                      # SRR6344684_contigs.fasta.gz, pl
 Start with three small assemblies. They are the ones I used to check the code, and the second one is a useful edge
 case: it has no contig of 5 kb or longer, so there is nothing to classify. The pipeline records that in a
 `status.tsv` file and moves on; it is not an error.
-
-`slurm/run_pipeline.sbatch` asks for one node on the `gz` partition with 32 CPUs and 500 GB of memory, which is
-enough for MetaEuk, for up to 48 hours, and runs `pipeline/run_pipeline.sh` on it. Submit it from this folder:
+Submit it from this folder:
 
 ```bash
 head -n 3 data/test_contigs.txt > my_test_runs.txt
@@ -154,9 +152,6 @@ squeue -u $USER                                # is the job queued (PD) or runni
 ```
 
 `MANIFEST` is the list of runs to process; the job sees it because `sbatch` passes your settings on to the job.
-`sbatch` prints a job ID. The progress goes to `logs/slurm/mfg_pipeline_<jobid>.out` and errors to the matching
-`.err`, which is the first place to look if something fails. 
-
  When the job finishes you should have `output/01_inventory/`, `output/02_eukrep/`, with one folder per run inside.
 
 ## Step 6. The main run
@@ -180,17 +175,6 @@ A few things to know about how it runs:
 - Stages run in order, each over every run in the manifest, and the pipeline stops at the first error.
 - A stage rewrites its outputs every time it runs. There is no resume: if you change something, rerun that stage
   and the ones after it.
-- The job uses as many threads per tool call as it has CPUs (32). For a different number, ask Slurm for it:
-  `sbatch --cpus-per-task=16 slurm/run_pipeline.sbatch`.
-- The job's time limit is 48 hours, an estimate: I have not timed the 50-run main run yet. Gulf allows at most
-  72 hours. If a job stops at its limit, resubmit with the stages it did not finish and the longest limit (an option
-  given to `sbatch` overrides the one in the script):
-
-  ```bash
-  STAGES="04 05" sbatch --time=72:00:00 slurm/run_pipeline.sbatch
-  ```
-
-On another Slurm cluster, change `--partition` in `slurm/run_pipeline.sbatch`, its only line specific to Sciclone.
 
 ## Step 7. Run only some stages
 
@@ -239,8 +223,6 @@ Every stage also leaves a `run_parameters.tsv` with the settings and database ve
 to process (no contig of 5 kb or longer, or no contig EukRep calls eukaryotic) gets empty outputs and a
 `status.tsv` that says why. Summary tables across runs go to `results/`.
 
-`results/` in this repository already holds the tables and figures from my run, so you can compare yours with them.
-Tools such as MetaEuk and MMseqs2 write rows in thread order, so sort the rows before comparing two tables.
 
 ## When something goes wrong
 
@@ -264,11 +246,6 @@ METAEUK_SPLIT_MEMORY_LIMIT="380G"     # e.g. "150G"
 MMSEQS_SPLIT_MEMORY_LIMIT="380G"      # e.g. "150G"
 ```
 
-The number of pieces slightly changes which hits survive MMseqs2's first filtering step, so a small share of
-taxonomy calls can differ from mine.
-
-**Anything else.** Start from the job's log, `logs/slurm/mfg_pipeline_<jobid>.out`, and its `.err`. It names the
-stage and run that failed, and the tool's own error is printed just above.
 
 ## Inputs and manifests
 
