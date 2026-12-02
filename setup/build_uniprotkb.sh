@@ -1,7 +1,16 @@
 #!/usr/bin/env bash
+#SBATCH --job-name=build_uniprotkb
+#SBATCH --partition=gz
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=16
+#SBATCH --mem=128G
+#SBATCH --time=72:00:00
+#SBATCH --output=logs/slurm/%x_%j.out
+#SBATCH --error=logs/slurm/%x_%j.err
 
 # Builds the shared UniProtKB (Swiss-Prot + TrEMBL) MMseqs2 database with taxonomy for 03, 04 and 06, pinned to
-# UNIPROT_RELEASE (D26), and fetches the NCBI taxdump the review reads. Usage: bash setup/build_uniprotkb.sh
+# UNIPROT_RELEASE (D26), and fetches the NCBI taxdump the review reads. Usage: sbatch setup/build_uniprotkb.sh
 set -euo pipefail
 source pipeline/lib/stage.sh
 source config/databases.sh

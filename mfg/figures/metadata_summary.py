@@ -29,6 +29,8 @@ from mfg.common.plotting import (
 )
 
 ## === START: Constants === ##
+JOINED_COLUMNS = ["run_accession", "bio_project", "sample_accession", "lat", "lon", "collection_date", "basin",
+                  "assembly_bp", "mapped_fraction_raw"]
 TYPE_LABELS = {"seawater_metagenome": "Confirmed seawater", "unreviewed": "Unreviewed", "estuarine_water": "Estuarine"}
 EXCLUDED = "Not included"
 # The satellite reads about 2 C warm for deeper samples, so it stands in for in-situ temperature only down to here.
@@ -50,8 +52,9 @@ VARIABLES = {
 def load_runs(filled: Path, joined: Path, inclusion: Path) -> pd.DataFrame:
     """One row per run: the filled metadata with assembly size, inclusion, depth class and usable temperature."""
     runs = pd.read_csv(filled, low_memory=False)
-    assembly = pd.read_csv(joined, usecols=["run_accession", "assembly_bp", "mapped_fraction_raw"], low_memory=False)
-    runs = runs.merge(assembly, on="run_accession", how="left", validate="one_to_one")
+    # The filled metadata keeps only its own columns (D72); the ENA and basin fields come from the joined table.
+    shared = pd.read_csv(joined, usecols=JOINED_COLUMNS, low_memory=False)
+    runs = runs.merge(shared, on="run_accession", how="left", validate="one_to_one")
     included = pd.read_csv(inclusion).set_index("sample_type")["include"].eq("yes")
     runs["included"] = runs["sample_type"].map(included)
     runs["type_label"] = runs["sample_type"].map(TYPE_LABELS).where(runs["included"], EXCLUDED)

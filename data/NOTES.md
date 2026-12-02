@@ -59,4 +59,5 @@ No run has been filtered out on these grounds.
 
 - No quality filter is applied. Among the 1,592 confirmed seawater runs alone, 7 have no usable FASTA, 32 are
   amplified libraries, 17 have under 1 million read pairs and 31 are extra runs of a sample already represented.
-- `ml_include` in `sample_context/sample_context.tsv` (D46) is a different, older rule and disagrees on 327 runs.
+- `ml_include` in the former `sample_context/sample_context.tsv` (D46, retired in D71) was a different, older rule
+  and disagreed on 327 runs.

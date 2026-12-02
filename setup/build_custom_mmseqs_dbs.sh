@@ -1,7 +1,16 @@
 #!/usr/bin/env bash
+#SBATCH --job-name=build_custom_mmseqs_dbs
+#SBATCH --partition=gz
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=16
+#SBATCH --mem=128G
+#SBATCH --time=48:00:00
+#SBATCH --output=logs/slurm/%x_%j.out
+#SBATCH --error=logs/slurm/%x_%j.err
 
 # Builds two MMseqs2 taxonomy databases from fungi_mast_mmetsp with the reviewed source taxids: custom alone (04d) and
-# UniProtKB + custom (04c) (D57). Usage: bash setup/build_custom_mmseqs_dbs.sh; test: SUBSET=1000 bash setup/build_custom_mmseqs_dbs.sh
+# UniProtKB + custom (04c) (D57). Usage: sbatch setup/build_custom_mmseqs_dbs.sh; test: SUBSET=1000 sbatch setup/build_custom_mmseqs_dbs.sh
 set -euo pipefail
 source pipeline/lib/stage.sh
 source config/databases.sh

@@ -17,12 +17,16 @@ def assign_region(lat: float, lon: float) -> str:
         return "Arctic Ocean"
     if lat <= -60:
         return "Southern Ocean"
+    # Mediterranean and Black Sea.
     if 30 <= lat <= 47 and -6 <= lon <= 42:
         return "Mediterranean & Black Sea"
+    # Red Sea, Persian Gulf and Arabian Sea.
     if 12 <= lat <= 31 and 32 <= lon <= 60:
         return "Indian Ocean"
+    # The main basin, from Africa to Sumatra.
     if -60 < lat < 30 and 20 <= lon < 100:
         return "Indian Ocean"
+    # South of the Indonesian arc: the seas off Australia's north, west and south coasts, to Tasmania.
     if lat < -8 and 100 <= lon <= 146:
         return "Indian Ocean"
 

@@ -3,8 +3,9 @@
 ## === START: EUKulele run === ##
 # -m: metatranscriptome mode, which takes protein FASTA as is (no TransDecoder, no binning).
 EUKULELE_MODE="mets"
+# --alignment_choice: DIAMOND blastp -e 1e-5 -k 100 -b3.0 (fixed inside EUKulele).
 EUKULELE_ALIGNER="diamond"
-# --filter_metric: EUKulele's default; DIAMOND blastp -e 1e-5 -k 100 -b3.0 (fixed inside EUKulele).
+# --filter_metric: EUKulele's default.
 EUKULELE_FILTER_METRIC="evalue"
 # --consensus_cutoff: EUKulele's default share of hits that must agree at a level.
 EUKULELE_CONSENSUS_CUTOFF=0.75

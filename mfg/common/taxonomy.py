@@ -1,8 +1,6 @@
-"""NCBI taxdump names, ranks and lineages, the protein groups every stage reports (Eukaryotes, Bacteria, ...; D62)
-and the fungal flag.
+"""NCBI taxdump names, ranks and lineages, the protein groups every stage reports (D62) and the fungal flag.
 MMseqs2 lineages arrive as "131567;2759;..." taxid strings (MMSEQS_TAX_LINEAGE=2)."""
 
-from collections import Counter
 from pathlib import Path
 
 from mfg.common.settings import load
@@ -27,8 +25,6 @@ ROOT_ONLY = "Cellular organisms only"
 UNCLASSIFIED = "Unclassified"
 GROUPS = tuple(name for name, _ in GROUP_TAXA) + (ROOT_ONLY, UNCLASSIFIED)
 REVIEW_GROUPS = tuple(name for name, _ in REVIEW_GROUP_TAXA) + (ROOT_ONLY, UNCLASSIFIED)
-# Group names in per-assembly tables written before D62, mapped to today's when a summary reads them.
-MERGED_GROUP = {"Fungi": "Eukaryotes", "Other eukaryotes": "Eukaryotes"}
 ## === END: Taxa and groups === ##
 
 
@@ -122,19 +118,3 @@ class Taxonomy:
                 return t
         return None
 ## === END: NCBI taxdump === ##
-
-
-## === START: Contig call === ##
-def call_contig(lineages: list[set[int]], min_support: float, taxonomy: Taxonomy) -> tuple[int, float]:
-    """(taxid, support) for one contig from its classified proteins' lineage sets (CAT's majority rule)."""
-    counts = Counter()
-    for lineage in lineages:
-        counts.update(lineage)
-    n = len(lineages)
-    # Above 0.5 the supported taxa form one chain from the root, so the deepest is unambiguous.
-    supported = [t for t, c in counts.items() if c / n > min_support]
-    if not supported:
-        return 0, 0.0
-    deepest = max(supported, key=lambda t: len(taxonomy.lineage(t)))
-    return deepest, counts[deepest] / n
-## === END: Contig call === ##

@@ -1,7 +1,7 @@
-"""04b's tables: EUKulele's pooled estimated-taxonomy table as one row per protein with a fungal flag (pool), then
-one row per 03 protein per assembly, unhit proteins included, plus the fungal ID list (fill).
+"""04b's tables: EUKulele's estimated-taxonomy table as one row per protein with a fungal flag (table), then
+one row per 03 protein, unhit proteins included, plus the fungal ID list (fill).
 
-Usage: python -m mfg.eukulele.flag pool ESTIMATION POOLED_OUT
+Usage: python -m mfg.eukulele.flag table ESTIMATION OUT
        python -m mfg.eukulele.flag fill METAEUK_ROOT OUTPUT_ROOT ID [ID ...]
 """
 
@@ -45,7 +45,7 @@ def is_fungal(lineage: str, supergroup: str, divisions: frozenset[str]) -> bool:
 ## === END: Fungal rule === ##
 
 
-## === START: Pooled table === ##
+## === START: EUKulele table === ##
 def read_estimation(path: Path) -> pd.DataFrame:
     """EUKulele's estimated-taxonomy table as COLUMNS, one row per protein."""
     frame = pd.read_csv(path, sep="\t", dtype=str, keep_default_na=False).rename(columns=ESTIMATION_COLUMNS)
@@ -64,7 +64,7 @@ def table(estimation: Path, out: Path) -> None:
     tmp = out.with_name(out.name + ".tmp")
     frame.to_csv(tmp, sep="\t", index=False, header=False)
     os.replace(tmp, out)
-## === END: Pooled table === ##
+## === END: EUKulele table === ##
 
 
 ## === START: Per-assembly tables === ##

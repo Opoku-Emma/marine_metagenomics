@@ -14,7 +14,7 @@ MMSEQS_MIN_QUERY_COVERAGE=0.50
 MMSEQS_COVERAGE_MODE=2
 # --alignment-mode: the default (1) never computes coverage, so every protein comes out unclassified (D20).
 MMSEQS_ALIGNMENT_MODE=3
-# --split-memory-limit: a split-size target, not a reservation; changing it shifts hits between pools (D23).
+# --split-memory-limit: sets the split count, not a memory reservation; changing it shifts prefilter hits (D23).
 MMSEQS_SPLIT_MEMORY_LIMIT="380G"
 # convertalis --format-output of the hit tables; 06_review reads these columns by name.
 MMSEQS_HIT_COLUMNS="query,target,evalue,bits,fident,alnlen,qcov,tcov,taxid"

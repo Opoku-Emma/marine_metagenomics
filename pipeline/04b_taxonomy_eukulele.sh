@@ -5,7 +5,8 @@
 set -euo pipefail
 
 ## === START: Settings === ##
-# From config/databases.sh: EUKULELE_DB_DIR and the four file names inside it (EUKULELE_REF_FASTA ...).
+# From config/databases.sh: EUKULELE_DB_DIR, EUKULELE_REF_FASTA, EUKULELE_TAX_TABLE, EUKULELE_PROTEIN_MAP,
+# EUKULELE_DIAMOND_DB.
 source pipeline/lib/stage.sh
 source config/databases.sh
 source config/eukulele.sh
@@ -17,15 +18,16 @@ OUTPUT_ROOT="output/04_taxonomy/eukulele"
 ## === END: Parameters === ##
 
 ## === START: One assembly === ##
-# classify ID: <id>/eukulele/ with one row per 03 protein and the fungal IDs. EUKulele runs from inside its work
-# folder (it writes relative paths there), so every path it gets is absolute.
+# classify ASSEMBLY_ID: writes <id>/eukulele/ with one row per 03 protein and the fungal IDs. EUKulele runs from
+# inside its work folder (it writes relative paths there), so every path it gets is absolute.
 classify() {
     local assembly_id="$1" proteins="$INPUT_ROOT/$1/metaeuk/predicted_proteins.fasta"
     local out="$OUTPUT_ROOT/$1/eukulele" work="$WORK/$1" db_dir version
-    [[ -s "$proteins" ]] || { echo "[$assembly_id] No 03 proteins; skipping."; return 0; }
     rm -rf "$out"
+    [[ -s "$proteins" ]] || { echo "[$assembly_id] No 03 proteins; skipping."; return 0; }
     mkdir -p "$out" "$work/sample"
     db_dir="$(realpath "$EUKULELE_DB_DIR")"
+    # EUKulele reads every .faa in a sample folder and names its output after the file: link the proteins as <id>.faa.
     ln -s "$(realpath "$proteins")" "$work/sample/$assembly_id.faa"
     echo "[$assembly_id] EUKulele on $(grep -c '^>' "$proteins") proteins."
     (

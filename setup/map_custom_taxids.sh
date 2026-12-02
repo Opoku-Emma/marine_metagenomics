@@ -1,7 +1,16 @@
 #!/usr/bin/env bash
+#SBATCH --job-name=map_custom_taxids
+#SBATCH --partition=gz
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=16G
+#SBATCH --time=03:00:00
+#SBATCH --output=logs/slurm/%x_%j.out
+#SBATCH --error=logs/slurm/%x_%j.err
 
 # Maps every source of the custom protein database to an NCBI taxid for review before the MMseqs2 builds (D57):
-# header taxids and source counts by awk, then mfg.refdb.sources. Usage: bash setup/map_custom_taxids.sh
+# header taxids and source counts by awk, then mfg.refdb.sources. Usage: sbatch setup/map_custom_taxids.sh
 set -euo pipefail
 source pipeline/lib/stage.sh
 source config/databases.sh

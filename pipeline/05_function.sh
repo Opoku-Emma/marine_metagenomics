@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 
-# Functional annotation of 03's proteins: eggNOG-mapper orthology, dbCAN CAZymes, MEROPS peptidases (D41, D47), then
-# the summary tables over the manifest. Usage: [MANIFEST=...] [THREADS=N] bash pipeline/05_function.sh
+# Functional annotation of 03's proteins: eggNOG-mapper orthology, dbCAN CAZymes, MEROPS peptidases (D41, D47),
+# then the summary tables over the manifest.
+# Usage: [MANIFEST=...] [THREADS=N] bash pipeline/05_function.sh
 set -euo pipefail
 
 ## === START: Settings === ##
@@ -18,12 +19,13 @@ RESULTS_ROOT="results/05_function"
 ## === END: Parameters === ##
 
 ## === START: One assembly === ##
-# annotate ID: <id>/functional_annotation/ with the three tool tables and function_summary.tsv (one row per protein).
+# annotate ASSEMBLY_ID: writes <id>/functional_annotation/ with the three tool tables and function_summary.tsv
+# (one row per protein).
 annotate() {
     local assembly_id="$1" proteins="$INPUT_ROOT/$1/metaeuk/predicted_proteins.fasta"
     local out="$OUTPUT_ROOT/$1/functional_annotation" work="$WORK/$1"
-    [[ -s "$proteins" ]] || { echo "[$assembly_id] No 03 proteins; skipping."; return 0; }
     rm -rf "$out"
+    [[ -s "$proteins" ]] || { echo "[$assembly_id] No 03 proteins; skipping."; return 0; }
     mkdir -p "$out" "$work/chunks"
     echo "[$assembly_id] Annotating $(grep -c '^>' "$proteins") proteins."
     emapper.py -i "$proteins" --itype proteins -m "$EMAPPER_SEARCH_MODE" --sensmode "$EMAPPER_SENSMODE" \

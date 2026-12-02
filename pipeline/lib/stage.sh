@@ -2,7 +2,8 @@
 # activate_env, project_python, use_scratch, write_run_parameters, for_each_assembly. Reads only the configs below.
 
 ## === START: Settings === ##
-# environments.sh: PROJECT_PIXI_MANIFEST and the tool envs; pipeline.sh: input roots; resources.sh: DEFAULT_THREADS.
+# environments.sh: PROJECT_PIXI_MANIFEST and the tool envs; pipeline.sh: ASSEMBLY_ROOT, REPAIRED_ROOT;
+# resources.sh: DEFAULT_THREADS.
 source config/environments.sh
 source config/pipeline.sh
 source config/resources.sh
@@ -12,14 +13,15 @@ THREADS="${THREADS:-$DEFAULT_THREADS}"
 ## === END: Settings === ##
 
 ## === START: Environments === ##
-# activate_env MANIFEST: the tool's pixi env in this shell (-u breaks pixi's shell hook).
+# activate_env PIXI_MANIFEST: activates that pixi env in this shell (set -u paused: pixi's shell hook breaks under it).
 activate_env() {
     set +u
     eval "$(pixi shell-hook --manifest-path "$1")"
     set -u
 }
 
-# project_python MODULE ARGS...: python -m in the project env, in a subshell so the tool env stays active (~1-2 s).
+# project_python MODULE ARGS...: python -m in the project env, in a subshell so the tool env stays active
+# (activation costs ~1-2 s per call).
 project_python() {
     (
         activate_env "$PROJECT_PIXI_MANIFEST"

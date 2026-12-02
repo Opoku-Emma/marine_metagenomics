@@ -17,16 +17,16 @@ OUTPUT_ROOT="output/03_metaeuk"
 ## === END: Parameters === ##
 
 ## === START: One assembly === ##
-# predict ID: <id>/metaeuk/ (proteins, codons, genes, headers map, input_contigs.txt). Assemblies EukRep recorded as
-# unclassifiable get no folder; no eukaryotic contig is recorded in status.tsv with an empty protein FASTA.
+# predict ASSEMBLY_ID: writes <id>/metaeuk/ (proteins, codons, genes, headers map, input_contigs.txt). Assemblies
+# EukRep recorded as unclassifiable get no folder; no eukaryotic contig: status.tsv and an empty protein FASTA.
 predict() {
     local assembly_id="$1" eukrep="$INPUT_ROOT/$1/eukrep" out="$OUTPUT_ROOT/$1/metaeuk" route suffix name
-    [[ -s "$eukrep/status.tsv" ]] && { echo "[$assembly_id] Unclassifiable in 02; skipping."; return 0; }
     rm -rf "$out"
+    [[ -s "$eukrep/status.tsv" ]] && { echo "[$assembly_id] Unclassifiable in 02; skipping."; return 0; }
     mkdir -p "$out"
     cp "$eukrep/eukaryote_contig_headers.txt" "$out/input_contigs.txt"
     if [[ ! -s "$out/input_contigs.txt" ]]; then
-        # input_set column kept: the file's format is fixed (D44, D64).
+        # input_set is always eukrep since D65; the column stays because the file's format is fixed (D44, D64).
         printf 'assembly_id\tstatus\tinput_set\n%s\tno_input_contigs\teukrep\n' "$assembly_id" > "$out/status.tsv"
         : > "$out/predicted_proteins.fasta"
         echo "[$assembly_id] No eukaryotic contigs; recorded."
@@ -37,7 +37,7 @@ predict() {
     echo "[$assembly_id] MetaEuk on $(grep -c '^>' "$WORK/contigs.fasta") contigs."
     metaeuk easy-predict "$WORK/contigs.fasta" "$UNIPROTKB_DB" "$WORK/pred" "$WORK/tmp" -s "$METAEUK_SENSITIVITY" \
         --split-memory-limit "$METAEUK_SPLIT_MEMORY_LIMIT" --threads "$THREADS" --remove-tmp-files 1
-    # MetaEuk skips files when it predicts nothing; an empty file is that result.
+    # Give MetaEuk's pred.* files the fixed output names; it writes none when it predicts nothing, so write them empty.
     for route in "fas predicted_proteins.fasta" "codon.fas predicted_codons.fasta" "gff predicted_genes.gff" \
                  "headersMap.tsv headers_map.tsv"; do
         read -r suffix name <<< "$route"

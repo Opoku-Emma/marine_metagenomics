@@ -4,6 +4,7 @@ assemblies
 assemblies_repaired
 databases
 output/
+logs/
 # Environments and caches.
 .pixi/
 envs/*/.pixi

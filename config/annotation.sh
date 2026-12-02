@@ -9,7 +9,7 @@ EMAPPER_GO_EVIDENCE="non-electronic"
 # hmmsearch cut-offs as dbCAN sets them: E-value and share of the HMM covered.
 DBCAN_E_VALUE=1e-15
 DBCAN_MIN_HMM_COVERAGE=0.35
-# run_dbcan's overlap rule: of two hits on a protein sharing more than this share of either, the lower i-Evalue (D47).
+# run_dbcan's overlap rule: when two hits on a protein share more than this of either, keep the lower i-Evalue (D47).
 DBCAN_OVERLAP=0.5
 # Best DIAMOND hit under this E-value, as funannotate runs MEROPS.
 MEROPS_E_VALUE=1e-5

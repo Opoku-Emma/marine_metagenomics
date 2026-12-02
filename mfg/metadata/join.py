@@ -1,8 +1,8 @@
 """Join the curated R metadata (cleaned_metadata.RDS) to the ENA run metadata (sample_metadata.csv) on run and sample
-accession, plus each run's basin (D50), assembly statistics (D59) and sample type (D60); unmatched runs go to --excluded.
+accession, plus each run's basin (D50), assembly statistics (D59) and sample type (D60, from filled_metadata.csv).
 
 Usage: python -m mfg.metadata.join [--cleaned ...RDS] [--sample ...csv] [--basins ...csv] [--assembly ...tsv]
-       [--types ...tsv] [--inclusion ...csv] [--out ...]
+       [--types ...csv] [--inclusion ...csv] [--out ...]
 """
 
 from __future__ import annotations
@@ -19,6 +19,8 @@ from mfg.common import paths
 # cleaned_metadata.RDS names -> sample_metadata.csv names.
 KEY_RENAME = {"run": "run_accession", "bio_sample": "sample_accession"}
 KEYS = list(KEY_RENAME.values())
+# The curated coordinates, dropped where they equal ENA's (D72).
+CURATED_COORDINATES = {"latitude": "lat", "longitude": "lon"}
 ## === END: Keys === ##
 
 
@@ -45,6 +47,15 @@ def join_metadata(cleaned: pd.DataFrame, sample: pd.DataFrame) -> pd.DataFrame:
     if len(joined) != len(by_run):
         raise ValueError(f"joined {len(joined)} rows, expected {len(by_run)}")
     return joined
+
+
+def drop_curated_coordinates(joined: pd.DataFrame) -> pd.DataFrame:
+    """Drops the curated latitude and longitude; fails if they differ from ENA's, which would lose a value."""
+    for curated, ena in CURATED_COORDINATES.items():
+        same = (joined[curated] == joined[ena]) | (joined[curated].isna() & joined[ena].isna())
+        if not same.all():
+            raise ValueError(f"{(~same).sum()} runs have a curated {curated} other than ENA's {ena}; keep both")
+    return joined.drop(columns=list(CURATED_COORDINATES))
 
 
 def add_basins(joined: pd.DataFrame, basins: pd.DataFrame) -> pd.DataFrame:
@@ -100,27 +111,27 @@ def main() -> None:
     parser.add_argument("--sample", type=Path, default=paths.SAMPLE_METADATA)
     parser.add_argument("--basins", type=Path, default=paths.RUN_BASINS)
     parser.add_argument("--assembly", type=Path, default=paths.ASSEMBLY_STATS)
-    parser.add_argument("--types", type=Path, default=paths.SAMPLE_TYPES)
+    parser.add_argument("--types", type=Path, default=paths.FILLED_METADATA)
     parser.add_argument("--inclusion", type=Path, default=paths.SAMPLE_TYPE_INCLUSION)
     parser.add_argument("--out", type=Path, default=paths.JOINED_METADATA)
-    parser.add_argument("--excluded", type=Path, default=paths.EXCLUDED_METADATA)
     args = parser.parse_args()
 
     cleaned = read_cleaned(args.cleaned)
     sample = pd.read_csv(args.sample, dtype={"run_accession": str, "sample_accession": str})
-    joined = join_metadata(cleaned, sample)
+    joined = drop_curated_coordinates(join_metadata(cleaned, sample))
     joined = add_basins(joined, pd.read_csv(args.basins, dtype={"run_accession": str}))
     stats = pd.read_csv(args.assembly, sep="\t", dtype={"run_accession": str})
     joined = add_assembly_stats(joined, stats.astype(dict.fromkeys(stats.columns[1:], "Int64")))
-    joined = add_sample_types(joined, pd.read_csv(args.types, sep="\t", dtype=str), pd.read_csv(args.inclusion, dtype=str))
+    types = pd.read_csv(args.types, usecols=["run_accession", "sample_type"], dtype=str)
+    joined = add_sample_types(joined, types, pd.read_csv(args.inclusion, dtype=str))
     print(f"analysis_include: {int(joined['analysis_include'].sum())} of {len(joined)} runs")
-    excluded = cleaned[~cleaned["run_accession"].isin(joined["run_accession"])]
+    # The cleaned-only runs are outside the pipeline's input set (data/README.md, Excluded runs).
+    cleaned_only = (~cleaned["run_accession"].isin(joined["run_accession"])).sum()
     only_sample = len(set(sample["run_accession"]) - set(joined["run_accession"]))
     print(f"cleaned {len(cleaned)} runs, sample {len(sample)} runs, joined {len(joined)}; "
-          f"unmatched: {len(excluded)} cleaned-only, {only_sample} sample-only")
+          f"unmatched: {cleaned_only} cleaned-only, {only_sample} sample-only")
     joined.to_csv(args.out, index=False)
-    excluded.to_csv(args.excluded, index=False)
-    print(f"wrote {args.out} and {args.excluded}")
+    print(f"wrote {args.out}")
 
 
 if __name__ == "__main__":

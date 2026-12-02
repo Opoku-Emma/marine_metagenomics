@@ -1,5 +1,5 @@
 # Shared steps of the MMseqs2 database builds in setup/: the OX= taxid mapping and the standard-layout check (D16).
-# Sourced after pipeline/lib/stage.sh, inside the activated mmseqs env.
+# Needs no config and no tool env (awk and od only); called by setup/build_uniprotkb.sh and build_custom_mmseqs_dbs.sh.
 
 ## === START: OX= taxid mapping === ##
 # ox_taxid_mapping DB OUT_TSV: accession -> OX= taxid, read from the database's own headers (_h, NUL-separated) and

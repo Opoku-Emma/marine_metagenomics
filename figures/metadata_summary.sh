@@ -1,7 +1,16 @@
 #!/usr/bin/env bash
+#SBATCH --job-name=metadata_summary
+#SBATCH --partition=gz
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=4G
+#SBATCH --time=00:20:00
+#SBATCH --output=logs/slurm/%x_%j.out
+#SBATCH --error=logs/slurm/%x_%j.err
 
 # Summary charts of the run metadata (sample types, projects, basins, depth, temperature, variables, runs for
-# modelling) with their tables, in results/metadata_summary/. Usage: bash figures/metadata_summary.sh
+# modelling) with their tables, in results/metadata_summary/. Usage: sbatch figures/metadata_summary.sh
 set -euo pipefail
 source pipeline/lib/stage.sh
 

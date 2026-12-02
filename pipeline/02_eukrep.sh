@@ -21,7 +21,8 @@ max_contig_bp() {
     awk -F'\t' 'NR == 1 { for (i = 1; i <= NF; i++) if ($i == "max_bp") col = i; next } { print $col; exit }' "$1"
 }
 
-# record_unclassifiable OUT_DIR ID MAX_BP FILE...: empty outputs plus status.tsv, so it is recorded, not failed (D8).
+# record_unclassifiable OUT_DIR ASSEMBLY_ID MAX_BP FILE...: writes each FILE empty plus status.tsv, so the assembly
+# is recorded as unclassifiable, not failed (D8).
 record_unclassifiable() {
     local out_dir="$1" assembly_id="$2" max_bp="$3" name
     shift 3
@@ -36,8 +37,8 @@ record_unclassifiable() {
 ## === END: Unclassifiable assemblies === ##
 
 ## === START: One assembly === ##
-# classify ID DIR: <id>/eukrep/ (per-contig calls, header lists, eukaryotic FASTA); an assembly with no contig >= the
-# minimum is recorded as unclassifiable (D8).
+# classify ASSEMBLY_ID ASSEMBLY_DIR: writes <id>/eukrep/ (per-contig calls, header lists, eukaryotic FASTA);
+# an assembly with no contig >= the minimum is recorded as unclassifiable (D8).
 classify() {
     local assembly_id="$1" contigs="$2/$1_contigs.fasta.gz" out="$OUTPUT_ROOT/$1/eukrep" max_bp
     local scored="$WORK/contigs_min${MIN_CONTIG_LENGTH}.fasta"
@@ -49,17 +50,17 @@ classify() {
         return 0
     fi
     mkdir -p "$out"
-    # Pre-filtering spares EukRep parsing the ~97% of contigs below the minimum.
+    # Most contigs are below the minimum: keep only those >= it (header + all sequence lines), so EukRep skips the rest.
     gzip -cd "$contigs" | awk -v min="$MIN_CONTIG_LENGTH" '
         /^>/ { if (header != "" && len >= min) printf "%s\n%s", header, seq
                header = $0; seq = ""; len = 0; next }
         { seq = seq $0 "\n"; len += length($0) }
         END { if (header != "" && len >= min) printf "%s\n%s", header, seq }' > "$scored"
     echo "[$assembly_id] EukRep mode $EUKREP_MODE, k=$EUKREP_KMER_LEN, min ${MIN_CONTIG_LENGTH} bp."
-    # --seq_names: EukRep's own FASTA writer is quadratic.
+    # --seq_names: EukRep writes name lists only (its FASTA writer is quadratic); eukaryotes.fasta is built below (D10).
     EukRep -i "$scored" -o "$out/eukaryote_contig_headers.txt" --prokarya "$out/prokaryote_contig_headers.txt" \
         --seq_names -m "$EUKREP_MODE" -k "$EUKREP_KMER_LEN" --min "$MIN_CONTIG_LENGTH" --tie "$EUKREP_TIE_RULE" -ff
-    # Contigs in neither list (too few A/C/G/T k-mers) are kept as unclassified, so the table covers every scored contig.
+    # Contigs EukRep leaves out of both lists are kept as unclassified, so the table covers every scored contig.
     awk -v euk="$out/eukaryote_contig_headers.txt" -v prok="$out/prokaryote_contig_headers.txt" '
         BEGIN { while ((getline id < euk) > 0) call[id] = "eukaryote"
                 while ((getline id < prok) > 0) call[id] = "prokaryote"
@@ -68,6 +69,7 @@ classify() {
         /^>/ { emit(); name = substr($1, 2); len = 0; next }
         { len += length($0) }
         END { emit() }' "$scored" > "$out/eukrep_calls.tsv"
+    # eukaryotes.fasta: the scored contigs whose header is in EukRep's eukaryote list.
     awk -v euk="$out/eukaryote_contig_headers.txt" '
         BEGIN { while ((getline id < euk) > 0) keep[id] = 1 }
         /^>/ { printing = (substr($1, 2) in keep) }

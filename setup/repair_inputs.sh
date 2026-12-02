@@ -1,8 +1,17 @@
 #!/usr/bin/env bash
+#SBATCH --job-name=repair_inputs
+#SBATCH --partition=gz
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=8G
+#SBATCH --time=02:00:00
+#SBATCH --output=logs/slurm/%x_%j.out
+#SBATCH --error=logs/slurm/%x_%j.err
 
 # Rescues inputs 01 rejected only for trailing bytes after a complete gzip stream (clean copy in REPAIRED_ROOT, which
 # stages use in place of the original; originals untouched); every other failure goes to unusable_inputs.tsv, which 01
-# skips (D6). Usage: bash setup/repair_inputs.sh after a first run of 01, then rerun 01
+# skips (D6). Usage: sbatch setup/repair_inputs.sh after a first run of 01, then rerun 01
 set -euo pipefail
 source pipeline/lib/stage.sh
 

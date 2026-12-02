@@ -6,10 +6,10 @@
 # of memory (README, Hardware): 03, 04 and 06 load the 86 GB UniProtKB, 05 holds eggNOG in memory. Values copied
 # from config/ on 2026-10-19; if they differ, config/ wins.
 
-## --- Which samples run (D61) --- ##
-# The controller keeps only the assemblies whose sample type has include = yes in data/sample_type_inclusion.csv.
-# Expect: data/contigs_included.txt, the manifest every stage reads; data/contigs.txt stays the full list.
-python -m mfg.metadata.manifest
+## --- Which samples run (D61, D75) --- ##
+# data/contigs_included.txt, a fixed list of 50 runs of the included sample types, is the manifest every stage reads;
+# data/contigs.txt stays the full list. Nothing is drawn or rewritten at run time.
+MANIFEST=data/contigs_included.txt
 
 ## --- Example sample and reference databases --- ##
 SAMPLE=SRR9860674                    # Vinaros, Spain, 2017: an assembly with many fungal calls (D40)

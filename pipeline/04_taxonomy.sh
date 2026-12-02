@@ -5,7 +5,7 @@
 set -euo pipefail
 
 ## === START: Settings === ##
-# Also from config/pipeline.sh (via stage.sh): FUNGAL_TAXID.
+# From config/databases.sh: UNIPROTKB_DB, COMBINED_DB, CUSTOM_DB; config/pipeline.sh (via stage.sh): FUNGAL_TAXID.
 source pipeline/lib/stage.sh
 source config/databases.sh
 source config/mmseqs2.sh
@@ -15,9 +15,9 @@ source config/mmseqs2.sh
 # One method for every database, so they compare (D57): UniProtKB by default; 04c and 04d set the others (D67).
 TAXONOMY_SET="${TAXONOMY_SET:-uniprotkb}"
 case "$TAXONOMY_SET" in
-    uniprotkb) TAXONOMY_DB="$UNIPROTKB_DB" ;;   # config/databases.sh
-    combined)  TAXONOMY_DB="$COMBINED_DB" ;;    # config/databases.sh
-    custom)    TAXONOMY_DB="$CUSTOM_DB" ;;      # config/databases.sh
+    uniprotkb) TAXONOMY_DB="$UNIPROTKB_DB" ;;
+    combined)  TAXONOMY_DB="$COMBINED_DB" ;;
+    custom)    TAXONOMY_DB="$CUSTOM_DB" ;;
     *) echo "ERROR: TAXONOMY_SET must be uniprotkb, combined or custom, not '$TAXONOMY_SET'." >&2; exit 1 ;;
 esac
 INPUT_ROOT="output/03_metaeuk"
@@ -25,13 +25,13 @@ OUTPUT_ROOT="output/04_taxonomy/$TAXONOMY_SET"
 ## === END: Parameters === ##
 
 ## === START: One assembly === ##
-# assign_taxonomy ID: <id>/taxonomic_triage/ with the assignments, the LCA's hits realigned against our proteins
-# (2bLCA's saved alignments describe the reference protein, not ours; D23) and the fungal / other ID lists.
+# assign_taxonomy ASSEMBLY_ID: writes <id>/taxonomic_triage/ with the assignments, the LCA's hits realigned against
+# our proteins (2bLCA's saved alignments describe the reference protein, not ours; D23) and the fungal / other ID lists.
 assign_taxonomy() {
     local assembly_id="$1" proteins="$INPUT_ROOT/$1/metaeuk/predicted_proteins.fasta"
     local out="$OUTPUT_ROOT/$1/taxonomic_triage" work="$WORK/$1"
-    [[ -s "$proteins" ]] || { echo "[$assembly_id] No 03 proteins; skipping."; return 0; }
     rm -rf "$out"
+    [[ -s "$proteins" ]] || { echo "[$assembly_id] No 03 proteins; skipping."; return 0; }
     mkdir -p "$out" "$work"
     echo "[$assembly_id] Taxonomy of $(grep -c '^>' "$proteins") proteins against $TAXONOMY_DB."
     mmseqs createdb "$proteins" "$work/query_db"
@@ -40,6 +40,7 @@ assign_taxonomy() {
         --cov-mode "$MMSEQS_COVERAGE_MODE" --alignment-mode "$MMSEQS_ALIGNMENT_MODE" \
         --tax-output-mode "$MMSEQS_TAX_OUTPUT_MODE" --split-memory-limit "$MMSEQS_SPLIT_MEMORY_LIMIT" --threads "$THREADS"
     mmseqs createtsv "$work/query_db" "$work/taxonomy_result" "$out/taxonomy_assignments.tsv" --threads "$THREADS"
+    # Realign our proteins against the LCA's hits (taxonomy_result_aln), so identity and e-value describe ours (D23).
     mmseqs align "$work/query_db" "$TAXONOMY_DB" "$work/taxonomy_result_aln" "$work/hits_realigned" \
         --alignment-mode "$MMSEQS_ALIGNMENT_MODE" -e "$MMSEQS_REALIGN_E_VALUE" --min-seq-id "$MMSEQS_REALIGN_MIN_SEQ_ID" \
         -c "$MMSEQS_REALIGN_MIN_COVERAGE" --max-accept "$MMSEQS_REALIGN_MAX_ACCEPT" --threads "$THREADS"

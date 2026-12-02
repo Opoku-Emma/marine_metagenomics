@@ -1,5 +1,5 @@
-"""Small file and table helpers: FASTA reading, gzip-aware text, atomic TSV writes and percentages.
-Everything that used to be re-written per module in v1 (read_fasta 4x, pct 3x)."""
+"""Small file and table helpers: FASTA reading and writing, gzip-aware text, manifest IDs, atomic TSV writes and
+percentages, shared so no module re-implements them."""
 
 import gzip
 import os

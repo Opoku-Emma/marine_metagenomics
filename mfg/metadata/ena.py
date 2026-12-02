@@ -1,5 +1,5 @@
-"""Run accessions from the manifest (data/srr_accessions.txt) and their ENA coordinates, collection date, platform,
-library and read counts (data/sample_metadata.csv). v1 did this in 00 and 01.
+"""ENA coordinates, collection date, platform, library and read counts for every run in data/contigs.txt
+(data/sample_metadata.csv). v1 did this in 00 and 01.
 
 Usage: python -m mfg.metadata.ena
 """
@@ -10,7 +10,7 @@ import io
 import pandas as pd
 import requests
 
-from mfg.common.paths import ALL_ASSEMBLIES, DATA, SAMPLE_METADATA
+from mfg.common.paths import ALL_ASSEMBLIES, SAMPLE_METADATA
 
 ## === START: ENA query === ##
 ENA_URL = "https://www.ebi.ac.uk/ena/portal/api/search"
@@ -53,10 +53,9 @@ def fetch_metadata(accessions: list[str]) -> pd.DataFrame:
 
 ## === START: Entry point === ##
 def main() -> None:
-    """Write the accession list from the manifest, then the ENA metadata table."""
+    """Query ENA for every run in the manifest and write the metadata table."""
     argparse.ArgumentParser(description=__doc__.splitlines()[0]).parse_args()
     accessions = [line.strip().split("/")[-1] for line in ALL_ASSEMBLIES.read_text().splitlines() if line.strip()]
-    (DATA / "srr_accessions.txt").write_text("".join(f"{a}\n" for a in accessions))
     print(f"Querying ENA for {len(accessions)} accessions...", flush=True)
     df = fetch_metadata(accessions)
     df.to_csv(SAMPLE_METADATA, index=False)

@@ -48,13 +48,11 @@ BASIN_COLORS = {
     "Southern": "#eda100", "Arctic": "#e87ba4", "Mediterranean": "#6250d6",
 }
 SINGLE_SERIES_COLOR = "#2a78d6"
-# Taxonomy databases (D58): UniProtKB, the baseline, neutral; the others the dataviz slots 6-8 in their validated order.
-DATABASE_COLORS = {"04": "#6b6964", "04b": "#008300", "04c": "#6250d6", "04d": "#e34948"}
 # Included sample types (D60): the group palette's first three slots, in their validated order.
 SAMPLE_TYPE_COLORS = {"seawater_metagenome": "#2a78d6", "unreviewed": "#eb6834", "estuarine_water": "#1baf7a"}
 # Where a temperature comes from: the pair already checked for colour-vision separation (D43).
 TEMPERATURE_SOURCE_COLORS = {"In situ": "#2a78d6", "Satellite": "#d95926"}
-# One neutral hue, light to dark, for ordered classes next to group colours (exons per gene, D52).
+# One neutral hue, light to dark, for classes that must not read as group colours (excluded sample types).
 NEUTRAL_RAMP = ["#e4e3de", "#c9c7bf", "#a9a7a0", "#898781", "#6b6964", "#4a4945"]
 
 

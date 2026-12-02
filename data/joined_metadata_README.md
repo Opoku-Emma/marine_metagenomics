@@ -18,12 +18,6 @@ The SRA experiment accession (the library) of the run.
 sra_study:
 The SRA study accession of the run.
 
-latitude:
-Latitude in decimal degrees, north positive, from the curated R metadata.
-
-longitude:
-Longitude in decimal degrees, east positive, from the curated R metadata.
-
 geo_loc_name_country_continent:
 Continent of the sampling location, from the curated R metadata.
 
@@ -49,10 +43,12 @@ notes:
 Flags added during curation in R, for example check or oil.
 
 lat:
-Latitude in decimal degrees from ENA. Empty where ENA has no coordinates.
+Latitude in decimal degrees from ENA, north positive. Empty where ENA has no coordinates. The curated R metadata's
+latitude was identical on every run and is not kept (D72).
 
 lon:
-Longitude in decimal degrees from ENA. Empty where ENA has no coordinates.
+Longitude in decimal degrees from ENA, east positive. Empty where ENA has no coordinates. The curated R metadata's
+longitude was identical on every run and is not kept (D72).
 
 country:
 Country and locality from ENA, as deposited.
@@ -112,7 +108,7 @@ mapped_fraction_trimmed:
 Share of the trimmed reads that map back to the contigs: mapped_reads / (2 x spades_read_pairs). Can exceed 1.
 
 sample_type:
-What kind of sample the run is, decided from its public records and papers (source per run in `sample_types.tsv`). `unreviewed` means no rule matched yet; most of those are large ocean surveys.
+What kind of sample the run is, decided from its public records and papers (basis and source per run in `filled_metadata.csv`). `unreviewed` means no rule matched yet; most of those are large ocean surveys.
 
 analysis_include:
 True if the run stays in the analysis: its sample type has `include` = yes in `sample_type_inclusion.csv`. No quality filter is applied.
