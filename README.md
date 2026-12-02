@@ -40,7 +40,7 @@ If you want to see the exact tool call behind each stage on a single sample, rea
 The assemblies and the reference databases are already in place (steps 3 and 4), so you do not need to download
 or build anything large.
 
-## Step 1. Go to my project folder
+## Step 1. My project folder
 
 It holds the code together with the assemblies, the
 pre-built databases and the installed environments, which are too large to go in the GitHub repository:
@@ -161,7 +161,7 @@ squeue -u $USER                                # is the job queued (PD) or runni
 `MANIFEST` is the list of runs to process; the job sees it because `sbatch` passes your settings on to the job.
  When the job finishes you should have `output/01_inventory/`, `output/02_eukrep/`, with one folder per run inside.
 
-## Step 6. The main run
+## Step 6. Main run
 
 ```bash
 MANIFEST=data/contigs_included.txt sbatch slurm/run_pipeline.sbatch
@@ -211,7 +211,7 @@ sbatch figures/ggtree_trees.sh           # the circular taxonomy trees, redrawn 
 sbatch figures/manuscript_numbers.sh     # every number quoted in the manuscript, in results/manuscript_numbers.tsv
 ```
 
-## What you get
+## Outputs
 
 Per-run outputs go to `output/<stage>/<run>/` (taxonomy: `output/04_taxonomy/<database>/<run>/`). The main files:
 
@@ -226,30 +226,6 @@ Per-run outputs go to `output/<stage>/<run>/` (taxonomy: `output/04_taxonomy/<da
 Every stage also leaves a `run_parameters.tsv` with the settings and database versions it used. A run with nothing
 to process (no contig of 5 kb or longer, or no contig EukRep calls eukaryotic) gets empty outputs and a
 `status.tsv` that says why. Summary tables across runs go to `results/`.
-
-
-## When something goes wrong
-
-**Stage 01 rejects some assemblies.** A few of the files have extra bytes after a complete gzip stream. I have
-already saved clean copies of the 17 I found into `assemblies_repaired/`, and the stages use those automatically
-(the originals are never changed). If 01 still rejects a file, this script repairs what it can and lists the truly
-broken ones in `output/01_inventory/unusable_inputs.tsv`, which 01 then skips:
-
-```bash
-repair_job=$(sbatch --parsable setup/repair_inputs.sh)          # --parsable: print only the job ID
-STAGES="01" sbatch --dependency=afterok:$repair_job slurm/run_pipeline.sbatch   # reruns 01 once the repair succeeded
-```
-
-**A stage runs out of memory.** Lower the split-memory limits; the database is then searched in more pieces, which
-is slower but uses less memory:
-
-```bash
-# in config/metaeuk.sh (stage 03)
-METAEUK_SPLIT_MEMORY_LIMIT="380G"     # e.g. "150G"
-# in config/mmseqs2.sh (stages 04 and 06)
-MMSEQS_SPLIT_MEMORY_LIMIT="380G"      # e.g. "150G"
-```
-
 
 ## Inputs and manifests
 
