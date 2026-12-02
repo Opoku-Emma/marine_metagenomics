@@ -11,6 +11,13 @@ I start from one metaSPAdes assembly per SRA run (run IDs in `data/contigs.txt`)
 
 ## What the pipeline does
 
+The diagram reads from the bottom up: from the assemblies to one annotated protein set. The table below names the
+stage behind each step.
+
+<p align="center">
+  <img src="results/pipeline_overview/pipeline_overview.svg" alt="Pipeline overview: assemblies, EukRep, eukaryotic contigs, gene prediction, taxonomic assignment, groups and fungal flag, protein annotation, annotated protein set" width="340">
+</p>
+
 | Stage | What it does | Tools |
 |---|---|---|
 | 01 | Checks that each assembly can be read and counts its contigs | seqkit |
@@ -170,11 +177,7 @@ To run every assembly in the dataset, including the sample types I leave out, us
 MANIFEST=data/contigs.txt sbatch slurm/run_pipeline.sbatch
 ```
 
-A few things to know about how it runs:
-
 - Stages run in order, each over every run in the manifest, and the pipeline stops at the first error.
-- A stage rewrites its outputs every time it runs. There is no resume: if you change something, rerun that stage
-  and the ones after it.
 
 ## Step 7. Run only some stages
 

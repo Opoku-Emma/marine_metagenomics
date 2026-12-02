@@ -41,7 +41,7 @@ EUK_X, EUK_W = 2.45, 3.85
 # Bottoms of the stacked rows, one pitch apart.
 ROW_H, ROW_PITCH, FIRST_ROW = 0.87, 1.3, 4.22
 ROWS = {name: FIRST_ROW + i * ROW_PITCH for i, name in
-        enumerate(("predict", "annotate", "assign", "filter", "output"))}
+        enumerate(("predict", "assign", "flag", "annotate", "output"))}
 
 ## === END: Output and style === ##
 
@@ -147,23 +147,26 @@ def main() -> None:
     # predict detail: "homology-guided, intron-aware (MetaEuk)"
     arrow(ax, top(eukaryotic), bottom(predict))
 
-    # Every predicted protein is annotated (D41, D47), so the fungal set carries its function.
+    # Stages in run order: taxonomy (04) before function (05; D66).
+    assign = block(ax, EUK_X, ROWS["assign"], EUK_W, ROW_H, "Taxonomic assignment",
+                   "lowest common ancestor of protein hits (MMseqs2)", FILL["assign"])
+    arrow(ax, top(predict), bottom(assign))
+
+    # Every protein keeps its call: a group, and a flag when it is fungal; nothing is set aside (D62).
+    flag = block(ax, EUK_X, ROWS["flag"], EUK_W, ROW_H, "Groups and fungal flag",
+                 "each protein: Eukaryotes, Bacteria, Archaea or Viruses;\n"
+                 "flagged fungal when Fungi is in its lineage; nothing removed", FILL["triage"])
+    arrow(ax, top(assign), bottom(flag))
+
+    # Every predicted protein is annotated, whatever its group (D41, D47).
     annotate = block(ax, EUK_X, ROWS["annotate"], EUK_W, ROW_H, "Protein annotation",
                      "every predicted protein: KEGG, GO, COG, Pfam (eggNOG-mapper),\n"
                      "CAZymes (dbCAN), peptidases (MEROPS)", FILL["annotate"])
-    arrow(ax, top(predict), bottom(annotate))
+    arrow(ax, top(flag), bottom(annotate))
 
-    assign = block(ax, EUK_X, ROWS["assign"], EUK_W, ROW_H, "Taxonomic assignment",
-                   "lowest common ancestor of protein hits (MMseqs2)", FILL["assign"])
-    arrow(ax, top(annotate), bottom(assign))
-
-    triage = block(ax, EUK_X, ROWS["filter"], EUK_W, ROW_H, "Taxonomic filtering for Fungi",
-                   "keep proteins assigned to Fungi; set aside those\nfrom algae, protists, animals, bacteria, viruses",
-                   FILL["triage"])
-    arrow(ax, top(assign), bottom(triage))
-
-    output = block(ax, EUK_X, ROWS["output"], EUK_W, 0.72, "Curated fungal protein set", None, FILL["output"])
-    arrow(ax, top(triage), bottom(output))
+    output = block(ax, EUK_X, ROWS["output"], EUK_W, 0.72, "Annotated protein set",
+                   "taxon, group, fungal flag and function per protein", FILL["output"])
+    arrow(ax, top(annotate), bottom(output))
 
     save(fig, OUT_DIR / "pipeline_overview")
     print(f"Wrote {OUT_DIR}/pipeline_overview.svg and .pdf")
