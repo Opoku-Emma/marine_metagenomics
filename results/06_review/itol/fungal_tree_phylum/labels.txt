@@ -1,0 +1,21 @@
+LABELS
+SEPARATOR COMMA
+DATA
+Ascomycota,Ascomycota (30,422; 3,527 supported · 19,268 single-hit · 4,089 non-fungal hits · 52% id)
+Basidiomycota,Basidiomycota (5,151; 360 supported · 2,994 single-hit · 1,389 non-fungal hits · 49% id)
+Dikarya_no_phylum,Dikarya (no phylum) (1,399; 175 supported · 302 non-fungal hits · 46% id)
+Mucoromycota,Mucoromycota (3,324; 68 supported · 2,519 single-hit · 552 non-fungal hits · 54% id)
+Kickxellomycota,Kickxellomycota (3,071; 12 supported · 2,636 single-hit · 207 non-fungal hits · 55% id)
+Glomeromycota,Glomeromycota (1,882; 104 supported · 864 single-hit · 632 non-fungal hits · 46% id)
+Chytridiomycota,Chytridiomycota (1,658; 44 supported · 1,223 single-hit · 848 non-fungal hits · 38% id)
+Microsporidia,Microsporidia (917; 9 supported · 664 single-hit · 466 non-fungal hits · 50% id)
+Olpidiomycota,Olpidiomycota (745; 0 supported · 743 single-hit · 96 non-fungal hits · 60% id)
+Mortierellomycota,Mortierellomycota (274; 11 supported · 163 single-hit · 141 non-fungal hits · 37% id)
+Blastocladiomycota,Blastocladiomycota (231; 1 supported · 163 single-hit · 65 non-fungal hits · 41% id)
+Monoblepharomycota,Monoblepharomycota (201; 3 supported · 179 single-hit · 92 non-fungal hits · 44% id)
+Basidiobolomycota,Basidiobolomycota (91; 2 supported · 61 single-hit · 69 non-fungal hits · 46% id)
+Entomophthoromycota,Entomophthoromycota (91; 1 supported · 63 single-hit · 59 non-fungal hits · 56% id)
+Rozellomycota,Rozellomycota (84; 3 supported · 75 single-hit · 27 non-fungal hits · 50% id)
+Neocallimastigomycota,Neocallimastigomycota (77; 2 supported · 43 single-hit · 39 non-fungal hits · 38% id)
+Zoopagomycota,Zoopagomycota (23; 0 supported · 21 single-hit · 10 non-fungal hits · 42% id)
+Fungi_no_phylum,Fungi (no phylum) (3,593; 435 supported · 1,055 non-fungal hits · 42% id)

@@ -1,0 +1,12 @@
+[workspace]
+authors = ["Opoku Emma <eopoku@wm.edu>"]
+channels = ["conda-forge", "bioconda"]
+name = "eggnog-mapper"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+eggnog-mapper = ">=2.1.12,<2.2"
+hmmer = ">=3.4,<4"

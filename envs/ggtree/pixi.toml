@@ -1,0 +1,20 @@
+[workspace]
+authors = ["Opoku Emma <eopoku@wm.edu>"]
+channels = ["conda-forge", "bioconda"]
+name = "ggtree"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+# R environment for figures/ggtree_trees.sh (06's circular taxonomy trees with ggtree). Versions are
+# left open here and pinned by pixi.lock on first install.
+[dependencies]
+r-base = "*"
+bioconductor-ggtree = "*"
+bioconductor-treeio = "*"
+r-ggplot2 = "*"
+r-ggnewscale = "*"
+r-dplyr = "*"
+r-readr = "*"
+r-svglite = "*"

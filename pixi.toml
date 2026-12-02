@@ -1,0 +1,25 @@
+[workspace]
+authors = ["Opoku Emma <eopoku@wm.edu>"]
+channels = ["conda-forge", "bioconda"]
+name = "marine_fungal_genomes"
+platforms = ["linux-64"]
+version = "2.0.0"
+
+[tasks]
+test = "pytest -q tests"
+lint = "ruff check mfg tests setup figures"
+
+[activation.env]
+PYTHONPATH = "$PIXI_PROJECT_ROOT"
+
+[dependencies]
+python = "3.14.*"
+folium = ">=0.20.0,<0.21"
+pandas = ">=3.0.6,<4"
+requests = ">=2.34.2,<3"
+cartopy = ">=0.26.0,<0.27"
+matplotlib = ">=3.11.2,<4"
+pyarrow = ">=21"
+pytest = ">=8"
+ruff = ">=0.6"
+pyreadr = ">=0.5.7,<0.6"

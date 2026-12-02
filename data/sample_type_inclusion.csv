@@ -1,0 +1,13 @@
+sample_type,runs,include
+unreviewed,1607,yes
+seawater_metagenome,1592,yes
+fosmid_clone_library,1046,no
+enrichment_or_experiment,807,no
+virome,213,no
+estuarine_water,90,yes
+host_or_surface_associated,38,no
+culture,35,no
+sediment,26,no
+methods_test_microvolume,24,no
+subseafloor_fluid,24,no
+seawater_processed,12,no

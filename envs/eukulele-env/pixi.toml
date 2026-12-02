@@ -1,0 +1,12 @@
+[workspace]
+authors = ["Opoku Emma <eopoku@wm.edu>"]
+channels = ["conda-forge", "bioconda"]
+name = "eukulele-env"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+eukulele = ">=2.1.2,<3"
+pandas = ">=2,<3"

@@ -1,0 +1,12 @@
+# v1 code ran to 128 characters; new code keeps to about 120.
+line-length = 130
+target-version = "py313"
+
+[lint]
+# pyflakes, pycodestyle errors, import order, and a docstring on every module, class and function.
+select = ["F", "E", "I", "D100", "D101", "D102", "D103"]
+# Short lambda scalers (inches to figure units) read better inline in the drawing code.
+ignore = ["E731"]
+
+[lint.per-file-ignores]
+"tests/*" = ["D103"]

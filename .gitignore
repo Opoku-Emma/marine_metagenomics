@@ -1,0 +1,18 @@
+# Inputs, outputs and reference databases stay outside version control (README, Inputs and Databases).
+# No trailing "/" on entries that may be symlinks: git matches "dir/" only against real directories.
+assemblies
+assemblies_repaired
+databases
+output/
+# Environments and caches.
+.pixi/
+envs/*/.pixi
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# Tests stay local, not published.
+tests/
+CLAUDE.md
+DECISIONS.md
+METHODS.md

@@ -1,0 +1,24 @@
+DATASET_SIMPLEBAR
+SEPARATOR COMMA
+DATASET_LABEL,Novelty
+COLOR,#8a90ab
+WIDTH,300
+DATA
+Ascomycota,0.4750
+Basidiomycota,0.5110
+Dikarya_no_phylum,0.5420
+Mucoromycota,0.4560
+Kickxellomycota,0.4530
+Glomeromycota,0.5410
+Chytridiomycota,0.6170
+Microsporidia,0.4960
+Olpidiomycota,0.4050
+Mortierellomycota,0.6255
+Blastocladiomycota,0.5940
+Monoblepharomycota,0.5640
+Basidiobolomycota,0.5410
+Entomophthoromycota,0.4390
+Rozellomycota,0.4955
+Neocallimastigomycota,0.6200
+Zoopagomycota,0.5830
+Fungi_no_phylum,0.5780

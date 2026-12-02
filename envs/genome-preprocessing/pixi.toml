@@ -1,0 +1,23 @@
+[workspace]
+channels = ["conda-forge", "bioconda"]
+name = "genome-preprocessing"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+fastqc = "perl .pixi/envs/default/bin/fastqc"
+
+[dependencies]
+sra-tools = ">=3.4.1,<4"
+fastp = ">=1.3.6,<2"
+nanoplot = ">=1.48.0,<2"
+chopper = ">=0.13.0,<0.14"
+filtlong = ">=0.3.1,<0.4"
+porechop_abi = ">=0.5.1,<0.6"
+multiqc = ">=1.25.1,<2"
+ncbi-datasets-cli = ">=18.36.0,<19"
+perl = ">=5.32,<5.34"
+fastqc = ">=0.12.1,<0.13"
+seqkit = ">=2.13.0,<3"
+plotly = "<7"
+samtools = ">=1.24,<2"

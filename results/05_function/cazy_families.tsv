@@ -1,0 +1,1618 @@
+family	class	group	proteins	per_1000_proteins
+AA1	AA	Eukaryotes	5	0.085
+AA1	AA	Bacteria	1	0.029
+AA1	AA	Archaea	0	0.0
+AA1	AA	Viruses	0	0.0
+AA1	AA	Cellular organisms only	0	0.0
+AA1	AA	Unclassified	1	0.034
+AA1	AA	Fungal-flagged (within Eukaryotes)	0	0.0
+AA12	AA	Eukaryotes	1	0.017
+AA12	AA	Bacteria	0	0.0
+AA12	AA	Archaea	0	0.0
+AA12	AA	Viruses	0	0.0
+AA12	AA	Cellular organisms only	0	0.0
+AA12	AA	Unclassified	0	0.0
+AA12	AA	Fungal-flagged (within Eukaryotes)	0	0.0
+AA15	AA	Eukaryotes	11	0.187
+AA15	AA	Bacteria	0	0.0
+AA15	AA	Archaea	0	0.0
+AA15	AA	Viruses	0	0.0
+AA15	AA	Cellular organisms only	0	0.0
+AA15	AA	Unclassified	0	0.0
+AA15	AA	Fungal-flagged (within Eukaryotes)	0	0.0
+AA18	AA	Eukaryotes	0	0.0
+AA18	AA	Bacteria	2	0.058
+AA18	AA	Archaea	0	0.0
+AA18	AA	Viruses	0	0.0
+AA18	AA	Cellular organisms only	0	0.0
+AA18	AA	Unclassified	0	0.0
+AA18	AA	Fungal-flagged (within Eukaryotes)	0	0.0
+AA2	AA	Eukaryotes	18	0.306
+AA2	AA	Bacteria	1	0.029
+AA2	AA	Archaea	0	0.0
+AA2	AA	Viruses	0	0.0
+AA2	AA	Cellular organisms only	2	0.194
+AA2	AA	Unclassified	1	0.034
+AA2	AA	Fungal-flagged (within Eukaryotes)	0	0.0
+AA3	AA	Eukaryotes	1	0.017
+AA3	AA	Bacteria	12	0.347
+AA3	AA	Archaea	0	0.0
+AA3	AA	Viruses	0	0.0
+AA3	AA	Cellular organisms only	3	0.291
+AA3	AA	Unclassified	2	0.068
+AA3	AA	Fungal-flagged (within Eukaryotes)	0	0.0
+AA4	AA	Eukaryotes	2	0.034
+AA4	AA	Bacteria	6	0.173
+AA4	AA	Archaea	0	0.0
+AA4	AA	Viruses	0	0.0
+AA4	AA	Cellular organisms only	0	0.0
+AA4	AA	Unclassified	0	0.0
+AA4	AA	Fungal-flagged (within Eukaryotes)	0	0.0
+AA6	AA	Eukaryotes	4	0.068
+AA6	AA	Bacteria	3	0.087
+AA6	AA	Archaea	0	0.0
+AA6	AA	Viruses	0	0.0
+AA6	AA	Cellular organisms only	0	0.0
+AA6	AA	Unclassified	0	0.0
+AA6	AA	Fungal-flagged (within Eukaryotes)	0	0.0
+AA7	AA	Eukaryotes	4	0.068
+AA7	AA	Bacteria	2	0.058
+AA7	AA	Archaea	0	0.0
+AA7	AA	Viruses	0	0.0
+AA7	AA	Cellular organisms only	1	0.097
+AA7	AA	Unclassified	1	0.034
+AA7	AA	Fungal-flagged (within Eukaryotes)	1	0.819
+CBM102	CBM	Eukaryotes	0	0.0
+CBM102	CBM	Bacteria	10	0.289
+CBM102	CBM	Archaea	0	0.0
+CBM102	CBM	Viruses	0	0.0
+CBM102	CBM	Cellular organisms only	0	0.0
+CBM102	CBM	Unclassified	2	0.068
+CBM102	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM103	CBM	Eukaryotes	0	0.0
+CBM103	CBM	Bacteria	1	0.029
+CBM103	CBM	Archaea	0	0.0
+CBM103	CBM	Viruses	0	0.0
+CBM103	CBM	Cellular organisms only	0	0.0
+CBM103	CBM	Unclassified	0	0.0
+CBM103	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM13	CBM	Eukaryotes	0	0.0
+CBM13	CBM	Bacteria	0	0.0
+CBM13	CBM	Archaea	0	0.0
+CBM13	CBM	Viruses	0	0.0
+CBM13	CBM	Cellular organisms only	0	0.0
+CBM13	CBM	Unclassified	1	0.034
+CBM13	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM16	CBM	Eukaryotes	0	0.0
+CBM16	CBM	Bacteria	1	0.029
+CBM16	CBM	Archaea	0	0.0
+CBM16	CBM	Viruses	0	0.0
+CBM16	CBM	Cellular organisms only	0	0.0
+CBM16	CBM	Unclassified	0	0.0
+CBM16	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM18	CBM	Eukaryotes	2	0.034
+CBM18	CBM	Bacteria	0	0.0
+CBM18	CBM	Archaea	0	0.0
+CBM18	CBM	Viruses	0	0.0
+CBM18	CBM	Cellular organisms only	0	0.0
+CBM18	CBM	Unclassified	0	0.0
+CBM18	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM20	CBM	Eukaryotes	25	0.424
+CBM20	CBM	Bacteria	0	0.0
+CBM20	CBM	Archaea	0	0.0
+CBM20	CBM	Viruses	0	0.0
+CBM20	CBM	Cellular organisms only	1	0.097
+CBM20	CBM	Unclassified	0	0.0
+CBM20	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM22	CBM	Eukaryotes	1	0.017
+CBM22	CBM	Bacteria	0	0.0
+CBM22	CBM	Archaea	0	0.0
+CBM22	CBM	Viruses	0	0.0
+CBM22	CBM	Cellular organisms only	0	0.0
+CBM22	CBM	Unclassified	0	0.0
+CBM22	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM35	CBM	Eukaryotes	5	0.085
+CBM35	CBM	Bacteria	1	0.029
+CBM35	CBM	Archaea	0	0.0
+CBM35	CBM	Viruses	0	0.0
+CBM35	CBM	Cellular organisms only	0	0.0
+CBM35	CBM	Unclassified	0	0.0
+CBM35	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM38	CBM	Eukaryotes	1	0.017
+CBM38	CBM	Bacteria	0	0.0
+CBM38	CBM	Archaea	0	0.0
+CBM38	CBM	Viruses	0	0.0
+CBM38	CBM	Cellular organisms only	0	0.0
+CBM38	CBM	Unclassified	0	0.0
+CBM38	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM4	CBM	Eukaryotes	0	0.0
+CBM4	CBM	Bacteria	1	0.029
+CBM4	CBM	Archaea	0	0.0
+CBM4	CBM	Viruses	0	0.0
+CBM4	CBM	Cellular organisms only	0	0.0
+CBM4	CBM	Unclassified	0	0.0
+CBM4	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM45	CBM	Eukaryotes	11	0.187
+CBM45	CBM	Bacteria	0	0.0
+CBM45	CBM	Archaea	0	0.0
+CBM45	CBM	Viruses	0	0.0
+CBM45	CBM	Cellular organisms only	0	0.0
+CBM45	CBM	Unclassified	0	0.0
+CBM45	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM47	CBM	Eukaryotes	6	0.102
+CBM47	CBM	Bacteria	3	0.087
+CBM47	CBM	Archaea	0	0.0
+CBM47	CBM	Viruses	0	0.0
+CBM47	CBM	Cellular organisms only	1	0.097
+CBM47	CBM	Unclassified	8	0.273
+CBM47	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM48	CBM	Eukaryotes	1	0.017
+CBM48	CBM	Bacteria	0	0.0
+CBM48	CBM	Archaea	0	0.0
+CBM48	CBM	Viruses	0	0.0
+CBM48	CBM	Cellular organisms only	0	0.0
+CBM48	CBM	Unclassified	0	0.0
+CBM48	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM50	CBM	Eukaryotes	0	0.0
+CBM50	CBM	Bacteria	1	0.029
+CBM50	CBM	Archaea	0	0.0
+CBM50	CBM	Viruses	0	0.0
+CBM50	CBM	Cellular organisms only	0	0.0
+CBM50	CBM	Unclassified	0	0.0
+CBM50	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM51	CBM	Eukaryotes	0	0.0
+CBM51	CBM	Bacteria	0	0.0
+CBM51	CBM	Archaea	0	0.0
+CBM51	CBM	Viruses	0	0.0
+CBM51	CBM	Cellular organisms only	0	0.0
+CBM51	CBM	Unclassified	1	0.034
+CBM51	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM53	CBM	Eukaryotes	9	0.153
+CBM53	CBM	Bacteria	0	0.0
+CBM53	CBM	Archaea	0	0.0
+CBM53	CBM	Viruses	0	0.0
+CBM53	CBM	Cellular organisms only	0	0.0
+CBM53	CBM	Unclassified	2	0.068
+CBM53	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM6	CBM	Eukaryotes	0	0.0
+CBM6	CBM	Bacteria	3	0.087
+CBM6	CBM	Archaea	0	0.0
+CBM6	CBM	Viruses	0	0.0
+CBM6	CBM	Cellular organisms only	0	0.0
+CBM6	CBM	Unclassified	1	0.034
+CBM6	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM66	CBM	Eukaryotes	1	0.017
+CBM66	CBM	Bacteria	0	0.0
+CBM66	CBM	Archaea	0	0.0
+CBM66	CBM	Viruses	0	0.0
+CBM66	CBM	Cellular organisms only	0	0.0
+CBM66	CBM	Unclassified	0	0.0
+CBM66	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM67	CBM	Eukaryotes	1	0.017
+CBM67	CBM	Bacteria	1	0.029
+CBM67	CBM	Archaea	0	0.0
+CBM67	CBM	Viruses	0	0.0
+CBM67	CBM	Cellular organisms only	1	0.097
+CBM67	CBM	Unclassified	0	0.0
+CBM67	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM9	CBM	Eukaryotes	1	0.017
+CBM9	CBM	Bacteria	10	0.289
+CBM9	CBM	Archaea	0	0.0
+CBM9	CBM	Viruses	0	0.0
+CBM9	CBM	Cellular organisms only	0	0.0
+CBM9	CBM	Unclassified	3	0.102
+CBM9	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM92	CBM	Eukaryotes	2	0.034
+CBM92	CBM	Bacteria	0	0.0
+CBM92	CBM	Archaea	0	0.0
+CBM92	CBM	Viruses	0	0.0
+CBM92	CBM	Cellular organisms only	0	0.0
+CBM92	CBM	Unclassified	0	0.0
+CBM92	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM96	CBM	Eukaryotes	4	0.068
+CBM96	CBM	Bacteria	0	0.0
+CBM96	CBM	Archaea	0	0.0
+CBM96	CBM	Viruses	0	0.0
+CBM96	CBM	Cellular organisms only	0	0.0
+CBM96	CBM	Unclassified	0	0.0
+CBM96	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CBM98	CBM	Eukaryotes	0	0.0
+CBM98	CBM	Bacteria	2	0.058
+CBM98	CBM	Archaea	0	0.0
+CBM98	CBM	Viruses	0	0.0
+CBM98	CBM	Cellular organisms only	0	0.0
+CBM98	CBM	Unclassified	0	0.0
+CBM98	CBM	Fungal-flagged (within Eukaryotes)	0	0.0
+CE1	CE	Eukaryotes	21	0.357
+CE1	CE	Bacteria	16	0.462
+CE1	CE	Archaea	0	0.0
+CE1	CE	Viruses	0	0.0
+CE1	CE	Cellular organisms only	4	0.388
+CE1	CE	Unclassified	3	0.102
+CE1	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE11	CE	Eukaryotes	4	0.068
+CE11	CE	Bacteria	17	0.491
+CE11	CE	Archaea	0	0.0
+CE11	CE	Viruses	0	0.0
+CE11	CE	Cellular organisms only	1	0.097
+CE11	CE	Unclassified	0	0.0
+CE11	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE12	CE	Eukaryotes	4	0.068
+CE12	CE	Bacteria	0	0.0
+CE12	CE	Archaea	0	0.0
+CE12	CE	Viruses	0	0.0
+CE12	CE	Cellular organisms only	0	0.0
+CE12	CE	Unclassified	0	0.0
+CE12	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE13	CE	Eukaryotes	12	0.204
+CE13	CE	Bacteria	1	0.029
+CE13	CE	Archaea	0	0.0
+CE13	CE	Viruses	0	0.0
+CE13	CE	Cellular organisms only	0	0.0
+CE13	CE	Unclassified	1	0.034
+CE13	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE14	CE	Eukaryotes	2	0.034
+CE14	CE	Bacteria	5	0.144
+CE14	CE	Archaea	0	0.0
+CE14	CE	Viruses	0	0.0
+CE14	CE	Cellular organisms only	3	0.291
+CE14	CE	Unclassified	0	0.0
+CE14	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE15	CE	Eukaryotes	1	0.017
+CE15	CE	Bacteria	0	0.0
+CE15	CE	Archaea	0	0.0
+CE15	CE	Viruses	0	0.0
+CE15	CE	Cellular organisms only	0	0.0
+CE15	CE	Unclassified	0	0.0
+CE15	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE16	CE	Eukaryotes	0	0.0
+CE16	CE	Bacteria	1	0.029
+CE16	CE	Archaea	0	0.0
+CE16	CE	Viruses	0	0.0
+CE16	CE	Cellular organisms only	0	0.0
+CE16	CE	Unclassified	0	0.0
+CE16	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE19	CE	Eukaryotes	0	0.0
+CE19	CE	Bacteria	1	0.029
+CE19	CE	Archaea	0	0.0
+CE19	CE	Viruses	0	0.0
+CE19	CE	Cellular organisms only	0	0.0
+CE19	CE	Unclassified	2	0.068
+CE19	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE2	CE	Eukaryotes	0	0.0
+CE2	CE	Bacteria	0	0.0
+CE2	CE	Archaea	0	0.0
+CE2	CE	Viruses	0	0.0
+CE2	CE	Cellular organisms only	1	0.097
+CE2	CE	Unclassified	0	0.0
+CE2	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE20	CE	Eukaryotes	1	0.017
+CE20	CE	Bacteria	4	0.116
+CE20	CE	Archaea	0	0.0
+CE20	CE	Viruses	0	0.0
+CE20	CE	Cellular organisms only	0	0.0
+CE20	CE	Unclassified	1	0.034
+CE20	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE3	CE	Eukaryotes	0	0.0
+CE3	CE	Bacteria	2	0.058
+CE3	CE	Archaea	0	0.0
+CE3	CE	Viruses	0	0.0
+CE3	CE	Cellular organisms only	0	0.0
+CE3	CE	Unclassified	0	0.0
+CE3	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE4	CE	Eukaryotes	0	0.0
+CE4	CE	Bacteria	10	0.289
+CE4	CE	Archaea	2	0.716
+CE4	CE	Viruses	0	0.0
+CE4	CE	Cellular organisms only	1	0.097
+CE4	CE	Unclassified	2	0.068
+CE4	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE7	CE	Eukaryotes	0	0.0
+CE7	CE	Bacteria	2	0.058
+CE7	CE	Archaea	0	0.0
+CE7	CE	Viruses	0	0.0
+CE7	CE	Cellular organisms only	0	0.0
+CE7	CE	Unclassified	0	0.0
+CE7	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+CE9	CE	Eukaryotes	1	0.017
+CE9	CE	Bacteria	1	0.029
+CE9	CE	Archaea	0	0.0
+CE9	CE	Viruses	0	0.0
+CE9	CE	Cellular organisms only	1	0.097
+CE9	CE	Unclassified	0	0.0
+CE9	CE	Fungal-flagged (within Eukaryotes)	0	0.0
+GH1	GH	Eukaryotes	5	0.085
+GH1	GH	Bacteria	0	0.0
+GH1	GH	Archaea	0	0.0
+GH1	GH	Viruses	0	0.0
+GH1	GH	Cellular organisms only	2	0.194
+GH1	GH	Unclassified	2	0.068
+GH1	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH10	GH	Eukaryotes	4	0.068
+GH10	GH	Bacteria	6	0.173
+GH10	GH	Archaea	0	0.0
+GH10	GH	Viruses	0	0.0
+GH10	GH	Cellular organisms only	0	0.0
+GH10	GH	Unclassified	0	0.0
+GH10	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH100	GH	Eukaryotes	0	0.0
+GH100	GH	Bacteria	2	0.058
+GH100	GH	Archaea	0	0.0
+GH100	GH	Viruses	0	0.0
+GH100	GH	Cellular organisms only	0	0.0
+GH100	GH	Unclassified	0	0.0
+GH100	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH102	GH	Eukaryotes	0	0.0
+GH102	GH	Bacteria	2	0.058
+GH102	GH	Archaea	0	0.0
+GH102	GH	Viruses	0	0.0
+GH102	GH	Cellular organisms only	0	0.0
+GH102	GH	Unclassified	0	0.0
+GH102	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH103	GH	Eukaryotes	2	0.034
+GH103	GH	Bacteria	3	0.087
+GH103	GH	Archaea	0	0.0
+GH103	GH	Viruses	0	0.0
+GH103	GH	Cellular organisms only	0	0.0
+GH103	GH	Unclassified	0	0.0
+GH103	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH104	GH	Eukaryotes	0	0.0
+GH104	GH	Bacteria	3	0.087
+GH104	GH	Archaea	0	0.0
+GH104	GH	Viruses	1	0.035
+GH104	GH	Cellular organisms only	0	0.0
+GH104	GH	Unclassified	2	0.068
+GH104	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH105	GH	Eukaryotes	0	0.0
+GH105	GH	Bacteria	1	0.029
+GH105	GH	Archaea	0	0.0
+GH105	GH	Viruses	0	0.0
+GH105	GH	Cellular organisms only	0	0.0
+GH105	GH	Unclassified	0	0.0
+GH105	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH106	GH	Eukaryotes	0	0.0
+GH106	GH	Bacteria	2	0.058
+GH106	GH	Archaea	0	0.0
+GH106	GH	Viruses	0	0.0
+GH106	GH	Cellular organisms only	0	0.0
+GH106	GH	Unclassified	0	0.0
+GH106	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH108	GH	Eukaryotes	0	0.0
+GH108	GH	Bacteria	26	0.751
+GH108	GH	Archaea	0	0.0
+GH108	GH	Viruses	0	0.0
+GH108	GH	Cellular organisms only	0	0.0
+GH108	GH	Unclassified	1	0.034
+GH108	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH109	GH	Eukaryotes	0	0.0
+GH109	GH	Bacteria	11	0.318
+GH109	GH	Archaea	0	0.0
+GH109	GH	Viruses	0	0.0
+GH109	GH	Cellular organisms only	1	0.097
+GH109	GH	Unclassified	1	0.034
+GH109	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH110	GH	Eukaryotes	0	0.0
+GH110	GH	Bacteria	1	0.029
+GH110	GH	Archaea	0	0.0
+GH110	GH	Viruses	0	0.0
+GH110	GH	Cellular organisms only	0	0.0
+GH110	GH	Unclassified	0	0.0
+GH110	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH114	GH	Eukaryotes	1	0.017
+GH114	GH	Bacteria	0	0.0
+GH114	GH	Archaea	0	0.0
+GH114	GH	Viruses	0	0.0
+GH114	GH	Cellular organisms only	0	0.0
+GH114	GH	Unclassified	0	0.0
+GH114	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH115	GH	Eukaryotes	0	0.0
+GH115	GH	Bacteria	1	0.029
+GH115	GH	Archaea	0	0.0
+GH115	GH	Viruses	0	0.0
+GH115	GH	Cellular organisms only	0	0.0
+GH115	GH	Unclassified	0	0.0
+GH115	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH116	GH	Eukaryotes	0	0.0
+GH116	GH	Bacteria	1	0.029
+GH116	GH	Archaea	0	0.0
+GH116	GH	Viruses	0	0.0
+GH116	GH	Cellular organisms only	0	0.0
+GH116	GH	Unclassified	1	0.034
+GH116	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH117	GH	Eukaryotes	0	0.0
+GH117	GH	Bacteria	1	0.029
+GH117	GH	Archaea	0	0.0
+GH117	GH	Viruses	0	0.0
+GH117	GH	Cellular organisms only	0	0.0
+GH117	GH	Unclassified	0	0.0
+GH117	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH123	GH	Eukaryotes	0	0.0
+GH123	GH	Bacteria	2	0.058
+GH123	GH	Archaea	0	0.0
+GH123	GH	Viruses	0	0.0
+GH123	GH	Cellular organisms only	0	0.0
+GH123	GH	Unclassified	0	0.0
+GH123	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH125	GH	Eukaryotes	3	0.051
+GH125	GH	Bacteria	0	0.0
+GH125	GH	Archaea	0	0.0
+GH125	GH	Viruses	0	0.0
+GH125	GH	Cellular organisms only	0	0.0
+GH125	GH	Unclassified	0	0.0
+GH125	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH128	GH	Eukaryotes	3	0.051
+GH128	GH	Bacteria	1	0.029
+GH128	GH	Archaea	0	0.0
+GH128	GH	Viruses	0	0.0
+GH128	GH	Cellular organisms only	1	0.097
+GH128	GH	Unclassified	1	0.034
+GH128	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH129	GH	Eukaryotes	0	0.0
+GH129	GH	Bacteria	0	0.0
+GH129	GH	Archaea	0	0.0
+GH129	GH	Viruses	0	0.0
+GH129	GH	Cellular organisms only	0	0.0
+GH129	GH	Unclassified	1	0.034
+GH129	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH13	GH	Eukaryotes	43	0.73
+GH13	GH	Bacteria	9	0.26
+GH13	GH	Archaea	0	0.0
+GH13	GH	Viruses	0	0.0
+GH13	GH	Cellular organisms only	1	0.097
+GH13	GH	Unclassified	9	0.307
+GH13	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH136	GH	Eukaryotes	0	0.0
+GH136	GH	Bacteria	7	0.202
+GH136	GH	Archaea	0	0.0
+GH136	GH	Viruses	0	0.0
+GH136	GH	Cellular organisms only	0	0.0
+GH136	GH	Unclassified	0	0.0
+GH136	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH137	GH	Eukaryotes	3	0.051
+GH137	GH	Bacteria	0	0.0
+GH137	GH	Archaea	0	0.0
+GH137	GH	Viruses	0	0.0
+GH137	GH	Cellular organisms only	0	0.0
+GH137	GH	Unclassified	0	0.0
+GH137	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH139	GH	Eukaryotes	0	0.0
+GH139	GH	Bacteria	0	0.0
+GH139	GH	Archaea	0	0.0
+GH139	GH	Viruses	0	0.0
+GH139	GH	Cellular organisms only	1	0.097
+GH139	GH	Unclassified	0	0.0
+GH139	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH14	GH	Eukaryotes	5	0.085
+GH14	GH	Bacteria	0	0.0
+GH14	GH	Archaea	0	0.0
+GH14	GH	Viruses	0	0.0
+GH14	GH	Cellular organisms only	0	0.0
+GH14	GH	Unclassified	2	0.068
+GH14	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH141	GH	Eukaryotes	3	0.051
+GH141	GH	Bacteria	5	0.144
+GH141	GH	Archaea	0	0.0
+GH141	GH	Viruses	0	0.0
+GH141	GH	Cellular organisms only	0	0.0
+GH141	GH	Unclassified	1	0.034
+GH141	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH142	GH	Eukaryotes	1	0.017
+GH142	GH	Bacteria	1	0.029
+GH142	GH	Archaea	0	0.0
+GH142	GH	Viruses	0	0.0
+GH142	GH	Cellular organisms only	0	0.0
+GH142	GH	Unclassified	0	0.0
+GH142	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH144	GH	Eukaryotes	0	0.0
+GH144	GH	Bacteria	1	0.029
+GH144	GH	Archaea	0	0.0
+GH144	GH	Viruses	0	0.0
+GH144	GH	Cellular organisms only	0	0.0
+GH144	GH	Unclassified	0	0.0
+GH144	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH146	GH	Eukaryotes	2	0.034
+GH146	GH	Bacteria	1	0.029
+GH146	GH	Archaea	0	0.0
+GH146	GH	Viruses	0	0.0
+GH146	GH	Cellular organisms only	0	0.0
+GH146	GH	Unclassified	0	0.0
+GH146	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH149	GH	Eukaryotes	0	0.0
+GH149	GH	Bacteria	1	0.029
+GH149	GH	Archaea	0	0.0
+GH149	GH	Viruses	0	0.0
+GH149	GH	Cellular organisms only	0	0.0
+GH149	GH	Unclassified	0	0.0
+GH149	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH15	GH	Eukaryotes	1	0.017
+GH15	GH	Bacteria	1	0.029
+GH15	GH	Archaea	0	0.0
+GH15	GH	Viruses	0	0.0
+GH15	GH	Cellular organisms only	1	0.097
+GH15	GH	Unclassified	0	0.0
+GH15	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH156	GH	Eukaryotes	1	0.017
+GH156	GH	Bacteria	0	0.0
+GH156	GH	Archaea	0	0.0
+GH156	GH	Viruses	0	0.0
+GH156	GH	Cellular organisms only	0	0.0
+GH156	GH	Unclassified	0	0.0
+GH156	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH16	GH	Eukaryotes	11	0.187
+GH16	GH	Bacteria	5	0.144
+GH16	GH	Archaea	0	0.0
+GH16	GH	Viruses	0	0.0
+GH16	GH	Cellular organisms only	4	0.388
+GH16	GH	Unclassified	4	0.137
+GH16	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH161	GH	Eukaryotes	4	0.068
+GH161	GH	Bacteria	0	0.0
+GH161	GH	Archaea	0	0.0
+GH161	GH	Viruses	0	0.0
+GH161	GH	Cellular organisms only	0	0.0
+GH161	GH	Unclassified	0	0.0
+GH161	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH163	GH	Eukaryotes	0	0.0
+GH163	GH	Bacteria	2	0.058
+GH163	GH	Archaea	0	0.0
+GH163	GH	Viruses	0	0.0
+GH163	GH	Cellular organisms only	0	0.0
+GH163	GH	Unclassified	1	0.034
+GH163	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH165	GH	Eukaryotes	0	0.0
+GH165	GH	Bacteria	1	0.029
+GH165	GH	Archaea	0	0.0
+GH165	GH	Viruses	0	0.0
+GH165	GH	Cellular organisms only	0	0.0
+GH165	GH	Unclassified	0	0.0
+GH165	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH171	GH	Eukaryotes	0	0.0
+GH171	GH	Bacteria	1	0.029
+GH171	GH	Archaea	0	0.0
+GH171	GH	Viruses	0	0.0
+GH171	GH	Cellular organisms only	0	0.0
+GH171	GH	Unclassified	2	0.068
+GH171	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH172	GH	Eukaryotes	1	0.017
+GH172	GH	Bacteria	1	0.029
+GH172	GH	Archaea	0	0.0
+GH172	GH	Viruses	0	0.0
+GH172	GH	Cellular organisms only	0	0.0
+GH172	GH	Unclassified	0	0.0
+GH172	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH177	GH	Eukaryotes	0	0.0
+GH177	GH	Bacteria	9	0.26
+GH177	GH	Archaea	1	0.358
+GH177	GH	Viruses	0	0.0
+GH177	GH	Cellular organisms only	2	0.194
+GH177	GH	Unclassified	0	0.0
+GH177	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH178	GH	Eukaryotes	0	0.0
+GH178	GH	Bacteria	1	0.029
+GH178	GH	Archaea	0	0.0
+GH178	GH	Viruses	0	0.0
+GH178	GH	Cellular organisms only	0	0.0
+GH178	GH	Unclassified	0	0.0
+GH178	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH179	GH	Eukaryotes	0	0.0
+GH179	GH	Bacteria	7	0.202
+GH179	GH	Archaea	0	0.0
+GH179	GH	Viruses	0	0.0
+GH179	GH	Cellular organisms only	2	0.194
+GH179	GH	Unclassified	0	0.0
+GH179	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH18	GH	Eukaryotes	18	0.306
+GH18	GH	Bacteria	4	0.116
+GH18	GH	Archaea	0	0.0
+GH18	GH	Viruses	0	0.0
+GH18	GH	Cellular organisms only	3	0.291
+GH18	GH	Unclassified	0	0.0
+GH18	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH187	GH	Eukaryotes	2	0.034
+GH187	GH	Bacteria	1	0.029
+GH187	GH	Archaea	0	0.0
+GH187	GH	Viruses	0	0.0
+GH187	GH	Cellular organisms only	0	0.0
+GH187	GH	Unclassified	0	0.0
+GH187	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH188	GH	Eukaryotes	3	0.051
+GH188	GH	Bacteria	23	0.664
+GH188	GH	Archaea	1	0.358
+GH188	GH	Viruses	0	0.0
+GH188	GH	Cellular organisms only	6	0.582
+GH188	GH	Unclassified	1	0.034
+GH188	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH19	GH	Eukaryotes	9	0.153
+GH19	GH	Bacteria	15	0.433
+GH19	GH	Archaea	0	0.0
+GH19	GH	Viruses	4	0.14
+GH19	GH	Cellular organisms only	3	0.291
+GH19	GH	Unclassified	2	0.068
+GH19	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH191	GH	Eukaryotes	0	0.0
+GH191	GH	Bacteria	1	0.029
+GH191	GH	Archaea	0	0.0
+GH191	GH	Viruses	0	0.0
+GH191	GH	Cellular organisms only	0	0.0
+GH191	GH	Unclassified	0	0.0
+GH191	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH2	GH	Eukaryotes	10	0.17
+GH2	GH	Bacteria	8	0.231
+GH2	GH	Archaea	0	0.0
+GH2	GH	Viruses	0	0.0
+GH2	GH	Cellular organisms only	4	0.388
+GH2	GH	Unclassified	2	0.068
+GH2	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH20	GH	Eukaryotes	9	0.153
+GH20	GH	Bacteria	8	0.231
+GH20	GH	Archaea	0	0.0
+GH20	GH	Viruses	0	0.0
+GH20	GH	Cellular organisms only	3	0.291
+GH20	GH	Unclassified	2	0.068
+GH20	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH23	GH	Eukaryotes	0	0.0
+GH23	GH	Bacteria	15	0.433
+GH23	GH	Archaea	0	0.0
+GH23	GH	Viruses	0	0.0
+GH23	GH	Cellular organisms only	2	0.194
+GH23	GH	Unclassified	1	0.034
+GH23	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH24	GH	Eukaryotes	41	0.696
+GH24	GH	Bacteria	18	0.52
+GH24	GH	Archaea	0	0.0
+GH24	GH	Viruses	2	0.07
+GH24	GH	Cellular organisms only	17	1.65
+GH24	GH	Unclassified	7	0.239
+GH24	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH25	GH	Eukaryotes	0	0.0
+GH25	GH	Bacteria	2	0.058
+GH25	GH	Archaea	0	0.0
+GH25	GH	Viruses	0	0.0
+GH25	GH	Cellular organisms only	0	0.0
+GH25	GH	Unclassified	1	0.034
+GH25	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH26	GH	Eukaryotes	0	0.0
+GH26	GH	Bacteria	2	0.058
+GH26	GH	Archaea	0	0.0
+GH26	GH	Viruses	0	0.0
+GH26	GH	Cellular organisms only	0	0.0
+GH26	GH	Unclassified	0	0.0
+GH26	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH27	GH	Eukaryotes	4	0.068
+GH27	GH	Bacteria	0	0.0
+GH27	GH	Archaea	0	0.0
+GH27	GH	Viruses	0	0.0
+GH27	GH	Cellular organisms only	3	0.291
+GH27	GH	Unclassified	1	0.034
+GH27	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH28	GH	Eukaryotes	3	0.051
+GH28	GH	Bacteria	1	0.029
+GH28	GH	Archaea	0	0.0
+GH28	GH	Viruses	0	0.0
+GH28	GH	Cellular organisms only	1	0.097
+GH28	GH	Unclassified	1	0.034
+GH28	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH29	GH	Eukaryotes	4	0.068
+GH29	GH	Bacteria	2	0.058
+GH29	GH	Archaea	0	0.0
+GH29	GH	Viruses	0	0.0
+GH29	GH	Cellular organisms only	1	0.097
+GH29	GH	Unclassified	0	0.0
+GH29	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH3	GH	Eukaryotes	13	0.221
+GH3	GH	Bacteria	11	0.318
+GH3	GH	Archaea	0	0.0
+GH3	GH	Viruses	0	0.0
+GH3	GH	Cellular organisms only	5	0.485
+GH3	GH	Unclassified	7	0.239
+GH3	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH30	GH	Eukaryotes	3	0.051
+GH30	GH	Bacteria	0	0.0
+GH30	GH	Archaea	0	0.0
+GH30	GH	Viruses	0	0.0
+GH30	GH	Cellular organisms only	1	0.097
+GH30	GH	Unclassified	0	0.0
+GH30	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH31	GH	Eukaryotes	18	0.306
+GH31	GH	Bacteria	0	0.0
+GH31	GH	Archaea	0	0.0
+GH31	GH	Viruses	0	0.0
+GH31	GH	Cellular organisms only	3	0.291
+GH31	GH	Unclassified	4	0.137
+GH31	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH32	GH	Eukaryotes	3	0.051
+GH32	GH	Bacteria	1	0.029
+GH32	GH	Archaea	0	0.0
+GH32	GH	Viruses	0	0.0
+GH32	GH	Cellular organisms only	0	0.0
+GH32	GH	Unclassified	0	0.0
+GH32	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH33	GH	Eukaryotes	3	0.051
+GH33	GH	Bacteria	4	0.116
+GH33	GH	Archaea	1	0.358
+GH33	GH	Viruses	0	0.0
+GH33	GH	Cellular organisms only	1	0.097
+GH33	GH	Unclassified	1	0.034
+GH33	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH35	GH	Eukaryotes	4	0.068
+GH35	GH	Bacteria	0	0.0
+GH35	GH	Archaea	0	0.0
+GH35	GH	Viruses	0	0.0
+GH35	GH	Cellular organisms only	0	0.0
+GH35	GH	Unclassified	0	0.0
+GH35	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH36	GH	Eukaryotes	1	0.017
+GH36	GH	Bacteria	2	0.058
+GH36	GH	Archaea	0	0.0
+GH36	GH	Viruses	0	0.0
+GH36	GH	Cellular organisms only	0	0.0
+GH36	GH	Unclassified	1	0.034
+GH36	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH37	GH	Eukaryotes	5	0.085
+GH37	GH	Bacteria	0	0.0
+GH37	GH	Archaea	0	0.0
+GH37	GH	Viruses	0	0.0
+GH37	GH	Cellular organisms only	0	0.0
+GH37	GH	Unclassified	0	0.0
+GH37	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH38	GH	Eukaryotes	10	0.17
+GH38	GH	Bacteria	1	0.029
+GH38	GH	Archaea	0	0.0
+GH38	GH	Viruses	0	0.0
+GH38	GH	Cellular organisms only	0	0.0
+GH38	GH	Unclassified	0	0.0
+GH38	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH39	GH	Eukaryotes	1	0.017
+GH39	GH	Bacteria	3	0.087
+GH39	GH	Archaea	0	0.0
+GH39	GH	Viruses	0	0.0
+GH39	GH	Cellular organisms only	0	0.0
+GH39	GH	Unclassified	0	0.0
+GH39	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH4	GH	Eukaryotes	0	0.0
+GH4	GH	Bacteria	3	0.087
+GH4	GH	Archaea	0	0.0
+GH4	GH	Viruses	0	0.0
+GH4	GH	Cellular organisms only	0	0.0
+GH4	GH	Unclassified	0	0.0
+GH4	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH42	GH	Eukaryotes	0	0.0
+GH42	GH	Bacteria	1	0.029
+GH42	GH	Archaea	0	0.0
+GH42	GH	Viruses	0	0.0
+GH42	GH	Cellular organisms only	0	0.0
+GH42	GH	Unclassified	0	0.0
+GH42	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH43	GH	Eukaryotes	7	0.119
+GH43	GH	Bacteria	1	0.029
+GH43	GH	Archaea	0	0.0
+GH43	GH	Viruses	0	0.0
+GH43	GH	Cellular organisms only	0	0.0
+GH43	GH	Unclassified	0	0.0
+GH43	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH47	GH	Eukaryotes	18	0.306
+GH47	GH	Bacteria	0	0.0
+GH47	GH	Archaea	0	0.0
+GH47	GH	Viruses	0	0.0
+GH47	GH	Cellular organisms only	0	0.0
+GH47	GH	Unclassified	2	0.068
+GH47	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH49	GH	Eukaryotes	0	0.0
+GH49	GH	Bacteria	2	0.058
+GH49	GH	Archaea	0	0.0
+GH49	GH	Viruses	0	0.0
+GH49	GH	Cellular organisms only	0	0.0
+GH49	GH	Unclassified	0	0.0
+GH49	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH5	GH	Eukaryotes	31	0.526
+GH5	GH	Bacteria	6	0.173
+GH5	GH	Archaea	0	0.0
+GH5	GH	Viruses	0	0.0
+GH5	GH	Cellular organisms only	5	0.485
+GH5	GH	Unclassified	3	0.102
+GH5	GH	Fungal-flagged (within Eukaryotes)	1	0.819
+GH50	GH	Eukaryotes	0	0.0
+GH50	GH	Bacteria	1	0.029
+GH50	GH	Archaea	0	0.0
+GH50	GH	Viruses	0	0.0
+GH50	GH	Cellular organisms only	0	0.0
+GH50	GH	Unclassified	0	0.0
+GH50	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH51	GH	Eukaryotes	2	0.034
+GH51	GH	Bacteria	6	0.173
+GH51	GH	Archaea	0	0.0
+GH51	GH	Viruses	0	0.0
+GH51	GH	Cellular organisms only	0	0.0
+GH51	GH	Unclassified	1	0.034
+GH51	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH53	GH	Eukaryotes	0	0.0
+GH53	GH	Bacteria	3	0.087
+GH53	GH	Archaea	0	0.0
+GH53	GH	Viruses	0	0.0
+GH53	GH	Cellular organisms only	0	0.0
+GH53	GH	Unclassified	0	0.0
+GH53	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH55	GH	Eukaryotes	0	0.0
+GH55	GH	Bacteria	1	0.029
+GH55	GH	Archaea	0	0.0
+GH55	GH	Viruses	0	0.0
+GH55	GH	Cellular organisms only	0	0.0
+GH55	GH	Unclassified	0	0.0
+GH55	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH56	GH	Eukaryotes	2	0.034
+GH56	GH	Bacteria	0	0.0
+GH56	GH	Archaea	0	0.0
+GH56	GH	Viruses	0	0.0
+GH56	GH	Cellular organisms only	0	0.0
+GH56	GH	Unclassified	0	0.0
+GH56	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH59	GH	Eukaryotes	4	0.068
+GH59	GH	Bacteria	0	0.0
+GH59	GH	Archaea	0	0.0
+GH59	GH	Viruses	0	0.0
+GH59	GH	Cellular organisms only	2	0.194
+GH59	GH	Unclassified	0	0.0
+GH59	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH6	GH	Eukaryotes	1	0.017
+GH6	GH	Bacteria	2	0.058
+GH6	GH	Archaea	0	0.0
+GH6	GH	Viruses	0	0.0
+GH6	GH	Cellular organisms only	0	0.0
+GH6	GH	Unclassified	0	0.0
+GH6	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH63	GH	Eukaryotes	2	0.034
+GH63	GH	Bacteria	0	0.0
+GH63	GH	Archaea	0	0.0
+GH63	GH	Viruses	0	0.0
+GH63	GH	Cellular organisms only	1	0.097
+GH63	GH	Unclassified	1	0.034
+GH63	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH65	GH	Eukaryotes	1	0.017
+GH65	GH	Bacteria	3	0.087
+GH65	GH	Archaea	0	0.0
+GH65	GH	Viruses	0	0.0
+GH65	GH	Cellular organisms only	0	0.0
+GH65	GH	Unclassified	0	0.0
+GH65	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH67	GH	Eukaryotes	0	0.0
+GH67	GH	Bacteria	0	0.0
+GH67	GH	Archaea	0	0.0
+GH67	GH	Viruses	0	0.0
+GH67	GH	Cellular organisms only	2	0.194
+GH67	GH	Unclassified	1	0.034
+GH67	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH7	GH	Eukaryotes	1	0.017
+GH7	GH	Bacteria	0	0.0
+GH7	GH	Archaea	0	0.0
+GH7	GH	Viruses	0	0.0
+GH7	GH	Cellular organisms only	0	0.0
+GH7	GH	Unclassified	0	0.0
+GH7	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH73	GH	Eukaryotes	0	0.0
+GH73	GH	Bacteria	35	1.011
+GH73	GH	Archaea	0	0.0
+GH73	GH	Viruses	2	0.07
+GH73	GH	Cellular organisms only	6	0.582
+GH73	GH	Unclassified	4	0.137
+GH73	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH74	GH	Eukaryotes	0	0.0
+GH74	GH	Bacteria	2	0.058
+GH74	GH	Archaea	0	0.0
+GH74	GH	Viruses	0	0.0
+GH74	GH	Cellular organisms only	0	0.0
+GH74	GH	Unclassified	0	0.0
+GH74	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH77	GH	Eukaryotes	11	0.187
+GH77	GH	Bacteria	2	0.058
+GH77	GH	Archaea	0	0.0
+GH77	GH	Viruses	0	0.0
+GH77	GH	Cellular organisms only	1	0.097
+GH77	GH	Unclassified	0	0.0
+GH77	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH78	GH	Eukaryotes	10	0.17
+GH78	GH	Bacteria	2	0.058
+GH78	GH	Archaea	0	0.0
+GH78	GH	Viruses	0	0.0
+GH78	GH	Cellular organisms only	2	0.194
+GH78	GH	Unclassified	2	0.068
+GH78	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH79	GH	Eukaryotes	5	0.085
+GH79	GH	Bacteria	0	0.0
+GH79	GH	Archaea	0	0.0
+GH79	GH	Viruses	0	0.0
+GH79	GH	Cellular organisms only	0	0.0
+GH79	GH	Unclassified	0	0.0
+GH79	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH81	GH	Eukaryotes	3	0.051
+GH81	GH	Bacteria	1	0.029
+GH81	GH	Archaea	0	0.0
+GH81	GH	Viruses	0	0.0
+GH81	GH	Cellular organisms only	0	0.0
+GH81	GH	Unclassified	1	0.034
+GH81	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH85	GH	Eukaryotes	1	0.017
+GH85	GH	Bacteria	0	0.0
+GH85	GH	Archaea	0	0.0
+GH85	GH	Viruses	0	0.0
+GH85	GH	Cellular organisms only	0	0.0
+GH85	GH	Unclassified	0	0.0
+GH85	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH88	GH	Eukaryotes	0	0.0
+GH88	GH	Bacteria	1	0.029
+GH88	GH	Archaea	0	0.0
+GH88	GH	Viruses	0	0.0
+GH88	GH	Cellular organisms only	0	0.0
+GH88	GH	Unclassified	0	0.0
+GH88	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH89	GH	Eukaryotes	1	0.017
+GH89	GH	Bacteria	0	0.0
+GH89	GH	Archaea	0	0.0
+GH89	GH	Viruses	0	0.0
+GH89	GH	Cellular organisms only	1	0.097
+GH89	GH	Unclassified	0	0.0
+GH89	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH9	GH	Eukaryotes	3	0.051
+GH9	GH	Bacteria	0	0.0
+GH9	GH	Archaea	0	0.0
+GH9	GH	Viruses	0	0.0
+GH9	GH	Cellular organisms only	0	0.0
+GH9	GH	Unclassified	0	0.0
+GH9	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH92	GH	Eukaryotes	2	0.034
+GH92	GH	Bacteria	3	0.087
+GH92	GH	Archaea	0	0.0
+GH92	GH	Viruses	0	0.0
+GH92	GH	Cellular organisms only	0	0.0
+GH92	GH	Unclassified	0	0.0
+GH92	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH95	GH	Eukaryotes	0	0.0
+GH95	GH	Bacteria	2	0.058
+GH95	GH	Archaea	0	0.0
+GH95	GH	Viruses	0	0.0
+GH95	GH	Cellular organisms only	0	0.0
+GH95	GH	Unclassified	1	0.034
+GH95	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GH99	GH	Eukaryotes	0	0.0
+GH99	GH	Bacteria	1	0.029
+GH99	GH	Archaea	0	0.0
+GH99	GH	Viruses	0	0.0
+GH99	GH	Cellular organisms only	0	0.0
+GH99	GH	Unclassified	0	0.0
+GH99	GH	Fungal-flagged (within Eukaryotes)	0	0.0
+GT1	GT	Eukaryotes	4	0.068
+GT1	GT	Bacteria	1	0.029
+GT1	GT	Archaea	0	0.0
+GT1	GT	Viruses	0	0.0
+GT1	GT	Cellular organisms only	0	0.0
+GT1	GT	Unclassified	0	0.0
+GT1	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT10	GT	Eukaryotes	7	0.119
+GT10	GT	Bacteria	22	0.635
+GT10	GT	Archaea	0	0.0
+GT10	GT	Viruses	6	0.209
+GT10	GT	Cellular organisms only	7	0.68
+GT10	GT	Unclassified	4	0.137
+GT10	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT102	GT	Eukaryotes	5	0.085
+GT102	GT	Bacteria	3	0.087
+GT102	GT	Archaea	0	0.0
+GT102	GT	Viruses	1	0.035
+GT102	GT	Cellular organisms only	0	0.0
+GT102	GT	Unclassified	2	0.068
+GT102	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT104	GT	Eukaryotes	0	0.0
+GT104	GT	Bacteria	1	0.029
+GT104	GT	Archaea	0	0.0
+GT104	GT	Viruses	0	0.0
+GT104	GT	Cellular organisms only	0	0.0
+GT104	GT	Unclassified	0	0.0
+GT104	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT105	GT	Eukaryotes	10	0.17
+GT105	GT	Bacteria	1	0.029
+GT105	GT	Archaea	0	0.0
+GT105	GT	Viruses	0	0.0
+GT105	GT	Cellular organisms only	0	0.0
+GT105	GT	Unclassified	0	0.0
+GT105	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT11	GT	Eukaryotes	1	0.017
+GT11	GT	Bacteria	10	0.289
+GT11	GT	Archaea	0	0.0
+GT11	GT	Viruses	42	1.465
+GT11	GT	Cellular organisms only	9	0.874
+GT11	GT	Unclassified	7	0.239
+GT11	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT111	GT	Eukaryotes	0	0.0
+GT111	GT	Bacteria	10	0.289
+GT111	GT	Archaea	0	0.0
+GT111	GT	Viruses	0	0.0
+GT111	GT	Cellular organisms only	1	0.097
+GT111	GT	Unclassified	0	0.0
+GT111	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT112	GT	Eukaryotes	0	0.0
+GT112	GT	Bacteria	4	0.116
+GT112	GT	Archaea	0	0.0
+GT112	GT	Viruses	0	0.0
+GT112	GT	Cellular organisms only	0	0.0
+GT112	GT	Unclassified	0	0.0
+GT112	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT114	GT	Eukaryotes	2	0.034
+GT114	GT	Bacteria	8	0.231
+GT114	GT	Archaea	1	0.358
+GT114	GT	Viruses	5	0.174
+GT114	GT	Cellular organisms only	8	0.777
+GT114	GT	Unclassified	4	0.137
+GT114	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT116	GT	Eukaryotes	1	0.017
+GT116	GT	Bacteria	5	0.144
+GT116	GT	Archaea	0	0.0
+GT116	GT	Viruses	5	0.174
+GT116	GT	Cellular organisms only	1	0.097
+GT116	GT	Unclassified	5	0.171
+GT116	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT117	GT	Eukaryotes	3	0.051
+GT117	GT	Bacteria	4	0.116
+GT117	GT	Archaea	0	0.0
+GT117	GT	Viruses	0	0.0
+GT117	GT	Cellular organisms only	0	0.0
+GT117	GT	Unclassified	0	0.0
+GT117	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT118	GT	Eukaryotes	0	0.0
+GT118	GT	Bacteria	2	0.058
+GT118	GT	Archaea	0	0.0
+GT118	GT	Viruses	0	0.0
+GT118	GT	Cellular organisms only	0	0.0
+GT118	GT	Unclassified	2	0.068
+GT118	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT119	GT	Eukaryotes	0	0.0
+GT119	GT	Bacteria	27	0.78
+GT119	GT	Archaea	0	0.0
+GT119	GT	Viruses	0	0.0
+GT119	GT	Cellular organisms only	2	0.194
+GT119	GT	Unclassified	0	0.0
+GT119	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT121	GT	Eukaryotes	0	0.0
+GT121	GT	Bacteria	3	0.087
+GT121	GT	Archaea	0	0.0
+GT121	GT	Viruses	0	0.0
+GT121	GT	Cellular organisms only	0	0.0
+GT121	GT	Unclassified	0	0.0
+GT121	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT122	GT	Eukaryotes	0	0.0
+GT122	GT	Bacteria	1	0.029
+GT122	GT	Archaea	0	0.0
+GT122	GT	Viruses	0	0.0
+GT122	GT	Cellular organisms only	0	0.0
+GT122	GT	Unclassified	0	0.0
+GT122	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT126	GT	Eukaryotes	0	0.0
+GT126	GT	Bacteria	1	0.029
+GT126	GT	Archaea	0	0.0
+GT126	GT	Viruses	0	0.0
+GT126	GT	Cellular organisms only	0	0.0
+GT126	GT	Unclassified	0	0.0
+GT126	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT128	GT	Eukaryotes	0	0.0
+GT128	GT	Bacteria	1	0.029
+GT128	GT	Archaea	0	0.0
+GT128	GT	Viruses	0	0.0
+GT128	GT	Cellular organisms only	0	0.0
+GT128	GT	Unclassified	0	0.0
+GT128	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT13	GT	Eukaryotes	3	0.051
+GT13	GT	Bacteria	0	0.0
+GT13	GT	Archaea	0	0.0
+GT13	GT	Viruses	0	0.0
+GT13	GT	Cellular organisms only	0	0.0
+GT13	GT	Unclassified	1	0.034
+GT13	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT131	GT	Eukaryotes	0	0.0
+GT131	GT	Bacteria	1	0.029
+GT131	GT	Archaea	0	0.0
+GT131	GT	Viruses	0	0.0
+GT131	GT	Cellular organisms only	0	0.0
+GT131	GT	Unclassified	0	0.0
+GT131	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT14	GT	Eukaryotes	8	0.136
+GT14	GT	Bacteria	0	0.0
+GT14	GT	Archaea	0	0.0
+GT14	GT	Viruses	0	0.0
+GT14	GT	Cellular organisms only	1	0.097
+GT14	GT	Unclassified	0	0.0
+GT14	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT15	GT	Eukaryotes	2	0.034
+GT15	GT	Bacteria	1	0.029
+GT15	GT	Archaea	0	0.0
+GT15	GT	Viruses	0	0.0
+GT15	GT	Cellular organisms only	3	0.291
+GT15	GT	Unclassified	0	0.0
+GT15	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT16	GT	Eukaryotes	2	0.034
+GT16	GT	Bacteria	0	0.0
+GT16	GT	Archaea	0	0.0
+GT16	GT	Viruses	0	0.0
+GT16	GT	Cellular organisms only	0	0.0
+GT16	GT	Unclassified	0	0.0
+GT16	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT17	GT	Eukaryotes	1	0.017
+GT17	GT	Bacteria	23	0.664
+GT17	GT	Archaea	0	0.0
+GT17	GT	Viruses	1	0.035
+GT17	GT	Cellular organisms only	3	0.291
+GT17	GT	Unclassified	4	0.137
+GT17	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT19	GT	Eukaryotes	0	0.0
+GT19	GT	Bacteria	7	0.202
+GT19	GT	Archaea	0	0.0
+GT19	GT	Viruses	0	0.0
+GT19	GT	Cellular organisms only	1	0.097
+GT19	GT	Unclassified	0	0.0
+GT19	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT2	GT	Eukaryotes	27	0.458
+GT2	GT	Bacteria	233	6.728
+GT2	GT	Archaea	14	5.011
+GT2	GT	Viruses	33	1.151
+GT2	GT	Cellular organisms only	40	3.883
+GT2	GT	Unclassified	45	1.537
+GT2	GT	Fungal-flagged (within Eukaryotes)	1	0.819
+GT20	GT	Eukaryotes	17	0.289
+GT20	GT	Bacteria	3	0.087
+GT20	GT	Archaea	0	0.0
+GT20	GT	Viruses	0	0.0
+GT20	GT	Cellular organisms only	2	0.194
+GT20	GT	Unclassified	0	0.0
+GT20	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT21	GT	Eukaryotes	5	0.085
+GT21	GT	Bacteria	0	0.0
+GT21	GT	Archaea	0	0.0
+GT21	GT	Viruses	0	0.0
+GT21	GT	Cellular organisms only	0	0.0
+GT21	GT	Unclassified	0	0.0
+GT21	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT22	GT	Eukaryotes	13	0.221
+GT22	GT	Bacteria	1	0.029
+GT22	GT	Archaea	0	0.0
+GT22	GT	Viruses	0	0.0
+GT22	GT	Cellular organisms only	0	0.0
+GT22	GT	Unclassified	5	0.171
+GT22	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT23	GT	Eukaryotes	3	0.051
+GT23	GT	Bacteria	0	0.0
+GT23	GT	Archaea	0	0.0
+GT23	GT	Viruses	0	0.0
+GT23	GT	Cellular organisms only	1	0.097
+GT23	GT	Unclassified	0	0.0
+GT23	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT24	GT	Eukaryotes	7	0.119
+GT24	GT	Bacteria	0	0.0
+GT24	GT	Archaea	0	0.0
+GT24	GT	Viruses	0	0.0
+GT24	GT	Cellular organisms only	0	0.0
+GT24	GT	Unclassified	0	0.0
+GT24	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT25	GT	Eukaryotes	13	0.221
+GT25	GT	Bacteria	20	0.578
+GT25	GT	Archaea	0	0.0
+GT25	GT	Viruses	28	0.977
+GT25	GT	Cellular organisms only	10	0.971
+GT25	GT	Unclassified	25	0.854
+GT25	GT	Fungal-flagged (within Eukaryotes)	2	1.638
+GT26	GT	Eukaryotes	0	0.0
+GT26	GT	Bacteria	3	0.087
+GT26	GT	Archaea	0	0.0
+GT26	GT	Viruses	0	0.0
+GT26	GT	Cellular organisms only	0	0.0
+GT26	GT	Unclassified	0	0.0
+GT26	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT27	GT	Eukaryotes	6	0.102
+GT27	GT	Bacteria	0	0.0
+GT27	GT	Archaea	0	0.0
+GT27	GT	Viruses	0	0.0
+GT27	GT	Cellular organisms only	0	0.0
+GT27	GT	Unclassified	0	0.0
+GT27	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT28	GT	Eukaryotes	9	0.153
+GT28	GT	Bacteria	8	0.231
+GT28	GT	Archaea	0	0.0
+GT28	GT	Viruses	0	0.0
+GT28	GT	Cellular organisms only	0	0.0
+GT28	GT	Unclassified	2	0.068
+GT28	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT29	GT	Eukaryotes	20	0.34
+GT29	GT	Bacteria	0	0.0
+GT29	GT	Archaea	0	0.0
+GT29	GT	Viruses	0	0.0
+GT29	GT	Cellular organisms only	0	0.0
+GT29	GT	Unclassified	11	0.376
+GT29	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT3	GT	Eukaryotes	0	0.0
+GT3	GT	Bacteria	0	0.0
+GT3	GT	Archaea	0	0.0
+GT3	GT	Viruses	0	0.0
+GT3	GT	Cellular organisms only	0	0.0
+GT3	GT	Unclassified	1	0.034
+GT3	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT30	GT	Eukaryotes	1	0.017
+GT30	GT	Bacteria	8	0.231
+GT30	GT	Archaea	0	0.0
+GT30	GT	Viruses	0	0.0
+GT30	GT	Cellular organisms only	3	0.291
+GT30	GT	Unclassified	0	0.0
+GT30	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT31	GT	Eukaryotes	17	0.289
+GT31	GT	Bacteria	2	0.058
+GT31	GT	Archaea	0	0.0
+GT31	GT	Viruses	0	0.0
+GT31	GT	Cellular organisms only	0	0.0
+GT31	GT	Unclassified	1	0.034
+GT31	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT32	GT	Eukaryotes	26	0.441
+GT32	GT	Bacteria	19	0.549
+GT32	GT	Archaea	0	0.0
+GT32	GT	Viruses	5	0.174
+GT32	GT	Cellular organisms only	21	2.039
+GT32	GT	Unclassified	2	0.068
+GT32	GT	Fungal-flagged (within Eukaryotes)	1	0.819
+GT33	GT	Eukaryotes	5	0.085
+GT33	GT	Bacteria	0	0.0
+GT33	GT	Archaea	0	0.0
+GT33	GT	Viruses	0	0.0
+GT33	GT	Cellular organisms only	0	0.0
+GT33	GT	Unclassified	1	0.034
+GT33	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT34	GT	Eukaryotes	7	0.119
+GT34	GT	Bacteria	0	0.0
+GT34	GT	Archaea	0	0.0
+GT34	GT	Viruses	7	0.244
+GT34	GT	Cellular organisms only	0	0.0
+GT34	GT	Unclassified	2	0.068
+GT34	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT35	GT	Eukaryotes	10	0.17
+GT35	GT	Bacteria	1	0.029
+GT35	GT	Archaea	0	0.0
+GT35	GT	Viruses	0	0.0
+GT35	GT	Cellular organisms only	1	0.097
+GT35	GT	Unclassified	2	0.068
+GT35	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT39	GT	Eukaryotes	0	0.0
+GT39	GT	Bacteria	1	0.029
+GT39	GT	Archaea	0	0.0
+GT39	GT	Viruses	0	0.0
+GT39	GT	Cellular organisms only	0	0.0
+GT39	GT	Unclassified	0	0.0
+GT39	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT4	GT	Eukaryotes	25	0.424
+GT4	GT	Bacteria	153	4.418
+GT4	GT	Archaea	5	1.79
+GT4	GT	Viruses	9	0.314
+GT4	GT	Cellular organisms only	23	2.233
+GT4	GT	Unclassified	29	0.99
+GT4	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT41	GT	Eukaryotes	10	0.17
+GT41	GT	Bacteria	6	0.173
+GT41	GT	Archaea	0	0.0
+GT41	GT	Viruses	0	0.0
+GT41	GT	Cellular organisms only	9	0.874
+GT41	GT	Unclassified	0	0.0
+GT41	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT43	GT	Eukaryotes	4	0.068
+GT43	GT	Bacteria	0	0.0
+GT43	GT	Archaea	0	0.0
+GT43	GT	Viruses	0	0.0
+GT43	GT	Cellular organisms only	0	0.0
+GT43	GT	Unclassified	0	0.0
+GT43	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT47	GT	Eukaryotes	16	0.272
+GT47	GT	Bacteria	1	0.029
+GT47	GT	Archaea	0	0.0
+GT47	GT	Viruses	7	0.244
+GT47	GT	Cellular organisms only	2	0.194
+GT47	GT	Unclassified	0	0.0
+GT47	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT48	GT	Eukaryotes	5	0.085
+GT48	GT	Bacteria	0	0.0
+GT48	GT	Archaea	0	0.0
+GT48	GT	Viruses	0	0.0
+GT48	GT	Cellular organisms only	0	0.0
+GT48	GT	Unclassified	3	0.102
+GT48	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT49	GT	Eukaryotes	9	0.153
+GT49	GT	Bacteria	0	0.0
+GT49	GT	Archaea	0	0.0
+GT49	GT	Viruses	0	0.0
+GT49	GT	Cellular organisms only	0	0.0
+GT49	GT	Unclassified	1	0.034
+GT49	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT5	GT	Eukaryotes	31	0.526
+GT5	GT	Bacteria	4	0.116
+GT5	GT	Archaea	0	0.0
+GT5	GT	Viruses	0	0.0
+GT5	GT	Cellular organisms only	0	0.0
+GT5	GT	Unclassified	5	0.171
+GT5	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT50	GT	Eukaryotes	5	0.085
+GT50	GT	Bacteria	0	0.0
+GT50	GT	Archaea	0	0.0
+GT50	GT	Viruses	0	0.0
+GT50	GT	Cellular organisms only	0	0.0
+GT50	GT	Unclassified	0	0.0
+GT50	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT51	GT	Eukaryotes	2	0.034
+GT51	GT	Bacteria	18	0.52
+GT51	GT	Archaea	0	0.0
+GT51	GT	Viruses	0	0.0
+GT51	GT	Cellular organisms only	0	0.0
+GT51	GT	Unclassified	1	0.034
+GT51	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT52	GT	Eukaryotes	0	0.0
+GT52	GT	Bacteria	1	0.029
+GT52	GT	Archaea	0	0.0
+GT52	GT	Viruses	0	0.0
+GT52	GT	Cellular organisms only	0	0.0
+GT52	GT	Unclassified	0	0.0
+GT52	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT57	GT	Eukaryotes	8	0.136
+GT57	GT	Bacteria	0	0.0
+GT57	GT	Archaea	0	0.0
+GT57	GT	Viruses	0	0.0
+GT57	GT	Cellular organisms only	0	0.0
+GT57	GT	Unclassified	1	0.034
+GT57	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT58	GT	Eukaryotes	7	0.119
+GT58	GT	Bacteria	0	0.0
+GT58	GT	Archaea	0	0.0
+GT58	GT	Viruses	0	0.0
+GT58	GT	Cellular organisms only	0	0.0
+GT58	GT	Unclassified	1	0.034
+GT58	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT59	GT	Eukaryotes	0	0.0
+GT59	GT	Bacteria	0	0.0
+GT59	GT	Archaea	0	0.0
+GT59	GT	Viruses	0	0.0
+GT59	GT	Cellular organisms only	0	0.0
+GT59	GT	Unclassified	1	0.034
+GT59	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT6	GT	Eukaryotes	0	0.0
+GT6	GT	Bacteria	1	0.029
+GT6	GT	Archaea	0	0.0
+GT6	GT	Viruses	6	0.209
+GT6	GT	Cellular organisms only	1	0.097
+GT6	GT	Unclassified	0	0.0
+GT6	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT60	GT	Eukaryotes	7	0.119
+GT60	GT	Bacteria	9	0.26
+GT60	GT	Archaea	0	0.0
+GT60	GT	Viruses	0	0.0
+GT60	GT	Cellular organisms only	1	0.097
+GT60	GT	Unclassified	2	0.068
+GT60	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT61	GT	Eukaryotes	2	0.034
+GT61	GT	Bacteria	1	0.029
+GT61	GT	Archaea	0	0.0
+GT61	GT	Viruses	0	0.0
+GT61	GT	Cellular organisms only	3	0.291
+GT61	GT	Unclassified	1	0.034
+GT61	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT63	GT	Eukaryotes	0	0.0
+GT63	GT	Bacteria	0	0.0
+GT63	GT	Archaea	0	0.0
+GT63	GT	Viruses	3	0.105
+GT63	GT	Cellular organisms only	0	0.0
+GT63	GT	Unclassified	0	0.0
+GT63	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT64	GT	Eukaryotes	4	0.068
+GT64	GT	Bacteria	0	0.0
+GT64	GT	Archaea	0	0.0
+GT64	GT	Viruses	0	0.0
+GT64	GT	Cellular organisms only	0	0.0
+GT64	GT	Unclassified	0	0.0
+GT64	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT66	GT	Eukaryotes	5	0.085
+GT66	GT	Bacteria	0	0.0
+GT66	GT	Archaea	2	0.716
+GT66	GT	Viruses	0	0.0
+GT66	GT	Cellular organisms only	0	0.0
+GT66	GT	Unclassified	0	0.0
+GT66	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT68	GT	Eukaryotes	3	0.051
+GT68	GT	Bacteria	0	0.0
+GT68	GT	Archaea	0	0.0
+GT68	GT	Viruses	0	0.0
+GT68	GT	Cellular organisms only	0	0.0
+GT68	GT	Unclassified	1	0.034
+GT68	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT69	GT	Eukaryotes	1	0.017
+GT69	GT	Bacteria	0	0.0
+GT69	GT	Archaea	0	0.0
+GT69	GT	Viruses	0	0.0
+GT69	GT	Cellular organisms only	0	0.0
+GT69	GT	Unclassified	0	0.0
+GT69	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT7	GT	Eukaryotes	21	0.357
+GT7	GT	Bacteria	0	0.0
+GT7	GT	Archaea	0	0.0
+GT7	GT	Viruses	14	0.488
+GT7	GT	Cellular organisms only	1	0.097
+GT7	GT	Unclassified	3	0.102
+GT7	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT71	GT	Eukaryotes	3	0.051
+GT71	GT	Bacteria	0	0.0
+GT71	GT	Archaea	0	0.0
+GT71	GT	Viruses	0	0.0
+GT71	GT	Cellular organisms only	0	0.0
+GT71	GT	Unclassified	1	0.034
+GT71	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT72	GT	Eukaryotes	0	0.0
+GT72	GT	Bacteria	0	0.0
+GT72	GT	Archaea	0	0.0
+GT72	GT	Viruses	5	0.174
+GT72	GT	Cellular organisms only	0	0.0
+GT72	GT	Unclassified	0	0.0
+GT72	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT74	GT	Eukaryotes	0	0.0
+GT74	GT	Bacteria	1	0.029
+GT74	GT	Archaea	0	0.0
+GT74	GT	Viruses	0	0.0
+GT74	GT	Cellular organisms only	0	0.0
+GT74	GT	Unclassified	1	0.034
+GT74	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT75	GT	Eukaryotes	1	0.017
+GT75	GT	Bacteria	3	0.087
+GT75	GT	Archaea	0	0.0
+GT75	GT	Viruses	0	0.0
+GT75	GT	Cellular organisms only	0	0.0
+GT75	GT	Unclassified	1	0.034
+GT75	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT76	GT	Eukaryotes	6	0.102
+GT76	GT	Bacteria	0	0.0
+GT76	GT	Archaea	0	0.0
+GT76	GT	Viruses	0	0.0
+GT76	GT	Cellular organisms only	0	0.0
+GT76	GT	Unclassified	2	0.068
+GT76	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT77	GT	Eukaryotes	36	0.611
+GT77	GT	Bacteria	1	0.029
+GT77	GT	Archaea	0	0.0
+GT77	GT	Viruses	1	0.035
+GT77	GT	Cellular organisms only	0	0.0
+GT77	GT	Unclassified	4	0.137
+GT77	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT8	GT	Eukaryotes	9	0.153
+GT8	GT	Bacteria	10	0.289
+GT8	GT	Archaea	0	0.0
+GT8	GT	Viruses	0	0.0
+GT8	GT	Cellular organisms only	3	0.291
+GT8	GT	Unclassified	5	0.171
+GT8	GT	Fungal-flagged (within Eukaryotes)	1	0.819
+GT81	GT	Eukaryotes	0	0.0
+GT81	GT	Bacteria	5	0.144
+GT81	GT	Archaea	0	0.0
+GT81	GT	Viruses	0	0.0
+GT81	GT	Cellular organisms only	0	0.0
+GT81	GT	Unclassified	0	0.0
+GT81	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT83	GT	Eukaryotes	0	0.0
+GT83	GT	Bacteria	5	0.144
+GT83	GT	Archaea	0	0.0
+GT83	GT	Viruses	0	0.0
+GT83	GT	Cellular organisms only	0	0.0
+GT83	GT	Unclassified	2	0.068
+GT83	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT87	GT	Eukaryotes	0	0.0
+GT87	GT	Bacteria	0	0.0
+GT87	GT	Archaea	0	0.0
+GT87	GT	Viruses	0	0.0
+GT87	GT	Cellular organisms only	0	0.0
+GT87	GT	Unclassified	1	0.034
+GT87	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT9	GT	Eukaryotes	0	0.0
+GT9	GT	Bacteria	17	0.491
+GT9	GT	Archaea	2	0.716
+GT9	GT	Viruses	0	0.0
+GT9	GT	Cellular organisms only	1	0.097
+GT9	GT	Unclassified	4	0.137
+GT9	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT90	GT	Eukaryotes	30	0.509
+GT90	GT	Bacteria	3	0.087
+GT90	GT	Archaea	0	0.0
+GT90	GT	Viruses	10	0.349
+GT90	GT	Cellular organisms only	4	0.388
+GT90	GT	Unclassified	6	0.205
+GT90	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT92	GT	Eukaryotes	2	0.034
+GT92	GT	Bacteria	2	0.058
+GT92	GT	Archaea	0	0.0
+GT92	GT	Viruses	0	0.0
+GT92	GT	Cellular organisms only	0	0.0
+GT92	GT	Unclassified	1	0.034
+GT92	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT94	GT	Eukaryotes	0	0.0
+GT94	GT	Bacteria	1	0.029
+GT94	GT	Archaea	0	0.0
+GT94	GT	Viruses	0	0.0
+GT94	GT	Cellular organisms only	0	0.0
+GT94	GT	Unclassified	0	0.0
+GT94	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT95	GT	Eukaryotes	18	0.306
+GT95	GT	Bacteria	0	0.0
+GT95	GT	Archaea	0	0.0
+GT95	GT	Viruses	0	0.0
+GT95	GT	Cellular organisms only	0	0.0
+GT95	GT	Unclassified	1	0.034
+GT95	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+GT96	GT	Eukaryotes	6	0.102
+GT96	GT	Bacteria	0	0.0
+GT96	GT	Archaea	0	0.0
+GT96	GT	Viruses	0	0.0
+GT96	GT	Cellular organisms only	0	0.0
+GT96	GT	Unclassified	1	0.034
+GT96	GT	Fungal-flagged (within Eukaryotes)	0	0.0
+PL1	PL	Eukaryotes	0	0.0
+PL1	PL	Bacteria	0	0.0
+PL1	PL	Archaea	0	0.0
+PL1	PL	Viruses	1	0.035
+PL1	PL	Cellular organisms only	0	0.0
+PL1	PL	Unclassified	1	0.034
+PL1	PL	Fungal-flagged (within Eukaryotes)	0	0.0
+PL12	PL	Eukaryotes	0	0.0
+PL12	PL	Bacteria	1	0.029
+PL12	PL	Archaea	0	0.0
+PL12	PL	Viruses	0	0.0
+PL12	PL	Cellular organisms only	0	0.0
+PL12	PL	Unclassified	0	0.0
+PL12	PL	Fungal-flagged (within Eukaryotes)	0	0.0
+PL14	PL	Eukaryotes	3	0.051
+PL14	PL	Bacteria	0	0.0
+PL14	PL	Archaea	0	0.0
+PL14	PL	Viruses	0	0.0
+PL14	PL	Cellular organisms only	2	0.194
+PL14	PL	Unclassified	0	0.0
+PL14	PL	Fungal-flagged (within Eukaryotes)	2	1.638
+PL22	PL	Eukaryotes	0	0.0
+PL22	PL	Bacteria	1	0.029
+PL22	PL	Archaea	0	0.0
+PL22	PL	Viruses	0	0.0
+PL22	PL	Cellular organisms only	0	0.0
+PL22	PL	Unclassified	0	0.0
+PL22	PL	Fungal-flagged (within Eukaryotes)	0	0.0
+PL29	PL	Eukaryotes	1	0.017
+PL29	PL	Bacteria	1	0.029
+PL29	PL	Archaea	0	0.0
+PL29	PL	Viruses	0	0.0
+PL29	PL	Cellular organisms only	1	0.097
+PL29	PL	Unclassified	0	0.0
+PL29	PL	Fungal-flagged (within Eukaryotes)	0	0.0
+PL31	PL	Eukaryotes	0	0.0
+PL31	PL	Bacteria	2	0.058
+PL31	PL	Archaea	0	0.0
+PL31	PL	Viruses	0	0.0
+PL31	PL	Cellular organisms only	1	0.097
+PL31	PL	Unclassified	0	0.0
+PL31	PL	Fungal-flagged (within Eukaryotes)	0	0.0
+PL41	PL	Eukaryotes	2	0.034
+PL41	PL	Bacteria	0	0.0
+PL41	PL	Archaea	0	0.0
+PL41	PL	Viruses	0	0.0
+PL41	PL	Cellular organisms only	0	0.0
+PL41	PL	Unclassified	0	0.0
+PL41	PL	Fungal-flagged (within Eukaryotes)	0	0.0
+PL6	PL	Eukaryotes	0	0.0
+PL6	PL	Bacteria	1	0.029
+PL6	PL	Archaea	0	0.0
+PL6	PL	Viruses	0	0.0
+PL6	PL	Cellular organisms only	0	0.0
+PL6	PL	Unclassified	0	0.0
+PL6	PL	Fungal-flagged (within Eukaryotes)	0	0.0
+PL7	PL	Eukaryotes	0	0.0
+PL7	PL	Bacteria	1	0.029
+PL7	PL	Archaea	0	0.0
+PL7	PL	Viruses	0	0.0
+PL7	PL	Cellular organisms only	0	0.0
+PL7	PL	Unclassified	0	0.0
+PL7	PL	Fungal-flagged (within Eukaryotes)	0	0.0
+PL9	PL	Eukaryotes	0	0.0
+PL9	PL	Bacteria	1	0.029
+PL9	PL	Archaea	0	0.0
+PL9	PL	Viruses	0	0.0
+PL9	PL	Cellular organisms only	0	0.0
+PL9	PL	Unclassified	2	0.068
+PL9	PL	Fungal-flagged (within Eukaryotes)	0	0.0

@@ -1,0 +1,26 @@
+DATASET_MULTIBAR
+SEPARATOR COMMA
+DATASET_LABEL,Proteins
+COLOR,#52514e
+FIELD_LABELS,Fungal supported,Fungal weak,Other eukaryotes,Bacteria,Viruses,Archaea
+FIELD_COLORS,#eb6834,#f9cdb9,#2a78d6,#1baf7a,#eda100,#e87ba4
+ALIGN_FIELDS,0
+DATA
+Ascomycota,3527,26895,0,0,0,0
+Basidiomycota,360,4791,0,0,0,0
+Dikarya_no_phylum,175,1224,0,0,0,0
+Mucoromycota,68,3256,0,0,0,0
+Kickxellomycota,12,3059,0,0,0,0
+Glomeromycota,104,1778,0,0,0,0
+Chytridiomycota,44,1614,0,0,0,0
+Microsporidia,9,908,0,0,0,0
+Olpidiomycota,0,745,0,0,0,0
+Mortierellomycota,11,263,0,0,0,0
+Blastocladiomycota,1,230,0,0,0,0
+Monoblepharomycota,3,198,0,0,0,0
+Basidiobolomycota,2,89,0,0,0,0
+Entomophthoromycota,1,90,0,0,0,0
+Rozellomycota,3,81,0,0,0,0
+Neocallimastigomycota,2,75,0,0,0,0
+Zoopagomycota,0,23,0,0,0,0
+Fungi_no_phylum,435,3158,0,0,0,0

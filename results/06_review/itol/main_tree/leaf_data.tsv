@@ -1,0 +1,1136 @@
+id	label	kind	depth	group	lineage	lineage_legend	lineage_color	highlight	proteins	supported	weak	single_hit	nonfungal_hits	median_identity	assemblies	basin_Atlantic	basin_Pacific	basin_Indian	basin_Southern	basin_Arctic	basin_Mediterranean
+Mamiellales	Mamiellales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1284443	0	0	0	0		1019	340	481	6	74	93	25
+Dolichomastigales	Dolichomastigales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	95	0	0	0	0		88	16	26	0	15	31	0
+Mamiellophyceae_no_finer_call	Mamiellophyceae (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		5	3	2	0	0	0	0
+Chlorellales	Chlorellales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	12614	0	0	0	0		632	215	257	0	60	84	16
+Trebouxiales	Trebouxiales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1233	0	0	0	0		279	51	135	0	44	42	7
+Prasiolales	Prasiolales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	18	0	0	0	0		18	9	2	0	0	7	0
+Trebouxiophyceae_no_finer_call	Trebouxiophyceae (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	16322	0	0	0	0		675	214	310	2	63	72	14
+Chlamydomonadales	Chlamydomonadales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	9214	0	0	0	0		831	255	413	1	73	69	20
+Sphaeropleales	Sphaeropleales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3753	0	0	0	0		399	124	177	1	51	43	3
+Chaetophorales	Chaetophorales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	0	2	0	1	0	0
+Chlorophyceae_no_finer_call	Chlorophyceae (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1059	0	0	0	0		202	40	110	1	21	21	9
+Chloropicales	Chloropicales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	10833	0	0	0	0		484	172	200	8	47	49	8
+Pyramimonadales	Pyramimonadales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	7950	0	0	0	0		716	220	329	1	78	73	15
+Pseudoscourfieldiales	Pseudoscourfieldiales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1318	0	0	0	0		328	100	136	1	39	49	3
+Ulvales	Ulvales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	548	0	0	0	0		40	6	25	1	2	6	0
+Bryopsidales	Bryopsidales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	426	0	0	0	0		167	34	73	1	22	35	2
+Ulotrichales	Ulotrichales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	9	0	0	0	0		6	4	2	0	0	0	0
+Dasycladales	Dasycladales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		5	0	5	0	0	0	0
+Ulvophyceae_no_finer_call	Ulvophyceae (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	7	0	0	0	0		5	0	5	0	0	0	0
+other_Ulvophyceae	other Ulvophyceae	folded	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	1	0	0	0	0	0
+Nephroselmidales	Nephroselmidales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	127	0	0	0	0		89	34	55	0	0	0	0
+Chlorophyta_no_finer_call	Chlorophyta (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	25404	0	0	0	0		777	273	332	6	65	71	30
+other_Chlorophyta	other Chlorophyta	folded	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	0	2	0	0	0	0
+Poales	Poales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	11392	0	0	0	0		1125	430	471	47	62	86	29
+Fabales	Fabales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	7870	0	0	0	0		1361	501	591	70	69	101	29
+Asterales	Asterales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5949	0	0	0	0		1147	418	484	47	71	100	27
+Lamiales	Lamiales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1854	0	0	0	0		632	244	229	34	49	65	11
+Rosales	Rosales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1736	0	0	0	0		511	194	179	8	52	61	17
+Malpighiales	Malpighiales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1144	0	0	0	0		407	132	148	3	47	69	8
+Malvales	Malvales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1114	0	0	0	0		502	179	163	36	45	71	8
+Vitales	Vitales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	946	0	0	0	0		561	202	257	19	18	46	19
+Brassicales	Brassicales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	858	0	0	0	0		500	112	278	4	42	54	10
+Solanales	Solanales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	838	0	0	0	0		369	130	135	2	41	55	6
+Asparagales	Asparagales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	759	0	0	0	0		390	139	137	7	44	56	7
+Alismatales	Alismatales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	572	0	0	0	0		242	81	88	1	28	41	3
+Caryophyllales	Caryophyllales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	565	0	0	0	0		377	148	126	12	32	53	6
+Myrtales	Myrtales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	556	0	0	0	0		276	94	97	2	39	40	4
+Zingiberales	Zingiberales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	495	0	0	0	0		218	66	75	1	24	46	6
+Ericales	Ericales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	368	0	0	0	0		244	83	94	1	35	27	4
+Ranunculales	Ranunculales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	353	0	0	0	0		253	74	101	3	33	37	5
+Sapindales	Sapindales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	344	0	0	0	0		208	64	75	1	22	41	5
+Fagales	Fagales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	342	0	0	0	0		231	95	79	3	23	25	6
+Oxalidales	Oxalidales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	340	0	0	0	0		236	81	62	0	45	43	5
+Cucurbitales	Cucurbitales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	191	0	0	0	0		138	45	34	0	26	30	3
+Laurales	Laurales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	133	0	0	0	0		102	23	33	0	22	23	1
+Proteales	Proteales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	94	0	0	0	0		86	25	32	2	14	13	0
+Gentianales	Gentianales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	86	0	0	0	0		69	22	31	0	8	8	0
+Escalloniales	Escalloniales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	85	0	0	0	0		71	24	33	1	0	12	1
+Piperales	Piperales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	78	0	0	0	0		74	35	22	1	6	9	1
+Aquifoliales	Aquifoliales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	76	0	0	0	0		66	16	26	0	19	5	0
+Amborellales	Amborellales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	67	0	0	0	0		66	6	15	0	21	24	0
+Arecales	Arecales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	54	0	0	0	0		49	18	17	0	2	12	0
+Saxifragales	Saxifragales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	52	0	0	0	0		45	3	22	1	16	2	1
+Dilleniales	Dilleniales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	49	0	0	0	0		45	10	18	0	10	7	0
+Dioscoreales	Dioscoreales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	45	0	0	0	0		39	13	9	0	6	11	0
+Acorales	Acorales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	39	0	0	0	0		38	11	18	0	6	2	1
+Boraginales	Boraginales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	33	0	0	0	0		29	8	13	2	2	4	0
+Apiales	Apiales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	22	0	0	0	0		22	10	8	0	3	1	0
+Celastrales	Celastrales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	14	0	0	0	0		14	11	1	0	1	0	1
+Santalales	Santalales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		5	0	5	0	0	0	0
+Trochodendrales	Trochodendrales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		5	1	1	0	2	1	0
+Magnoliopsida_no_finer_call	Magnoliopsida (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	18760	0	0	0	0		1885	680	792	120	95	154	44
+other_Magnoliopsida	other Magnoliopsida	folded	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		4	0	1	0	3	0	0
+Klebsormidiales	Klebsormidiales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1110	0	0	0	0		451	134	205	3	51	51	7
+Sphagnales	Sphagnales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	515	0	0	0	0		273	80	114	1	29	35	14
+Funariales	Funariales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	240	0	0	0	0		194	44	62	5	46	35	2
+Pseudoditrichales	Pseudoditrichales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	156	0	0	0	0		127	30	38	0	26	33	0
+Bryopsida_no_finer_call	Bryopsida (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	35	0	0	0	0		27	10	14	0	0	2	1
+Marchantiales	Marchantiales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	291	0	0	0	0		191	65	56	1	30	37	2
+Polypodiales	Polypodiales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	213	0	0	0	0		164	44	56	0	27	32	5
+Lycopodiales	Lycopodiales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	101	0	0	0	0		89	18	32	0	35	3	1
+Selaginellales	Selaginellales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	87	0	0	0	0		72	12	6	0	26	27	1
+Lycopodiopsida_no_finer_call	Lycopodiopsida (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	1	1	0	0	0	0
+other_Lycopodiopsida	other Lycopodiopsida	folded	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	0	0	0	0	1	0
+Charales	Charales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	179	0	0	0	0		136	28	49	1	29	29	0
+Pinales	Pinales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	58	0	0	0	0		30	7	10	0	12	1	0
+Cupressales	Cupressales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	44	0	0	0	0		38	8	27	0	1	2	0
+Pinopsida_no_finer_call	Pinopsida (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	0	0	0	0	1	0
+Chlorokybales	Chlorokybales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	28	0	0	0	0		25	7	18	0	0	0	0
+Streptophyta_no_finer_call	Streptophyta (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	10071	0	0	0	0		1068	396	442	32	69	104	25
+other_Streptophyta	other Streptophyta	folded	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	1	0	0	0	1	0
+Prasinodermales	Prasinodermales	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	13	0	0	0	0		3	3	0	0	0	0	0
+Viridiplantae_no_finer_call	Viridiplantae (no finer call)	unresolved	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	31597	0	0	0	0		956	340	412	26	82	75	21
+Thalassiosirales	Thalassiosirales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	174829	0	0	0	0		930	286	395	6	81	140	22
+Chaetocerotales	Chaetocerotales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	11773	0	0	0	0		523	153	164	5	65	128	8
+Eupodiscales	Eupodiscales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	178	0	0	0	0		101	18	53	1	14	13	2
+Thalassiosirophyceae_no_finer_call	Thalassiosirophyceae (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3966	0	0	0	0		333	84	132	2	45	67	3
+other_Thalassiosirophyceae	other Thalassiosirophyceae	folded	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	1	0	0	0	0	0
+Bacillariales	Bacillariales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	61193	0	0	0	0		842	297	314	6	80	128	17
+Naviculales	Naviculales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	13112	0	0	0	0		618	178	246	9	73	102	10
+Surirellales	Surirellales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1730	0	0	0	0		380	127	147	2	50	52	2
+Bacillariophyceae_no_finer_call	Bacillariophyceae (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	10020	0	0	0	0		578	210	205	15	65	77	6
+Melosirales	Melosirales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	203	0	0	0	0		52	28	19	0	1	4	0
+Leptocylindrales	Leptocylindrales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	50	0	0	0	0		26	4	19	0	0	3	0
+Fragilariales	Fragilariales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	18	0	0	0	0		13	5	7	0	0	1	0
+Rhizosoleniales	Rhizosoleniales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		2	1	0	0	0	1	0
+Bacillariophyta_no_finer_call	Bacillariophyta (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	23483	0	0	0	0		695	203	301	5	75	96	15
+Parmales	Parmales	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	59387	0	0	0	0		916	292	433	13	80	76	22
+Pelagomonadales	Pelagomonadales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	52803	0	0	0	0		946	300	443	21	80	85	17
+Pelagophyceae_no_finer_call	Pelagophyceae (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	21	0	0	0	0		20	6	3	0	5	6	0
+Ectocarpales	Ectocarpales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	33003	0	0	0	0		401	134	123	5	67	69	3
+Laminariales	Laminariales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	195	0	0	0	0		6	0	6	0	0	0	0
+Fucales	Fucales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	65	0	0	0	0		58	10	9	0	16	23	0
+Phaeophyceae_no_finer_call	Phaeophyceae (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	228	0	0	0	0		44	18	16	0	8	2	0
+other_Phaeophyceae	other Phaeophyceae	folded	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	0	2	0	0	0	0
+Suessiales	Suessiales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	23376	0	0	0	0		1617	551	725	62	95	145	39
+Prorocentrales	Prorocentrales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4891	0	0	0	0		695	258	262	8	65	92	10
+Peridiniales	Peridiniales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	59	0	0	0	0		50	15	22	0	8	4	1
+Gymnodiniales	Gymnodiniales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	49	0	0	0	0		40	17	10	0	7	6	0
+Gonyaulacales	Gonyaulacales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	30	0	0	0	0		30	2	19	0	9	0	0
+Noctilucales	Noctilucales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6	0	0	0	0		6	4	1	0	0	1	0
+Dinophyceae_no_finer_call	Dinophyceae (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1970	0	0	0	0		588	199	252	7	59	59	12
+other_Dinophyceae	other Dinophyceae	folded	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	2	0	0	0	1	0
+Peronosporales	Peronosporales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3250	0	0	0	0		777	269	317	1	76	95	19
+Pythiales	Pythiales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2124	0	0	0	0		524	152	196	12	64	82	18
+Albuginales	Albuginales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	158	0	0	0	0		74	26	25	0	12	7	4
+Peronosporomycetes_no_finer_call	Peronosporomycetes (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1610	0	0	0	0		302	90	126	0	45	36	5
+Saprolegniales	Saprolegniales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3523	0	0	0	0		552	204	191	3	71	72	11
+Oomycota_no_finer_call	Oomycota (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5254	0	0	0	0		479	150	210	1	55	51	12
+other_Oomycota	other Oomycota	folded	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	1	1	0	0	0	0
+Sporadotrichida	Sporadotrichida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4146	0	0	0	0		363	136	145	3	44	30	5
+Euplotida	Euplotida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2088	0	0	0	0		274	105	83	1	48	36	1
+Spirotrichea_no_finer_call	Spirotrichea (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	927	0	0	0	0		124	33	41	0	33	16	1
+other_Spirotrichea	other Spirotrichea	folded	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	2	1	0	0	0	0
+Hymenostomatida	Hymenostomatida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1148	0	0	0	0		366	149	138	1	44	26	8
+Peniculida	Peniculida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	947	0	0	0	0		346	136	136	1	47	21	5
+Philasterida	Philasterida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	493	0	0	0	0		244	107	90	1	14	24	8
+Oligohymenophorea_no_finer_call	Oligohymenophorea (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	940	0	0	0	0		165	93	41	0	13	14	4
+other_Oligohymenophorea	other Oligohymenophorea	folded	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	3	0	0	0	0	0
+Heterotrichida	Heterotrichida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	964	0	0	0	0		365	117	173	0	38	30	7
+Clevelandellida	Clevelandellida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	59	0	0	0	0		48	9	11	0	20	7	1
+other_Armophorea	other Armophorea	folded	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		1	0	1	0	0	0	0
+Litostomatea	Litostomatea	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	1	2	0	0	0	0
+Ciliophora_no_finer_call	Ciliophora (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1582	0	0	0	0		234	77	71	0	49	34	3
+Eucoccidiorida	Eucoccidiorida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1704	0	0	0	0		268	86	78	2	51	48	3
+Eugregarinorida	Eugregarinorida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	692	0	0	0	0		12	8	4	0	0	0	0
+Conoidasida_no_finer_call	Conoidasida (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	84	0	0	0	0		4	4	0	0	0	0	0
+Piroplasmida	Piroplasmida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1473	0	0	0	0		429	161	166	5	40	50	7
+Haemosporida	Haemosporida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	342	0	0	0	0		205	64	91	3	25	19	3
+Nephromycida	Nephromycida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	121	0	0	0	0		39	9	22	0	6	2	0
+Aconoidasida_no_finer_call	Aconoidasida (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	111	0	0	0	0		52	19	20	0	6	5	2
+Apicomplexa_no_finer_call	Apicomplexa (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	965	0	0	0	0		45	17	10	0	16	2	0
+Bicosoecida	Bicosoecida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2652	0	0	0	0		210	63	67	1	42	34	3
+Thraustochytrida	Thraustochytrida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2088	0	0	0	0		418	123	174	8	59	49	5
+Opalinata	Opalinata	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	266	0	0	0	0		145	68	42	5	16	11	3
+Placidida	Placidida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	11	0	0	0	0		11	3	7	0	0	0	1
+Oblongichytrida	Oblongichytrida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	9	0	0	0	0		8	6	0	0	2	0	0
+Bigyra_no_finer_call	Bigyra (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	50	0	0	0	0		31	12	6	0	9	4	0
+Tribonematales	Tribonematales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3130	0	0	0	0		601	198	245	2	72	68	16
+Vaucheriales	Vaucheriales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		4	0	2	0	0	2	0
+Xanthophyceae_no_finer_call	Xanthophyceae (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	1	2	0	0	0	0
+Eustigmatales	Eustigmatales	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2123	0	0	0	0		416	167	142	0	46	50	11
+Plasmodiophorida	Plasmodiophorida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	557	0	0	0	0		303	80	155	2	25	37	4
+Haplosporida	Haplosporida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	300	0	0	0	0		188	44	112	1	9	17	5
+other_Endomyxa	other Endomyxa	folded	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	1	1	0	0	0	0
+Perkinsida	Perkinsida	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	667	0	0	0	0		419	67	265	1	47	32	7
+Foraminifera	Foraminifera	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	316	0	0	0	0		223	83	62	0	38	37	3
+Synurales	Synurales	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	131	0	0	0	0		45	33	8	0	3	1	0
+Chromulinales	Chromulinales	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	97	0	0	0	0		31	22	7	0	1	0	1
+Euglyphida	Euglyphida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	19	0	0	0	0		7	5	2	0	0	0	0
+Chlorarachniophyceae	Chlorarachniophyceae	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	18	0	0	0	0		15	3	4	0	6	2	0
+Thecofilosea	Thecofilosea	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		4	1	0	0	2	1	0
+Cercomonadida	Cercomonadida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	3	0	0	0	0	0
+Cercozoa_no_finer_call	Cercozoa (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	0	3	0	0	0	0
+Chattonellales	Chattonellales	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	15	0	0	0	0		8	1	5	0	2	0	0
+Polycystinea	Polycystinea	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	7	0	0	0	0		7	5	2	0	0	0	0
+Olisthodiscophyceae	Olisthodiscophyceae	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	0	3	0	0	0	0
+Sar_no_finer_call	Sar (no finer call)	unresolved	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	36829	0	0	0	0		1083	347	515	18	85	96	22
+other_Sar	other Sar	folded	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	0	0	0	1	0	0
+Lyssacinosida	Lyssacinosida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	30521	0	0	0	0		179	70	55	0	37	17	0
+Hexactinellida_no_finer_call	Hexactinellida (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	38	0	0	0	0		6	6	0	0	0	0	0
+Tetractinellida	Tetractinellida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	14878	0	0	0	0		726	270	316	27	43	46	24
+Haplosclerida	Haplosclerida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	215	0	0	0	0		118	23	46	0	23	24	2
+Suberitida	Suberitida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	71	0	0	0	0		38	2	35	0	1	0	0
+Spongillida	Spongillida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		4	4	0	0	0	0	0
+Demospongiae_no_finer_call	Demospongiae (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	78	0	0	0	0		54	22	23	0	5	4	0
+other_Demospongiae	other Demospongiae	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	0	0	0	1	0	0
+Homosclerophorida	Homosclerophorida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	0	2	0	0	1	0
+Porifera_no_finer_call	Porifera (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	36	0	0	0	0		12	5	1	0	4	2	0
+Diptera	Diptera	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6586	0	0	0	0		996	380	410	22	69	86	29
+Hymenoptera	Hymenoptera	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3048	0	0	0	0		950	336	365	44	74	99	32
+Coleoptera	Coleoptera	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1477	0	0	0	0		756	273	269	51	49	102	12
+Hemiptera	Hemiptera	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1314	0	0	0	0		559	213	201	23	50	55	17
+Lepidoptera	Lepidoptera	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1205	0	0	0	0		574	213	202	21	51	78	9
+Blattodea	Blattodea	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	296	0	0	0	0		208	37	109	0	50	10	2
+Odonata	Odonata	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	292	0	0	0	0		178	59	46	2	29	38	4
+Thysanoptera	Thysanoptera	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	132	0	0	0	0		91	30	28	1	14	13	5
+Ephemeroptera	Ephemeroptera	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	31	0	0	0	0		25	7	9	0	7	1	1
+Orthoptera	Orthoptera	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	31	0	0	0	0		25	10	6	0	6	3	0
+Psocodea	Psocodea	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	24	0	0	0	0		21	7	10	0	3	1	0
+Phasmatodea	Phasmatodea	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	15	0	0	0	0		12	1	9	0	2	0	0
+Insecta_no_finer_call	Insecta (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2078	0	0	0	0		716	278	268	17	69	68	16
+other_Insecta	other Insecta	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	0	0	0	0	1	0
+Harpacticoida	Harpacticoida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5671	0	0	0	0		150	57	57	0	14	16	6
+Siphonostomatoida	Siphonostomatoida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1215	0	0	0	0		102	40	35	2	13	10	2
+Calanoida	Calanoida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	487	0	0	0	0		51	40	11	0	0	0	0
+Cyclopoida	Cyclopoida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	69	0	0	0	0		13	7	5	0	0	1	0
+Poecilostomatoida	Poecilostomatoida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	1	0	0	2	0	0
+Copepoda_no_finer_call	Copepoda (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	554	0	0	0	0		48	27	14	0	3	3	1
+Diplostraca	Diplostraca	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5533	0	0	0	0		1044	307	447	56	72	129	33
+Anostraca	Anostraca	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	53	0	0	0	0		45	12	10	0	15	8	0
+Branchiopoda_no_finer_call	Branchiopoda (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		4	3	1	0	0	0	0
+other_Branchiopoda	other Branchiopoda	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	0	1	1	0	0	0
+Sarcoptiformes	Sarcoptiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1887	0	0	0	0		582	205	249	11	49	56	12
+Araneae	Araneae	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1489	0	0	0	0		745	274	283	55	55	69	9
+Ixodida	Ixodida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	598	0	0	0	0		361	123	130	9	48	40	11
+Trombidiformes	Trombidiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	238	0	0	0	0		195	84	90	2	10	7	2
+Pseudoscorpiones	Pseudoscorpiones	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	114	0	0	0	0		96	23	17	0	28	27	1
+Mesostigmata	Mesostigmata	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	111	0	0	0	0		87	36	26	1	12	12	0
+Scorpiones	Scorpiones	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		4	0	4	0	0	0	0
+Arachnida_no_finer_call	Arachnida (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	143	0	0	0	0		123	33	59	18	4	7	2
+Decapoda	Decapoda	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	808	0	0	0	0		300	108	98	3	41	46	4
+Amphipoda	Amphipoda	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	417	0	0	0	0		129	43	43	3	24	16	0
+Euphausiacea	Euphausiacea	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	307	0	0	0	0		189	62	85	7	16	17	2
+Isopoda	Isopoda	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	25	0	0	0	0		20	11	4	0	1	1	3
+Malacostraca_no_finer_call	Malacostraca (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	122	0	0	0	0		62	31	18	1	7	5	0
+Podocopida	Podocopida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	897	0	0	0	0		485	115	246	6	38	69	11
+Entomobryomorpha	Entomobryomorpha	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	202	0	0	0	0		154	41	41	5	32	31	4
+Symphypleona	Symphypleona	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	54	0	0	0	0		49	33	11	0	3	2	0
+Poduromorpha	Poduromorpha	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		1	1	0	0	0	0	0
+Collembola_no_finer_call	Collembola (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	13	0	0	0	0		9	4	3	0	2	0	0
+Balanomorpha	Balanomorpha	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	100	0	0	0	0		78	30	24	2	8	13	1
+Geophilomorpha	Geophilomorpha	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	92	0	0	0	0		84	38	28	0	10	7	1
+Xiphosura	Xiphosura	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	34	0	0	0	0		32	15	10	0	5	2	0
+Arthropoda_no_finer_call	Arthropoda (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3247	0	0	0	0		694	237	261	30	68	80	18
+Copelata	Copelata	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5920	0	0	0	0		77	27	30	2	12	6	0
+Perciformes	Perciformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2115	0	0	0	0		420	145	164	2	47	51	11
+Cypriniformes	Cypriniformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	488	0	0	0	0		278	87	105	2	48	32	4
+Cyprinodontiformes	Cyprinodontiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	219	0	0	0	0		157	64	58	1	18	12	4
+Salmoniformes	Salmoniformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	177	0	0	0	0		152	57	42	5	38	8	2
+Siluriformes	Siluriformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	169	0	0	0	0		129	28	47	0	27	26	1
+Gobiiformes	Gobiiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	129	0	0	0	0		99	31	31	0	29	8	0
+Beloniformes	Beloniformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	123	0	0	0	0		117	31	31	0	24	30	1
+Gadiformes	Gadiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	93	0	0	0	0		78	21	39	1	12	5	0
+Tetraodontiformes	Tetraodontiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	92	0	0	0	0		84	33	38	0	10	3	0
+Clupeiformes	Clupeiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	90	0	0	0	0		77	19	37	0	16	5	0
+Carangiformes	Carangiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	88	0	0	0	0		74	10	13	0	20	31	0
+Characiformes	Characiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	74	0	0	0	0		68	21	29	0	5	12	1
+Cichliformes	Cichliformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	72	0	0	0	0		64	25	27	0	6	6	0
+Atheriniformes	Atheriniformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	59	0	0	0	0		53	5	14	0	15	19	0
+Blenniiformes	Blenniiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	56	0	0	0	0		55	21	14	0	9	6	5
+Labriformes	Labriformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	55	0	0	0	0		52	1	3	0	21	26	1
+Acipenseriformes	Acipenseriformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	52	0	0	0	0		51	5	41	0	2	3	0
+Anguilliformes	Anguilliformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	45	0	0	0	0		37	18	7	0	6	6	0
+Esociformes	Esociformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	32	0	0	0	0		31	10	16	1	3	1	0
+Pleuronectiformes	Pleuronectiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	28	0	0	0	0		22	7	4	0	5	4	2
+Notacanthiformes	Notacanthiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	26	0	0	0	0		17	7	3	0	2	2	3
+Anabantiformes	Anabantiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	26	0	0	0	0		25	5	10	0	7	3	0
+Gymnotiformes	Gymnotiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	24	0	0	0	0		23	10	5	0	5	3	0
+Osteoglossiformes	Osteoglossiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	24	0	0	0	0		19	4	12	0	1	2	0
+Albuliformes	Albuliformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	22	0	0	0	0		21	5	12	0	1	2	1
+Spariformes	Spariformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	20	0	0	0	0		20	3	11	0	3	3	0
+Semionotiformes	Semionotiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	17	0	0	0	0		16	6	1	0	8	0	1
+Synbranchiformes	Synbranchiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	16	0	0	0	0		15	1	4	0	5	5	0
+Kurtiformes	Kurtiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	10	0	0	0	0		10	7	1	0	0	0	2
+Gonorynchiformes	Gonorynchiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	8	0	0	0	0		8	4	2	0	1	1	0
+Elopiformes	Elopiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6	0	0	0	0		6	3	3	0	0	0	0
+Holocentriformes	Holocentriformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6	0	0	0	0		6	2	2	0	0	2	0
+Syngnathiformes	Syngnathiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		4	0	1	0	2	1	0
+Centrarchiformes	Centrarchiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		5	2	3	0	0	0	0
+Scombriformes	Scombriformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		5	3	2	0	0	0	0
+Actinopteri_no_finer_call	Actinopteri (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1168	0	0	0	0		419	161	144	6	56	38	14
+other_Actinopteri	other Actinopteri	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	0	0	0	0	1	0
+Primates	Primates	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	962	0	0	0	0		194	52	60	2	35	41	4
+Artiodactyla	Artiodactyla	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	377	0	0	0	0		199	67	74	12	25	19	2
+Chiroptera	Chiroptera	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	193	0	0	0	0		138	40	42	0	17	38	1
+Rodentia	Rodentia	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	185	0	0	0	0		147	61	57	1	16	11	1
+Carnivora	Carnivora	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	117	0	0	0	0		94	37	22	0	19	15	1
+Lagomorpha	Lagomorpha	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	45	0	0	0	0		45	0	0	0	20	25	0
+Eulipotyphla	Eulipotyphla	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	37	0	0	0	0		34	8	12	0	14	0	0
+Perissodactyla	Perissodactyla	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	21	0	0	0	0		20	2	9	0	8	0	1
+Proboscidea	Proboscidea	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	16	0	0	0	0		16	13	3	0	0	0	0
+Monotremata	Monotremata	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	13	0	0	0	0		13	0	6	0	6	1	0
+Dasyuromorphia	Dasyuromorphia	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	12	0	0	0	0		12	3	1	0	1	7	0
+Didelphimorphia	Didelphimorphia	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	11	0	0	0	0		10	6	3	0	1	0	0
+Afrosoricida	Afrosoricida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	7	0	0	0	0		7	1	5	0	1	0	0
+Scandentia	Scandentia	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		5	4	1	0	0	0	0
+Diprotodontia	Diprotodontia	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	1	1	0	1	0	0
+Mammalia_no_finer_call	Mammalia (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	328	0	0	0	0		163	61	55	0	26	19	2
+other_Mammalia	other Mammalia	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	0	2	0	0	0	0
+Passeriformes	Passeriformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	281	0	0	0	0		203	83	71	1	26	20	2
+Galliformes	Galliformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	62	0	0	0	0		50	18	19	0	10	3	0
+Anseriformes	Anseriformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	30	0	0	0	0		30	5	17	0	5	3	0
+Bucerotiformes	Bucerotiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	24	0	0	0	0		24	10	11	0	0	3	0
+Charadriiformes	Charadriiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	16	0	0	0	0		15	5	7	0	2	1	0
+Tinamiformes	Tinamiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	12	0	0	0	0		11	5	2	0	2	1	1
+Apodiformes	Apodiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	12	0	0	0	0		11	0	6	0	0	4	1
+Piciformes	Piciformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	11	0	0	0	0		10	0	7	0	3	0	0
+Apterygiformes	Apterygiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	7	0	0	0	0		7	1	1	0	5	0	0
+Psittaciformes	Psittaciformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	7	0	0	0	0		7	2	5	0	0	0	0
+Ciconiiformes	Ciconiiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6	0	0	0	0		6	4	1	0	1	0	0
+Columbiformes	Columbiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6	0	0	0	0		6	2	2	0	2	0	0
+Suliformes	Suliformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6	0	0	0	0		6	1	1	0	3	1	0
+Casuariiformes	Casuariiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6	0	0	0	0		6	0	6	0	0	0	0
+Strigiformes	Strigiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		5	0	3	0	2	0	0
+Gruiformes	Gruiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		4	1	0	0	2	0	1
+Pelecaniformes	Pelecaniformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	0	3	0	0	0	0
+Coraciiformes	Coraciiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	1	2	0	0	0	0
+Aves_no_finer_call	Aves (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	293	0	0	0	0		183	80	60	1	16	21	5
+other_Aves	other Aves	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	13	0	0	0	0		13	3	4	0	5	1	0
+Phlebobranchia	Phlebobranchia	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	302	0	0	0	0		179	43	72	0	32	29	3
+Aplousobranchia	Aplousobranchia	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	237	0	0	0	0		188	74	47	25	18	17	7
+Ascidiacea_no_finer_call	Ascidiacea (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	38	0	0	0	0		29	9	13	0	5	2	0
+other_Ascidiacea	other Ascidiacea	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		1	0	1	0	0	0	0
+Amphioxiformes	Amphioxiformes	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	404	0	0	0	0		220	86	77	5	28	20	4
+Anura	Anura	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	235	0	0	0	0		175	52	64	0	26	27	6
+Caudata	Caudata	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	55	0	0	0	0		53	7	28	0	16	2	0
+Gymnophiona	Gymnophiona	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	15	0	0	0	0		15	7	0	0	8	0	0
+Amphibia_no_finer_call	Amphibia (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	14	0	0	0	0		14	3	9	0	0	2	0
+Squamata	Squamata	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	213	0	0	0	0		167	57	57	1	14	35	3
+Sphenodontia	Sphenodontia	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	9	0	0	0	0		9	7	2	0	0	0	0
+Lepidosauria_no_finer_call	Lepidosauria (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	0	0	0	1	0	0
+Orectolobiformes	Orectolobiformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	62	0	0	0	0		59	22	32	1	1	3	0
+Carcharhiniformes	Carcharhiniformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	21	0	0	0	0		21	14	7	0	0	0	0
+Chimaeriformes	Chimaeriformes	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	16	0	0	0	0		15	4	3	0	7	0	1
+Chondrichthyes_no_finer_call	Chondrichthyes (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	7	0	0	0	0		7	2	3	0	0	0	2
+Testudines	Testudines	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	86	0	0	0	0		70	27	19	1	15	8	0
+Petromyzontiformes	Petromyzontiformes	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	71	0	0	0	0		61	10	9	0	17	25	0
+Myxiniformes	Myxiniformes	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	31	0	0	0	0		19	10	6	0	0	2	1
+Doliolida	Doliolida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	28	0	0	0	0		3	0	3	0	0	0	0
+Coelacanthiformes	Coelacanthiformes	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	22	0	0	0	0		19	7	4	0	6	2	0
+Polypteriformes	Polypteriformes	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	16	0	0	0	0		14	0	6	0	5	3	0
+Crocodylia	Crocodylia	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	8	0	0	0	0		8	4	1	0	1	2	0
+Chordata_no_finer_call	Chordata (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3540	0	0	0	0		687	246	267	9	70	80	15
+Mytilida	Mytilida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3529	0	0	0	0		365	145	105	10	43	51	11
+Unionida	Unionida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1984	0	0	0	0		823	231	423	5	55	88	21
+Myida	Myida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1143	0	0	0	0		392	127	143	6	57	50	9
+Pectinida	Pectinida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	691	0	0	0	0		65	24	24	0	12	4	1
+Pterioida	Pterioida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	395	0	0	0	0		154	54	33	6	37	18	6
+Ostreida	Ostreida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	277	0	0	0	0		148	60	42	4	32	6	4
+Venerida	Venerida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	138	0	0	0	0		105	26	42	1	23	10	3
+Arcoida	Arcoida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	99	0	0	0	0		43	18	15	0	6	3	1
+Solemyida	Solemyida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	78	0	0	0	0		56	14	24	1	11	1	5
+Adapedonta	Adapedonta	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	51	0	0	0	0		49	8	37	0	1	3	0
+Cardiida	Cardiida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	14	0	0	0	0		2	2	0	0	0	0	0
+Bivalvia_no_finer_call	Bivalvia (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1882	0	0	0	0		504	171	203	5	62	46	17
+Littorinimorpha	Littorinimorpha	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	200	0	0	0	0		89	21	32	3	21	9	3
+Architaenioglossa	Architaenioglossa	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	59	0	0	0	0		47	13	22	2	6	3	1
+Aplysiida	Aplysiida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	54	0	0	0	0		40	14	14	0	9	2	1
+Stylommatophora	Stylommatophora	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	25	0	0	0	0		23	6	8	0	7	2	0
+Neogastropoda	Neogastropoda	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	9	0	0	0	0		8	4	2	0	1	0	1
+Gastropoda_no_finer_call	Gastropoda (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2095	0	0	0	0		627	202	241	18	67	85	14
+Octopoda	Octopoda	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	65	0	0	0	0		56	26	22	0	5	3	0
+Sepiida	Sepiida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	20	0	0	0	0		18	4	11	1	1	0	1
+Cephalopoda_no_finer_call	Cephalopoda (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	1	0	0	0	0	0
+other_Cephalopoda	other Cephalopoda	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	1	0	0	0	0	0
+Mollusca_no_finer_call	Mollusca (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	770	0	0	0	0		205	58	66	8	51	18	4
+other_Mollusca	other Mollusca	folded	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	1	1	0	0	0	0
+Rhabditida	Rhabditida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6540	0	0	0	0		1533	516	668	93	83	132	41
+Plectida	Plectida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	49	0	0	0	0		39	15	9	0	11	4	0
+Chromadorea_no_finer_call	Chromadorea (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	62	0	0	0	0		58	16	22	0	8	11	1
+Mermithida	Mermithida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	753	0	0	0	0		260	102	84	0	35	36	3
+Trichinellida	Trichinellida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	675	0	0	0	0		357	112	121	14	48	50	12
+Dioctophymatida	Dioctophymatida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	28	0	0	0	0		27	15	10	0	1	1	0
+Enoplea_no_finer_call	Enoplea (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	9	0	0	0	0		9	2	4	0	0	3	0
+Nematoda_no_finer_call	Nematoda (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	250	0	0	0	0		229	99	65	29	15	15	6
+Ploima	Ploima	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3864	0	0	0	0		903	322	376	25	79	82	19
+Philodinida	Philodinida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	560	0	0	0	0		334	117	140	2	34	29	12
+Adinetida	Adinetida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	537	0	0	0	0		300	98	140	1	30	22	9
+Eurotatoria_no_finer_call	Eurotatoria (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	753	0	0	0	0		382	88	207	2	50	27	8
+Scleractinia	Scleractinia	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1022	0	0	0	0		414	135	151	4	56	50	18
+Malacalcyonacea	Malacalcyonacea	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	774	0	0	0	0		272	94	107	9	27	27	8
+Actiniaria	Actiniaria	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	455	0	0	0	0		257	79	78	4	49	37	10
+Anthozoa_no_finer_call	Anthozoa (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	530	0	0	0	0		241	94	70	1	29	38	9
+other_Anthozoa	other Anthozoa	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	2	0	0	0	0	0
+Leptothecata	Leptothecata	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1888	0	0	0	0		255	117	67	0	42	18	11
+Anthoathecata	Anthoathecata	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	461	0	0	0	0		123	47	46	1	13	10	6
+Limnomedusae	Limnomedusae	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	13	0	0	0	0		8	4	3	0	0	0	1
+Siphonophorae	Siphonophorae	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		3	2	1	0	0	0	0
+Hydrozoa_no_finer_call	Hydrozoa (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	116	0	0	0	0		23	15	4	0	3	0	1
+Bivalvulida	Bivalvulida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	19	0	0	0	0		17	6	6	0	3	2	0
+other_Myxozoa	other Myxozoa	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	0	1	0	0	0	0
+Semaeostomeae	Semaeostomeae	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	9	0	0	0	0		2	1	1	0	0	0	0
+Cnidaria_no_finer_call	Cnidaria (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	249	0	0	0	0		98	34	39	0	17	4	4
+Strigeidida	Strigeidida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	394	0	0	0	0		206	69	64	0	34	36	3
+Opisthorchiida	Opisthorchiida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	91	0	0	0	0		70	13	28	17	9	2	1
+Plagiorchiida	Plagiorchiida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	71	0	0	0	0		63	22	24	0	7	8	2
+Trematoda_no_finer_call	Trematoda (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	65	0	0	0	0		50	21	17	3	2	5	2
+Cyclophyllidea	Cyclophyllidea	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	109	0	0	0	0		96	33	43	2	10	6	2
+Diphyllobothriidea	Diphyllobothriidea	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	18	0	0	0	0		18	5	8	2	1	2	0
+Cestoda_no_finer_call	Cestoda (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	1	0	0	0	0	0
+Polystomatidea	Polystomatidea	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	77	0	0	0	0		75	21	18	2	12	22	0
+Dactylogyridea	Dactylogyridea	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	33	0	0	0	0		32	2	26	0	3	0	1
+Polycladida	Polycladida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	12	0	0	0	0		1	0	0	0	0	0	1
+Tricladida	Tricladida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		4	3	0	0	0	1	0
+Platyhelminthes_no_finer_call	Platyhelminthes (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	892	0	0	0	0		360	110	147	0	41	55	7
+Lobata	Lobata	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1554	0	0	0	0		297	118	96	3	47	26	7
+Cydippida	Cydippida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		3	1	1	0	1	0	0
+Tentaculata_no_finer_call	Tentaculata (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	56	0	0	0	0		25	21	0	0	3	0	1
+Ctenophora_no_finer_call	Ctenophora (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6	0	0	0	0		5	4	0	0	0	0	1
+Sabellida	Sabellida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	985	0	0	0	0		406	135	174	3	46	39	9
+Terebellida	Terebellida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	115	0	0	0	0		91	31	26	1	16	13	4
+Phyllodocida	Phyllodocida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	15	0	0	0	0		10	4	4	1	0	0	1
+Polychaeta_no_finer_call	Polychaeta (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	226	0	0	0	0		146	53	51	3	21	14	4
+other_Polychaeta	other Polychaeta	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		4	2	1	0	0	0	1
+Rhynchobdellida	Rhynchobdellida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	46	0	0	0	0		40	21	10	0	4	5	0
+Crassiclitellata	Crassiclitellata	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	8	0	0	0	0		6	1	2	1	0	0	2
+other_Clitellata	other Clitellata	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	1	0	0	0	0	0
+Annelida_no_finer_call	Annelida (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	21	0	0	0	0		18	9	4	1	0	1	3
+Aspidochirotida	Aspidochirotida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	531	0	0	0	0		234	67	74	7	33	43	10
+Holothuroidea_no_finer_call	Holothuroidea (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		2	0	0	0	2	0	0
+Valvatida	Valvatida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	218	0	0	0	0		139	54	54	3	17	7	4
+Asteroidea_no_finer_call	Asteroidea (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6	0	0	0	0		4	1	2	1	0	0	0
+other_Asteroidea	other Asteroidea	folded	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		2	1	1	0	0	0	0
+Camarodonta	Camarodonta	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	114	0	0	0	0		69	16	31	2	9	9	2
+Temnopleuroida	Temnopleuroida	taxon	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		5	0	4	0	0	1	0
+Echinoidea_no_finer_call	Echinoidea (no finer call)	unresolved	6	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	21	0	0	0	0		5	4	1	0	0	0	0
+Echinodermata_no_finer_call	Echinodermata (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	107	0	0	0	0		80	37	27	1	8	5	2
+other_Echinodermata	other Echinodermata	folded	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	0	0	0	0	1	0
+Parachela	Parachela	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	303	0	0	0	0		184	70	67	0	35	9	3
+Cheilostomatida	Cheilostomatida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	242	0	0	0	0		61	35	13	2	6	3	2
+Lingulida	Lingulida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	142	0	0	0	0		91	34	27	3	13	12	2
+Enteropneusta	Enteropneusta	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	100	0	0	0	0		82	28	30	1	10	9	4
+Trichoplacea	Trichoplacea	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	57	0	0	0	0		50	29	13	0	5	3	0
+Orthonectida	Orthonectida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	44	0	0	0	0		41	15	20	0	3	3	0
+Priapulimorphida	Priapulimorphida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	43	0	0	0	0		36	8	19	1	5	0	3
+Euonychophora	Euonychophora	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6	0	0	0	0		6	2	4	0	0	0	0
+Phragmophora	Phragmophora	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		1	0	1	0	0	0	0
+other_Sagittoidea	other Sagittoidea	folded	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	0	1	0	0	0	0
+Acoela	Acoela	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		3	2	1	0	0	0	0
+Monostilifera	Monostilifera	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		4	4	0	0	0	0	0
+Metazoa_no_finer_call	Metazoa (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	36559	0	0	0	0		1940	681	865	77	102	172	43
+other_Metazoa	other Metazoa	folded	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	0	1	0	0	0	1
+Pichiales	Pichiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	6992	13	6979	6341	481	0.5420	890	308	387	6	77	87	25
+Serinales	Serinales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	1196	36	1160	886	150	0.5145	432	175	154	3	34	53	13
+Alaninales	Alaninales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	3	0	3	3	3	0.5470	3	3	0	0	0	0	0
+Pichiomycetes_no_finer_call	Pichiomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	133	1	132	0	7	0.4960	111	32	29	0	21	27	2
+Phaffomycetales	Phaffomycetales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	4101	2	4099	3838	559	0.5510	835	265	366	13	64	105	22
+Saccharomycetales	Saccharomycetales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	623	1	622	456	76	0.5800	383	110	168	1	55	42	7
+Ascoideales	Ascoideales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	14	0	14	13	9	0.3890	14	2	7	0	4	1	0
+Saccharomycodales	Saccharomycodales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	13	1	12	8	6	0.2720	12	6	4	0	0	2	0
+Saccharomycetes_no_finer_call	Saccharomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	40	0	40	0	19	0.6050	38	19	13	0	3	1	2
+Hypocreales	Hypocreales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	1381	41	1340	1039	223	0.4490	493	207	151	3	60	64	8
+Glomerellales	Glomerellales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	604	5	599	530	67	0.4690	260	91	88	0	35	42	4
+Cephalothecales	Cephalothecales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	579	0	579	579	111	0.5580	260	74	98	0	39	44	5
+Diaporthales	Diaporthales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	471	1	470	431	120	0.4540	271	92	93	3	26	50	7
+Sordariales	Sordariales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	343	2	341	296	125	0.5000	243	104	77	3	21	33	5
+Xylariales	Xylariales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	302	2	300	295	110	0.5390	214	51	73	0	41	39	10
+Ophiostomatales	Ophiostomatales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	203	0	203	200	12	0.5660	149	63	60	0	9	14	3
+Amphisphaeriales	Amphisphaeriales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	99	1	98	44	37	0.4320	93	33	43	1	9	6	1
+Microascales	Microascales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	29	0	29	27	8	0.4270	26	3	13	0	6	2	2
+Magnaporthales	Magnaporthales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	15	0	15	13	5	0.4500	13	3	8	0	0	0	2
+Phyllachorales	Phyllachorales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	9	0	9	9	1	0.5400	9	4	1	0	1	2	1
+Coniochaetales	Coniochaetales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	6	1	5	5	3	0.3415	6	1	1	0	0	3	1
+Thyridiales	Thyridiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	4	0	4	4	3	0.3685	3	0	2	0	1	0	0
+Lulworthiales	Lulworthiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	3	0	3	3	1	0.5550	3	0	3	0	0	0	0
+Calosphaeriales	Calosphaeriales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	2	0	2	2	2	0.3960	2	0	2	0	0	0	0
+Togniniales	Togniniales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	1	0	1	1	1	0.4100	1	1	0	0	0	0	0
+Sordariomycetes_no_finer_call	Sordariomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	406	63	343	0	49	0.3940	215	60	82	0	29	38	6
+Mycosphaerellales	Mycosphaerellales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	531	23	508	402	101	0.5100	277	92	97	2	36	42	8
+Pleosporales	Pleosporales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	498	47	451	373	135	0.4905	292	121	89	3	36	38	5
+Botryosphaeriales	Botryosphaeriales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	106	37	69	46	21	0.5095	43	18	16	0	4	2	3
+Myriangiales	Myriangiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	55	1	54	47	7	0.5430	44	8	12	0	19	3	2
+Dothideales	Dothideales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	27	7	20	13	5	0.4140	18	6	4	0	3	3	2
+Aulographales	Aulographales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	26	1	25	24	6	0.5315	17	5	7	1	2	1	1
+Gloniales	Gloniales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	22	0	22	22	5	0.5925	11	2	3	0	4	0	2
+Venturiales	Venturiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	21	0	21	12	4	0.4070	17	3	8	0	4	1	1
+Mytilinidiales	Mytilinidiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	19	1	18	17	3	0.4070	7	1	1	0	1	2	2
+Patellariales	Patellariales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	15	0	15	15	2	0.5000	8	1	3	0	0	2	2
+Microthyriales	Microthyriales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	14	0	14	14	9	0.4360	12	5	2	0	1	3	1
+Trypetheliales	Trypetheliales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	13	0	13	13	1	0.6250	2	1	0	0	0	0	1
+Cladosporiales	Cladosporiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	9	0	9	6	4	0.3730	9	3	3	0	1	1	1
+Eremomycetales	Eremomycetales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	9	0	9	9	1	0.4770	5	1	2	0	0	1	1
+Lineolatales	Lineolatales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	8	0	8	8	2	0.4570	5	1	2	0	0	0	2
+Capnodiales	Capnodiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	7	0	7	7	0	0.4310	6	1	4	0	0	0	1
+Acrospermales	Acrospermales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	5	0	5	5	0	0.5000	3	1	1	0	0	0	1
+Phaeotrichales	Phaeotrichales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	4	0	4	4	0	0.4505	1	0	0	0	0	0	1
+Dothideomycetes_no_finer_call	Dothideomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	1162	927	235	53	32	0.5455	132	37	49	1	22	20	3
+Eurotiales	Eurotiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	1335	223	1112	917	226	0.6400	439	187	130	4	58	54	6
+Onygenales	Onygenales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	289	4	285	251	20	0.4860	204	63	73	1	27	36	4
+Chaetothyriales	Chaetothyriales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	154	12	142	122	36	0.5525	135	82	24	1	16	10	2
+Verrucariales	Verrucariales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	45	1	44	38	9	0.3900	40	10	9	0	7	11	3
+Phaeomoniellales	Phaeomoniellales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	2	0	2	2	0	0.6980	2	0	0	0	0	0	2
+Eurotiomycetes_no_finer_call	Eurotiomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	93	12	81	0	9	0.5130	73	12	22	0	14	23	2
+Dipodascales	Dipodascales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	702	0	702	697	60	0.5630	383	124	156	1	39	55	8
+Helotiales	Helotiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	421	10	411	285	167	0.4820	296	129	109	9	27	15	7
+Thelebolales	Thelebolales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	2	1	1	1	0	0.3945	2	0	1	0	0	0	1
+Leotiomycetes_no_finer_call	Leotiomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	19	3	16	11	6	0.3810	15	3	6	0	4	0	2
+Orbiliales	Orbiliales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	193	3	190	123	37	0.4020	151	40	80	0	21	10	0
+Saitoellales	Saitoellales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	190	0	190	180	35	0.5010	155	46	44	1	24	38	2
+Pezizales	Pezizales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	171	1	170	165	50	0.5200	144	32	34	0	38	35	5
+Lecanorales	Lecanorales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	76	5	71	69	23	0.3930	61	30	15	0	2	12	2
+Ostropales	Ostropales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	22	0	22	22	21	0.3820	16	1	1	0	11	3	0
+Umbilicariales	Umbilicariales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	5	1	4	3	1	0.4900	4	2	0	0	1	0	1
+Teloschistales	Teloschistales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	4	0	4	4	1	0.3180	4	2	1	0	0	0	1
+Caliciales	Caliciales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	3	0	3	3	3	0.3560	3	0	1	0	0	1	1
+Lecanoromycetes_no_finer_call	Lecanoromycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	5	4	1	0	0	0.7080	1	0	0	0	0	0	1
+Geoglossales	Geoglossales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	98	2	96	96	27	0.4040	83	22	25	0	11	22	3
+Trigonopsidales	Trigonopsidales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	96	0	96	96	2	0.5060	84	16	22	0	16	29	1
+Schizosaccharomycetales	Schizosaccharomycetales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	79	0	79	12	66	0.4940	78	34	31	0	5	6	2
+Lipomycetales	Lipomycetales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	35	1	34	7	23	0.4410	34	19	7	0	5	3	0
+Neolectales	Neolectales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	27	0	27	27	4	0.5000	26	19	2	0	5	0	0
+Taphrinales	Taphrinales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	14	0	14	11	5	0.4810	14	1	8	0	1	4	0
+Pneumocystales	Pneumocystales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	12	0	12	4	7	0.4875	12	8	2	0	0	2	0
+Xylonales	Xylonales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	9	0	9	9	1	0.3730	7	6	0	0	0	0	1
+Ascomycota_no_finer_call	Ascomycota (no finer call)	unresolved	5	Fungi	Fungi	Fungi	#eb6834	TRUE	6198	2030	4168	0	724	0.5310	883	367	343	10	74	66	23
+Agaricales	Agaricales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	1094	25	1069	711	354	0.4470	466	183	159	2	50	66	6
+Polyporales	Polyporales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	622	7	615	489	116	0.5000	381	110	171	3	46	45	6
+Boletales	Boletales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	303	3	300	244	28	0.5280	186	57	55	0	28	41	5
+Cantharellales	Cantharellales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	97	1	96	81	47	0.5860	82	26	39	0	15	2	0
+Russulales	Russulales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	79	1	78	71	43	0.4380	70	21	38	0	8	1	2
+Hymenochaetales	Hymenochaetales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	67	0	67	64	13	0.5520	62	16	28	0	1	17	0
+Auriculariales	Auriculariales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	39	0	39	37	11	0.5710	38	14	14	0	4	5	1
+Atheliales	Atheliales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	33	0	33	29	13	0.5400	33	7	19	0	1	5	1
+Gloeophyllales	Gloeophyllales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	24	0	24	17	8	0.4545	21	12	2	0	6	1	0
+Sebacinales	Sebacinales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	9	1	8	8	4	0.3440	9	3	3	0	2	0	1
+Sistotremastrales	Sistotremastrales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	6	0	6	3	3	0.5630	6	2	4	0	0	0	0
+Jaapiales	Jaapiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	5	0	5	5	4	0.4900	5	2	1	0	0	2	0
+Phallales	Phallales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	3	0	3	3	0	0.5220	3	1	1	0	0	1	0
+Corticiales	Corticiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	2	0	2	2	2	0.6920	2	2	0	0	0	0	0
+Geastrales	Geastrales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	2	0	2	2	0	0.4185	2	1	1	0	0	0	0
+Thelephorales	Thelephorales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	2	0	2	2	0	0.3310	2	0	0	0	2	0	0
+Agaricomycetes_no_finer_call	Agaricomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	499	74	425	0	160	0.3840	261	72	93	4	51	38	3
+Microbotryales	Microbotryales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	242	1	241	119	80	0.5340	170	64	67	0	17	18	4
+Sporidiobolales	Sporidiobolales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	227	36	191	182	39	0.9040	42	17	11	1	8	5	0
+Leucosporidiales	Leucosporidiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	10	0	10	10	4	0.5360	10	0	1	0	8	1	0
+Microbotryomycetes_no_finer_call	Microbotryomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	12	5	7	0	4	0.6025	10	1	6	0	2	1	0
+Georgefischeriales	Georgefischeriales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	327	2	325	325	18	0.6110	4	0	1	2	0	1	0
+Ceraceosorales	Ceraceosorales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	47	1	46	4	45	0.5880	47	3	1	1	18	24	0
+Tilletiales	Tilletiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	39	11	28	12	12	0.3700	32	4	15	1	4	8	0
+Exobasidiales	Exobasidiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	27	1	26	23	5	0.5200	15	2	8	3	1	1	0
+Microstromatales	Microstromatales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	26	0	26	26	3	0.8300	15	1	5	4	3	1	1
+Entylomatales	Entylomatales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	3	0	3	3	0	0.3200	3	3	0	0	0	0	0
+Exobasidiomycetes_no_finer_call	Exobasidiomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	18	9	9	0	3	0.5850	11	5	3	3	0	0	0
+Pucciniales	Pucciniales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	353	13	340	216	138	0.6150	295	148	67	6	28	38	8
+Tremellales	Tremellales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	93	2	91	45	31	0.3250	87	23	27	0	9	25	3
+Trichosporonales	Trichosporonales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	50	6	44	28	17	0.4760	28	6	20	0	0	2	0
+Filobasidiales	Filobasidiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	16	0	16	11	11	0.4515	14	5	5	0	1	2	1
+Tremellomycetes_no_finer_call	Tremellomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	27	1	26	0	7	0.4320	26	4	18	0	2	2	0
+Ustilaginales	Ustilaginales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	150	33	117	74	23	0.4120	91	30	48	4	6	3	0
+Violaceomycetales	Violaceomycetales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	11	0	11	11	5	0.4150	10	2	6	1	0	0	1
+Ustilaginomycetes_no_finer_call	Ustilaginomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	10	7	3	0	2	0.5020	3	0	2	1	0	0	0
+Malasseziales	Malasseziales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	110	2	108	103	11	0.4900	96	25	30	0	16	24	1
+Wallemiales	Wallemiales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	18	0	18	14	12	0.3750	17	6	11	0	0	0	0
+Dacrymycetales	Dacrymycetales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	13	0	13	10	5	0.4250	13	3	7	0	2	1	0
+Mixiales	Mixiales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	10	0	10	10	5	0.6030	10	4	5	0	1	0	0
+Basidiomycota_no_finer_call	Basidiomycota (no finer call)	unresolved	5	Fungi	Fungi	Fungi	#eb6834	TRUE	426	118	308	0	103	0.4370	208	62	66	7	32	37	4
+Mucorales	Mucorales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	2200	22	2178	1941	394	0.5440	953	330	423	32	63	83	22
+Endogonales	Endogonales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	975	36	939	498	121	0.5470	388	162	125	1	41	50	9
+Umbelopsidales	Umbelopsidales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	89	0	89	80	19	0.6360	83	38	33	0	8	4	0
+Mucoromycota_no_finer_call	Mucoromycota (no finer call)	unresolved	5	Fungi	Fungi	Fungi	#eb6834	TRUE	60	10	50	0	18	0.3800	48	17	19	1	6	4	1
+Harpellales	Harpellales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	2699	5	2694	2421	66	0.5580	465	168	172	4	52	56	13
+Kickxellales	Kickxellales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	293	6	287	166	91	0.3680	212	67	111	0	14	18	2
+Dimargaritales	Dimargaritales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	69	1	68	49	46	0.3430	61	27	30	0	3	1	0
+Kickxellomycota_no_finer_call	Kickxellomycota (no finer call)	unresolved	5	Fungi	Fungi	Fungi	#eb6834	TRUE	10	0	10	0	4	0.3955	10	4	2	0	3	0	1
+Diversisporales	Diversisporales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	662	24	638	333	272	0.5340	468	212	172	12	40	22	10
+Glomerales	Glomerales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	538	45	493	345	223	0.4590	417	181	117	12	41	61	5
+Archaeosporales	Archaeosporales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	138	0	138	127	17	0.5810	118	52	48	0	4	14	0
+Paraglomerales	Paraglomerales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	109	7	102	59	37	0.3310	95	38	38	0	10	8	1
+Glomeromycetes_no_finer_call	Glomeromycetes (no finer call)	unresolved	5	Fungi	Fungi	Fungi	#eb6834	TRUE	435	28	407	0	83	0.4170	306	92	150	2	18	36	8
+Rhizophydiales	Rhizophydiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	337	3	334	297	232	0.4320	226	68	115	0	23	18	2
+Chytridiales	Chytridiales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	269	7	262	221	91	0.3960	178	49	61	0	32	33	3
+Spizellomycetales	Spizellomycetales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	246	4	242	227	134	0.3910	177	37	97	2	19	14	8
+Lobulomycetales	Lobulomycetales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	112	1	111	103	74	0.4590	68	12	47	0	5	2	2
+Rhizophlyctidales	Rhizophlyctidales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	103	2	101	99	29	0.2910	93	30	21	0	35	7	0
+Synchytriales	Synchytriales	taxon	6	Fungi	Fungi	Fungi	#eb6834	TRUE	96	0	96	81	69	0.3825	90	28	28	4	7	21	2
+Chytridiomycetes_no_finer_call	Chytridiomycetes (no finer call)	unresolved	6	Fungi	Fungi	Fungi	#eb6834	TRUE	482	27	455	182	211	0.3300	233	86	124	0	9	11	3
+Caulochytriales	Caulochytriales	taxon	5	Fungi	Fungi	Fungi	#eb6834	TRUE	13	0	13	13	8	0.3720	13	4	6	0	2	1	0
+Microsporidia	Microsporidia	taxon	4	Fungi	Fungi	Fungi	#eb6834	TRUE	917	9	908	664	466	0.5040	678	277	263	26	35	65	12
+Olpidiales	Olpidiales	taxon	4	Fungi	Fungi	Fungi	#eb6834	TRUE	745	0	745	743	96	0.5950	256	76	91	0	41	45	3
+Mortierellales	Mortierellales	taxon	4	Fungi	Fungi	Fungi	#eb6834	TRUE	274	11	263	163	141	0.3745	182	65	74	2	17	22	2
+Blastocladiales	Blastocladiales	taxon	4	Fungi	Fungi	Fungi	#eb6834	TRUE	231	1	230	163	65	0.4060	167	38	106	0	11	11	1
+Monoblepharidales	Monoblepharidales	taxon	4	Fungi	Fungi	Fungi	#eb6834	TRUE	201	3	198	179	92	0.4360	172	49	58	0	29	35	1
+Basidiobolales	Basidiobolales	taxon	4	Fungi	Fungi	Fungi	#eb6834	TRUE	91	2	89	61	69	0.4590	71	34	22	0	9	5	1
+Entomophthorales	Entomophthorales	taxon	4	Fungi	Fungi	Fungi	#eb6834	TRUE	91	1	90	63	59	0.5610	68	16	36	6	7	2	1
+Rozellomycota	Rozellomycota	taxon	4	Fungi	Fungi	Fungi	#eb6834	TRUE	84	3	81	75	27	0.5045	57	16	34	0	2	4	1
+Neocallimastigales	Neocallimastigales	taxon	4	Fungi	Fungi	Fungi	#eb6834	TRUE	77	2	75	43	39	0.3800	65	23	31	0	4	6	1
+Zoopagales	Zoopagales	taxon	4	Fungi	Fungi	Fungi	#eb6834	TRUE	23	0	23	21	10	0.4170	20	6	8	0	3	3	0
+Fungi_no_finer_call	Fungi (no finer call)	unresolved	4	Fungi	Fungi	Fungi	#eb6834	TRUE	4992	610	4382	0	1357	0.4300	1036	359	446	39	81	83	28
+Craspedida	Craspedida	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2096	0	0	0	0		393	128	167	5	55	33	5
+Ichthyophonida	Ichthyophonida	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	473	0	0	0	0		259	77	105	0	38	31	8
+Filasterea	Filasterea	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	219	0	0	0	0		138	58	53	1	17	5	4
+Rotosphaerida	Rotosphaerida	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	42	0	0	0	0		31	16	10	0	3	2	0
+Opisthokonta_no_finer_call	Opisthokonta (no finer call)	unresolved	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	12677	0	0	0	0		1409	511	613	38	92	120	35
+Gracilariales	Gracilariales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	20008	0	0	0	0		126	57	46	1	10	7	5
+Gigartinales	Gigartinales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	16863	0	0	0	0		223	72	92	1	21	28	9
+Ceramiales	Ceramiales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	54	0	0	0	0		7	0	7	0	0	0	0
+Halymeniales	Halymeniales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	43	0	0	0	0		8	0	8	0	0	0	0
+Gelidiales	Gelidiales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		2	0	2	0	0	0	0
+Florideophyceae_no_finer_call	Florideophyceae (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3544	0	0	0	0		49	14	17	1	7	8	2
+other_Florideophyceae	other Florideophyceae	folded	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		4	0	2	0	2	0	0
+Bangiales	Bangiales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	30379	0	0	0	0		297	105	91	1	38	56	6
+Porphyridiales	Porphyridiales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	555	0	0	0	0		224	82	70	3	25	42	2
+Galdieriales	Galdieriales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	455	0	0	0	0		274	109	118	5	14	21	7
+Cyanidiales	Cyanidiales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	166	0	0	0	0		84	22	41	0	11	9	1
+Bangiophyceae_no_finer_call	Bangiophyceae (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	172	0	0	0	0		94	44	33	0	4	8	5
+Stylonematales	Stylonematales	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	335	0	0	0	0		123	50	48	0	11	12	2
+Rhodophyta_no_finer_call	Rhodophyta (no finer call)	unresolved	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1716	0	0	0	0		283	119	87	17	16	41	3
+Prymnesiales	Prymnesiales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	18850	0	0	0	0		840	259	379	7	97	83	15
+Isochrysidales	Isochrysidales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	9656	0	0	0	0		651	206	284	0	79	67	15
+Pavlovales	Pavlovales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1192	0	0	0	0		269	71	109	0	40	41	8
+Coccolithales	Coccolithales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	18	0	0	0	0		13	4	4	0	1	3	1
+Phaeocystales	Phaeocystales	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		4	0	2	0	0	2	0
+Haptophyta_no_finer_call	Haptophyta (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3129	0	0	0	0		407	126	158	0	65	51	7
+Acanthocystida	Acanthocystida	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		2	1	1	0	0	0	0
+Pyrenomonadales	Pyrenomonadales	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	16168	0	0	0	0		785	258	343	20	83	61	20
+Cryptomonadales	Cryptomonadales	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	350	0	0	0	0		57	28	10	0	8	10	1
+Goniomonadida	Goniomonadida	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		1	1	0	0	0	0	0
+Cryptophyceae_no_finer_call	Cryptophyceae (no finer call)	unresolved	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	51	0	0	0	0		46	17	15	0	2	12	0
+Trypanosomatida	Trypanosomatida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2671	0	0	0	0		562	207	219	3	61	61	11
+Eubodonida	Eubodonida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	275	0	0	0	0		160	42	52	0	37	28	1
+Parabodonida	Parabodonida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		1	0	1	0	0	0	0
+Kinetoplastea_no_finer_call	Kinetoplastea (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	95	0	0	0	0		77	33	33	0	6	5	0
+Eutreptiales	Eutreptiales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	53	0	0	0	0		28	7	17	0	0	4	0
+Euglenales	Euglenales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	24	0	0	0	0		24	10	6	0	5	3	0
+Euglenophyceae_no_finer_call	Euglenophyceae (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	4	0	0	0	0		4	0	2	0	0	2	0
+Diplonemida	Diplonemida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	20	0	0	0	0		19	2	14	0	2	1	0
+other_Euglenozoa	other Euglenozoa	folded	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	0	0	0	0	1	0
+Acrasida	Acrasida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	896	0	0	0	0		410	142	179	1	48	30	10
+other_Eutetramitea	other Eutetramitea	folded	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	1	0	0	0	0	0
+other_Heterolobosea	other Heterolobosea	folded	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	0	1	0	1	0	0
+Jakobida	Jakobida	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	81	0	0	0	0		59	30	12	0	10	7	0
+Discoba_no_finer_call	Discoba (no finer call)	unresolved	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	23	0	0	0	0		23	11	12	0	0	0	0
+Diplomonadida	Diplomonadida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	164	0	0	0	0		135	59	48	0	13	13	2
+Fornicata_no_finer_call	Fornicata (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	868	0	0	0	0		490	185	192	19	38	47	9
+Tritrichomonadida	Tritrichomonadida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	593	0	0	0	0		372	122	170	1	49	26	4
+Trichomonadida	Trichomonadida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	129	0	0	0	0		110	60	34	0	4	9	3
+Parabasalia_no_finer_call	Parabasalia (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	26	0	0	0	0		23	6	11	0	3	3	0
+Oxymonadida	Oxymonadida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	27	0	0	0	0		26	7	10	0	7	2	0
+Preaxostyla_no_finer_call	Preaxostyla (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	227	0	0	0	0		140	41	36	1	26	34	2
+Metamonada_no_finer_call	Metamonada (no finer call)	unresolved	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	659	0	0	0	0		318	120	126	2	34	31	5
+Dictyosteliales	Dictyosteliales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	579	0	0	0	0		280	117	112	4	26	14	7
+Acytosteliales	Acytosteliales	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	172	0	0	0	0		129	50	51	1	14	10	3
+Physariida	Physariida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	10	0	0	0	0		9	3	2	0	0	4	0
+Eumycetozoa_no_finer_call	Eumycetozoa (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	265	0	0	0	0		173	66	78	0	9	17	3
+Cavosteliida	Cavosteliida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	337	0	0	0	0		192	61	77	4	15	27	8
+Mastigamoebida	Mastigamoebida	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	109	0	0	0	0		77	21	33	0	7	12	4
+Evosea_no_finer_call	Evosea (no finer call)	unresolved	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	49	0	0	0	0		42	19	14	0	4	5	0
+Longamoebia	Longamoebia	taxon	4	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	411	0	0	0	0		220	73	86	1	37	20	3
+Dactylopodida	Dactylopodida	taxon	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	27	0	0	0	0		1	1	0	0	0	0	0
+Flabellinia_no_finer_call	Flabellinia (no finer call)	unresolved	5	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	15	0	0	0	0		13	6	5	1	1	0	0
+Amoebozoa_no_finer_call	Amoebozoa (no finer call)	unresolved	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	96	0	0	0	0		69	33	30	0	4	2	0
+other_Amoebozoa	other Amoebozoa	folded	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	1	1	0	0	0	0
+Apusomonadida	Apusomonadida	taxon	2	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	432	0	0	0	0		145	44	63	0	26	11	1
+Cyanophorales	Cyanophorales	taxon	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	23	0	0	0	0		21	5	6	0	2	8	0
+Glaucocystophyceae_no_finer_call	Glaucocystophyceae (no finer call)	unresolved	3	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	1	0	0	0	0		1	1	0	0	0	0	0
+environmental_samples	environmental samples	taxon	2	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	6	0	0	0	0		6	2	4	0	0	0	0
+Eukaryota_incertae_sedis	Eukaryota incertae sedis	taxon	2	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	5	0	0	0	0		5	3	1	0	1	0	0
+unclassified_eukaryotes	unclassified eukaryotes	taxon	2	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	3	0	0	0	0		2	1	1	0	0	0	0
+Eukaryota_no_finer_call	Eukaryota (no finer call)	unresolved	2	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	198599	0	0	0	0		2680	984	1170	146	108	216	56
+other_Eukaryota	other Eukaryota	folded	2	Other eukaryotes	Other eukaryotes	Other eukaryotes	#2a78d6	FALSE	2	0	0	0	0		2	1	1	0	0	0	0
+Candidatus_Pelagibacterales	Candidatus Pelagibacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	67778	0	0	0	0		1754	550	799	181	75	109	40
+Rhodobacterales	Rhodobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	37362	0	0	0	0		2526	987	1052	146	96	196	49
+Hyphomicrobiales	Hyphomicrobiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	27896	0	0	0	0		2482	939	1060	124	94	208	57
+Rhodospirillales	Rhodospirillales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	12436	0	0	0	0		1799	615	841	73	91	131	48
+Puniceispirillales_SeqCode	Puniceispirillales (SeqCode)	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	8987	0	0	0	0		1160	349	589	41	73	79	29
+Sphingomonadales	Sphingomonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	8335	0	0	0	0		1571	546	727	42	86	127	43
+Acetobacterales	Acetobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2918	0	0	0	0		1042	319	508	24	71	86	34
+Caulobacterales	Caulobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1327	0	0	0	0		637	169	345	6	42	44	31
+Rickettsiales	Rickettsiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1032	0	0	0	0		536	175	263	8	35	33	22
+Maricaulales	Maricaulales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1003	0	0	0	0		392	102	221	9	22	24	14
+Parvularculales	Parvularculales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	912	0	0	0	0		534	167	244	11	57	39	16
+Sneathiellales	Sneathiellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	666	0	0	0	0		421	105	199	14	52	34	17
+Hyphomonadales	Hyphomonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	609	0	0	0	0		276	80	143	5	15	15	18
+Kordiimonadales	Kordiimonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	404	0	0	0	0		287	83	146	5	15	26	12
+Holosporales	Holosporales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	314	0	0	0	0		199	62	93	2	16	9	17
+Minwuiales	Minwuiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	290	0	0	0	0		236	62	125	3	16	20	10
+Geminicoccales	Geminicoccales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	283	0	0	0	0		223	92	95	8	9	13	6
+Emcibacterales	Emcibacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	213	0	0	0	0		126	41	54	0	10	6	15
+Iodidimonadales	Iodidimonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	125	0	0	0	0		111	42	43	0	6	9	11
+Futianiales	Futianiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	61	0	0	0	0		60	15	27	0	6	8	4
+Micropepsales	Micropepsales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	45	0	0	0	0		35	14	19	0	1	1	0
+Rhodothalassiales	Rhodothalassiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	8	0	0	0	0		8	4	2	2	0	0	0
+Alphaproteobacteria_no_finer_call	Alphaproteobacteria (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	45464	0	0	0	0		2749	1075	1148	174	95	200	57
+Cellvibrionales	Cellvibrionales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	17954	0	0	0	0		1754	553	829	68	89	172	43
+Oceanospirillales	Oceanospirillales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	13921	0	0	0	0		1980	699	920	76	92	147	46
+Alteromonadales	Alteromonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	12813	0	0	0	0		1898	653	851	78	92	171	53
+Chromatiales	Chromatiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	10510	0	0	0	0		1816	660	829	46	81	155	45
+Pseudomonadales	Pseudomonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	7865	0	0	0	0		1524	477	743	37	86	137	44
+Thiotrichales	Thiotrichales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	7357	0	0	0	0		1587	573	731	61	74	105	43
+Enterobacterales	Enterobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	5190	0	0	0	0		1464	363	845	29	78	109	40
+Vibrionales	Vibrionales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4975	0	0	0	0		1446	429	754	43	84	94	42
+Legionellales	Legionellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3201	0	0	0	0		1015	295	492	42	79	70	37
+Methylococcales	Methylococcales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2868	0	0	0	0		982	285	504	38	56	71	28
+Lysobacterales	Lysobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2777	0	0	0	0		1025	335	477	33	78	69	33
+Moraxellales	Moraxellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2764	0	0	0	0		1094	379	501	34	72	76	32
+Salinisphaerales	Salinisphaerales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1494	0	0	0	0		532	151	277	4	37	36	27
+Pasteurellales	Pasteurellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	991	0	0	0	0		546	150	299	5	46	31	15
+Woeseiales	Woeseiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	685	0	0	0	0		251	94	110	6	14	18	9
+Arenicellales	Arenicellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	452	0	0	0	0		246	88	126	4	8	14	6
+Acidiferrobacterales	Acidiferrobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	423	0	0	0	0		196	78	104	3	2	6	3
+Aeromonadales	Aeromonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	350	0	0	0	0		273	92	130	2	24	18	7
+Nevskiales	Nevskiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	279	0	0	0	0		233	78	115	2	21	11	6
+Steroidobacterales	Steroidobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	261	0	0	0	0		183	74	79	5	5	8	12
+Immundisolibacterales	Immundisolibacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	235	0	0	0	0		167	49	86	0	12	12	8
+Methylohalomonadales	Methylohalomonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	164	0	0	0	0		107	39	44	1	6	6	11
+Candidatus_Berkiellales	Candidatus Berkiellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	161	0	0	0	0		136	53	44	0	32	4	3
+Tenderiales_SeqCode	Tenderiales (SeqCode)	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	129	0	0	0	0		118	35	61	4	7	8	3
+Thiohalomonadales	Thiohalomonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	117	0	0	0	0		112	48	56	1	3	2	2
+Kangiellales	Kangiellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	112	0	0	0	0		98	22	50	2	8	11	5
+Thiohalorhabdales	Thiohalorhabdales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	108	0	0	0	0		98	32	38	5	14	7	2
+Cardiobacteriales	Cardiobacteriales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	107	0	0	0	0		98	14	47	1	20	11	5
+Orbales	Orbales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	75	0	0	0	0		65	9	51	1	1	2	1
+Thiohalobacterales	Thiohalobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	70	0	0	0	0		64	28	21	13	1	1	0
+Thiohalospirales	Thiohalospirales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	63	0	0	0	0		53	29	19	1	2	2	0
+Candidatus_Comchoanobacterales	Candidatus Comchoanobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	54	0	0	0	0		50	15	31	2	0	1	1
+Natronospirales	Natronospirales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	51	0	0	0	0		48	13	28	0	2	3	2
+Candidatus_Tethybacterales	Candidatus Tethybacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	49	0	0	0	0		46	13	21	0	8	1	3
+Gammaproteobacteria_no_finer_call	Gammaproteobacteria (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	59561	0	0	0	0		2840	1040	1208	219	100	210	63
+Burkholderiales	Burkholderiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	29686	0	0	0	0		2221	768	1008	114	93	181	57
+Nitrosomonadales	Nitrosomonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4374	0	0	0	0		1159	310	600	37	63	112	37
+Neisseriales	Neisseriales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1730	0	0	0	0		794	282	365	26	39	52	30
+Rhodocyclales	Rhodocyclales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1090	0	0	0	0		627	200	291	12	50	50	24
+Ferrovales	Ferrovales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4	0	0	0	0		4	0	3	0	0	1	0
+Betaproteobacteria_no_finer_call	Betaproteobacteria (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3619	0	0	0	0		1123	327	554	33	67	114	28
+Magnetococcales	Magnetococcales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1257	0	0	0	0		634	147	347	10	39	67	24
+Acidithiobacillales	Acidithiobacillales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	249	0	0	0	0		197	49	101	9	17	5	16
+Mariprofundales	Mariprofundales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	159	0	0	0	0		131	54	65	2	1	5	4
+Hydrogenophilales	Hydrogenophilales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	54	0	0	0	0		51	20	28	0	2	0	1
+Hydrogenophilia_no_finer_call	Hydrogenophilia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	22	0	0	0	0		20	9	6	2	0	0	3
+Pseudomonadota_no_finer_call	Pseudomonadota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	78906	0	0	0	0		3249	1238	1401	228	96	225	61
+Flavobacteriales	Flavobacteriales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	113065	0	0	0	0		2503	867	1174	91	101	206	64
+Flavobacteriia_no_finer_call	Flavobacteriia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	15	0	0	0	0		15	3	12	0	0	0	0
+Cytophagales	Cytophagales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	28618	0	0	0	0		2061	712	962	68	90	170	59
+Saprospirales	Saprospirales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	16454	0	0	0	0		987	329	440	24	68	89	37
+Bacteroidales	Bacteroidales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	5922	0	0	0	0		1440	415	737	37	88	113	50
+Marinilabiliales	Marinilabiliales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3627	0	0	0	0		1060	318	510	21	82	88	41
+Bacteroidia_no_finer_call	Bacteroidia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1099	0	0	0	0		593	150	304	3	58	57	21
+Chitinophagales	Chitinophagales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3922	0	0	0	0		1045	311	512	11	77	102	32
+Sphingobacteriales	Sphingobacteriales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3902	0	0	0	0		1144	331	535	33	90	111	44
+Bacteroidota_no_finer_call	Bacteroidota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	84804	0	0	0	0		2491	870	1149	97	98	213	64
+Pirellulales	Pirellulales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	13408	0	0	0	0		1486	483	693	43	77	139	51
+Planctomycetales	Planctomycetales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	10876	0	0	0	0		1155	374	584	24	55	76	42
+Gemmatales	Gemmatales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2480	0	0	0	0		791	231	405	12	51	56	36
+Isosphaerales	Isosphaerales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	945	0	0	0	0		421	97	220	17	21	39	27
+Kolteriales	Kolteriales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	245	0	0	0	0		176	48	95	5	2	22	4
+Planctomycetia_no_finer_call	Planctomycetia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	9286	0	0	0	0		1264	438	590	67	45	82	42
+Phycisphaerales	Phycisphaerales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4024	0	0	0	0		524	146	278	5	37	33	25
+Sedimentisphaerales	Sedimentisphaerales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2345	0	0	0	0		294	80	163	7	11	18	15
+Tepidisphaerales	Tepidisphaerales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	332	0	0	0	0		138	47	68	1	3	9	10
+Phycisphaerae_no_finer_call	Phycisphaerae (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	671	0	0	0	0		98	29	56	1	1	6	5
+Candidatus_Brocadiales	Candidatus Brocadiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3312	0	0	0	0		635	176	337	14	40	43	25
+Candidatus_Uabimicrobiales	Candidatus Uabimicrobiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	943	0	0	0	0		327	128	160	5	10	12	12
+Planctomycetota_no_finer_call	Planctomycetota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1295	0	0	0	0		425	114	256	9	14	12	20
+Bacteriovoracales	Bacteriovoracales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	16560	0	0	0	0		1148	310	611	19	70	102	36
+Bdellovibrionales	Bdellovibrionales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	6190	0	0	0	0		933	273	481	12	59	73	35
+Silvanigrellales	Silvanigrellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	415	0	0	0	0		270	101	108	1	28	12	20
+Oligoflexales	Oligoflexales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	323	0	0	0	0		194	66	101	5	6	10	6
+Oligoflexia_no_finer_call	Oligoflexia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	11	0	0	0	0		10	5	3	0	0	0	2
+Bdellovibrionota_no_finer_call	Bdellovibrionota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1998	0	0	0	0		607	160	326	8	48	43	22
+Desulfovibrionales	Desulfovibrionales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4186	0	0	0	0		961	294	463	50	54	67	33
+Desulfobacterales	Desulfobacterales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3912	0	0	0	0		852	268	422	33	62	38	29
+Geobacterales	Geobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1470	0	0	0	0		695	237	322	31	52	30	23
+Desulfuromonadales	Desulfuromonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	774	0	0	0	0		360	128	169	23	16	10	14
+Desulfuromonadia_no_finer_call	Desulfuromonadia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	373	0	0	0	0		224	91	108	9	4	7	5
+Desulfobulbales	Desulfobulbales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2344	0	0	0	0		712	202	356	26	55	34	39
+Syntrophobacterales	Syntrophobacterales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	466	0	0	0	0		195	42	120	11	10	8	4
+Desulfarculales	Desulfarculales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	328	0	0	0	0		179	52	91	7	5	5	19
+Syntrophales	Syntrophales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	303	0	0	0	0		217	78	90	10	13	6	20
+Desulfomonilales	Desulfomonilales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	210	0	0	0	0		148	53	62	8	11	9	5
+Thermodesulfobacteriales	Thermodesulfobacteriales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	209	0	0	0	0		161	62	83	6	2	5	3
+Candidatus_Desulfofervidales	Candidatus Desulfofervidales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	127	0	0	0	0		81	27	38	3	3	4	6
+Dissulfuribacterales	Dissulfuribacterales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	95	0	0	0	0		65	23	29	4	2	4	3
+Desulfobaccales	Desulfobaccales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	78	0	0	0	0		55	20	27	3	2	3	0
+Thermodesulfobacteriota_no_finer_call	Thermodesulfobacteriota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2286	0	0	0	0		663	225	341	24	21	27	25
+Verrucomicrobiales	Verrucomicrobiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	5851	0	0	0	0		1023	285	507	17	55	116	43
+Limisphaerales	Limisphaerales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	134	0	0	0	0		77	32	30	0	3	7	5
+Verrucomicrobiia_no_finer_call	Verrucomicrobiia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	16	0	0	0	0		16	5	4	1	1	4	1
+Puniceicoccales	Puniceicoccales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3500	0	0	0	0		933	300	453	30	51	62	37
+Opitutales	Opitutales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	962	0	0	0	0		477	148	236	12	26	31	24
+Opitutia_no_finer_call	Opitutia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1227	0	0	0	0		221	108	91	1	1	12	8
+Pedosphaerales	Pedosphaerales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	496	0	0	0	0		261	107	121	8	8	9	8
+Chthoniobacterales	Chthoniobacterales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	322	0	0	0	0		202	66	101	4	2	17	12
+Terrimicrobiales	Terrimicrobiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	259	0	0	0	0		149	45	63	0	8	29	4
+Methylacidiphilales	Methylacidiphilales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	132	0	0	0	0		115	31	53	1	19	8	3
+Verrucomicrobiota_no_finer_call	Verrucomicrobiota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2003	0	0	0	0		718	215	366	22	20	58	37
+Myxococcales	Myxococcales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4261	0	0	0	0		953	309	429	50	71	63	31
+Polyangiales	Polyangiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3105	0	0	0	0		646	215	324	19	28	32	28
+Nannocystales	Nannocystales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2309	0	0	0	0		648	223	300	20	34	52	19
+Haliangiales	Haliangiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	722	0	0	0	0		270	96	142	0	7	8	17
+Myxococcota_no_finer_call	Myxococcota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1913	0	0	0	0		515	147	276	14	36	19	23
+Vicinamibacterales	Vicinamibacterales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3062	0	0	0	0		257	99	126	5	4	7	16
+Terriglobales	Terriglobales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1407	0	0	0	0		605	164	312	19	39	39	32
+Candidatus_Acidiferrales	Candidatus Acidiferrales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	556	0	0	0	0		299	81	148	8	28	14	20
+Bryobacterales	Bryobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	331	0	0	0	0		149	52	76	5	5	6	5
+Terriglobia_no_finer_call	Terriglobia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	282	0	0	0	0		162	66	72	13	1	7	3
+Acanthopleuribacterales	Acanthopleuribacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	748	0	0	0	0		376	153	182	15	7	11	8
+Holophagales	Holophagales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	272	0	0	0	0		195	64	105	6	3	6	11
+Thermotomaculales	Thermotomaculales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	149	0	0	0	0		117	50	57	1	1	3	5
+Holophagae_no_finer_call	Holophagae (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	13	0	0	0	0		13	3	9	1	0	0	0
+Blastocatellales	Blastocatellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	233	0	0	0	0		126	46	64	5	1	5	5
+Chloracidobacteriales	Chloracidobacteriales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	189	0	0	0	0		113	45	50	4	2	4	8
+Blastocatellia_no_finer_call	Blastocatellia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	40	0	0	0	0		18	6	7	2	0	2	1
+Thermoanaerobaculales	Thermoanaerobaculales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	363	0	0	0	0		111	39	59	5	2	5	1
+Acidobacteriota_no_finer_call	Acidobacteriota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	370	0	0	0	0		135	43	74	9	0	4	5
+Gaopeijiales	Gaopeijiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4820	0	0	0	0		328	116	178	9	4	9	12
+Longimicrobiales	Longimicrobiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	497	0	0	0	0		193	75	97	6	2	6	7
+Longimicrobiia_no_finer_call	Longimicrobiia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	431	0	0	0	0		118	44	57	1	0	5	11
+Gemmatimonadales	Gemmatimonadales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1102	0	0	0	0		442	152	231	16	7	6	30
+Gemmatimonadota_no_finer_call	Gemmatimonadota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	385	0	0	0	0		140	47	77	2	1	4	9
+Campylobacterales	Campylobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	6436	0	0	0	0		1163	379	540	33	85	84	42
+Nautiliales	Nautiliales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	99	0	0	0	0		84	27	42	0	4	6	5
+Epsilonproteobacteria_no_finer_call	Epsilonproteobacteria (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	327	0	0	0	0		223	78	115	2	9	15	4
+Desulfurellales	Desulfurellales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	143	0	0	0	0		128	39	75	3	2	5	4
+Campylobacterota_no_finer_call	Campylobacterota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	10	0	0	0	0		9	0	7	0	1	0	1
+Leptospirales	Leptospirales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3330	0	0	0	0		751	237	375	20	49	37	33
+Spirochaetales	Spirochaetales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1020	0	0	0	0		529	193	266	9	11	20	30
+Treponematales	Treponematales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	625	0	0	0	0		397	126	206	10	20	15	20
+Brachyspirales	Brachyspirales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	292	0	0	0	0		216	60	105	1	20	23	7
+Brevinematales	Brevinematales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	130	0	0	0	0		64	23	34	1	3	3	0
+Winmispirales	Winmispirales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	56	0	0	0	0		50	17	24	0	4	1	4
+Spirochaetia_no_finer_call	Spirochaetia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	206	0	0	0	0		145	62	69	0	4	6	4
+Spirochaetota_no_finer_call	Spirochaetota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	46	0	0	0	0		37	16	19	1	0	0	1
+Nitrospirales	Nitrospirales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1857	0	0	0	0		588	181	309	27	22	25	24
+Candidatus_Troglogloeales	Candidatus Troglogloeales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	188	0	0	0	0		138	43	65	4	6	4	16
+Nitrospiria_no_finer_call	Nitrospiria (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	71	0	0	0	0		62	23	34	3	1	0	1
+Thermodesulfovibrionales	Thermodesulfovibrionales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1684	0	0	0	0		825	191	489	22	37	56	30
+Nitrospirota_no_finer_call	Nitrospirota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	140	0	0	0	0		95	34	53	0	3	2	3
+Candidatus_Entotheonellales	Candidatus Entotheonellales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3731	0	0	0	0		721	266	335	25	23	45	27
+Tichowtungiales	Tichowtungiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1105	0	0	0	0		396	119	185	3	33	37	19
+Kiritimatiellales	Kiritimatiellales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1011	0	0	0	0		371	104	193	1	14	47	12
+Kiritimatiellota_no_finer_call	Kiritimatiellota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	315	0	0	0	0		125	42	68	0	7	2	6
+Parachlamydiales	Parachlamydiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1842	0	0	0	0		713	229	345	7	61	47	24
+Chlamydiales	Chlamydiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	39	0	0	0	0		38	24	9	0	3	2	0
+Chlamydiia_no_finer_call	Chlamydiia (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	127	0	0	0	0		116	47	60	0	2	5	2
+Nitrospinales	Nitrospinales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1927	0	0	0	0		437	122	233	2	20	34	26
+Fibrobacterales	Fibrobacterales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1792	0	0	0	0		258	149	93	2	6	4	4
+Chitinivibrionales	Chitinivibrionales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	126	0	0	0	0		80	66	9	0	1	4	0
+Fibrobacterota_no_finer_call	Fibrobacterota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4	0	0	0	0		4	4	0	0	0	0	0
+Fidelibacterales	Fidelibacterales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1880	0	0	0	0		508	154	296	15	13	11	19
+Balneolales	Balneolales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1693	0	0	0	0		747	246	356	15	45	64	21
+Rhodothermales	Rhodothermales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1590	0	0	0	0		493	178	261	13	11	12	18
+Chlorobiales	Chlorobiales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1394	0	0	0	0		586	152	308	14	46	41	25
+Ignavibacteriales	Ignavibacteriales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1149	0	0	0	0		490	162	254	19	22	16	17
+Lentisphaerales	Lentisphaerales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	507	0	0	0	0		330	122	156	0	23	19	10
+Victivallales	Victivallales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	241	0	0	0	0		150	51	81	4	7	5	2
+Lentisphaeria_no_finer_call	Lentisphaeria (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4	0	0	0	0		4	1	3	0	0	0	0
+Oligosphaerales	Oligosphaerales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	287	0	0	0	0		81	27	46	0	5	1	2
+Lentisphaerota_no_finer_call	Lentisphaerota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	76	0	0	0	0		58	17	33	0	1	3	4
+Aquificales	Aquificales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	487	0	0	0	0		323	110	168	12	12	9	12
+Desulfurobacteriales	Desulfurobacteriales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	364	0	0	0	0		257	78	124	4	29	11	11
+Aquificia_no_finer_call	Aquificia (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	44	0	0	0	0		38	17	19	0	0	0	2
+Calditrichales	Calditrichales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	865	0	0	0	0		329	85	195	10	18	9	12
+Candidatus_Kryptoniota	Candidatus Kryptoniota	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	801	0	0	0	0		391	133	185	41	4	7	21
+Thermomicrobiales	Thermomicrobiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	245	0	0	0	0		127	44	49	27	0	4	3
+Sphaerobacterales	Sphaerobacterales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	233	0	0	0	0		176	65	85	5	12	4	5
+Thermomicrobia_no_finer_call	Thermomicrobia (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	139	0	0	0	0		93	43	40	4	0	3	3
+Candidatus_Omnitrophota	Candidatus Omnitrophota	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	399	0	0	0	0		285	58	198	3	7	15	4
+Cloacimonadales_SeqCode	Cloacimonadales (SeqCode)	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	340	0	0	0	0		162	49	88	5	7	4	9
+Deferribacterales	Deferribacterales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	321	0	0	0	0		251	90	127	5	12	9	8
+Elusimicrobiales	Elusimicrobiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	117	0	0	0	0		98	28	56	8	2	4	0
+Endomicrobiales	Endomicrobiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	51	0	0	0	0		40	12	23	4	0	0	1
+Elusimicrobiota_no_finer_call	Elusimicrobiota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	6	0	0	0	0		4	0	3	1	0	0	0
+Atribacterales	Atribacterales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	139	0	0	0	0		117	29	72	1	4	8	3
+Abditibacteriales	Abditibacteriales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	89	0	0	0	0		77	24	46	0	2	3	2
+Coprothermobacterales	Coprothermobacterales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	71	0	0	0	0		66	34	23	0	1	2	6
+Thermosulfidibacterales	Thermosulfidibacterales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	53	0	0	0	0		44	7	31	1	0	5	0
+Candidatus_Cryosericales	Candidatus Cryosericales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	45	0	0	0	0		41	12	22	0	0	7	0
+Dictyoglomales	Dictyoglomales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	41	0	0	0	0		32	7	19	2	3	0	1
+Chrysiogenales	Chrysiogenales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	35	0	0	0	0		32	14	16	0	0	2	0
+Caldisericales	Caldisericales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	28	0	0	0	0		27	8	11	7	1	0	0
+Thermodesulfobiales	Thermodesulfobiales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	27	0	0	0	0		24	13	9	0	0	0	2
+Pseudomonadati_no_finer_call	Pseudomonadati (no finer call)	unresolved	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	137909	0	0	0	0		3305	1271	1335	308	99	225	67
+Micrococcales	Micrococcales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	6433	0	0	0	0		1480	467	666	51	74	178	44
+Kitasatosporales	Kitasatosporales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4493	0	0	0	0		1294	388	607	77	78	104	40
+Mycobacteriales	Mycobacteriales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3966	0	0	0	0		1276	362	623	88	64	96	43
+Streptosporangiales	Streptosporangiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2825	0	0	0	0		1029	345	474	43	59	78	30
+Propionibacteriales	Propionibacteriales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2146	0	0	0	0		753	234	378	18	50	44	29
+Pseudonocardiales	Pseudonocardiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1969	0	0	0	0		851	247	450	26	59	44	25
+Micromonosporales	Micromonosporales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1910	0	0	0	0		847	264	429	26	49	48	31
+Candidatus_Nanopelagicales	Candidatus Nanopelagicales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	731	0	0	0	0		402	117	201	52	11	9	12
+Geodermatophilales	Geodermatophilales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	407	0	0	0	0		264	72	151	4	8	14	15
+Frankiales	Frankiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	362	0	0	0	0		235	78	134	9	1	6	7
+Kineosporiales	Kineosporiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	276	0	0	0	0		210	56	109	3	8	25	9
+Jiangellales	Jiangellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	274	0	0	0	0		227	63	100	31	12	12	9
+Actinomycetales	Actinomycetales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	227	0	0	0	0		207	74	95	14	8	6	10
+Bifidobacteriales	Bifidobacteriales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	197	0	0	0	0		184	55	76	4	25	23	1
+Glycomycetales	Glycomycetales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	137	0	0	0	0		126	21	83	2	7	3	10
+Nakamurellales	Nakamurellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	93	0	0	0	0		83	37	37	2	3	4	0
+Sporichthyales	Sporichthyales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	92	0	0	0	0		73	25	40	1	3	4	0
+Jatrophihabitantales	Jatrophihabitantales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	74	0	0	0	0		70	3	55	1	0	9	2
+Catenulisporales	Catenulisporales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	55	0	0	0	0		51	17	26	1	3	4	0
+Motilibacterales	Motilibacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	38	0	0	0	0		35	4	29	0	0	2	0
+Allobogoriellales	Allobogoriellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	37	0	0	0	0		34	9	15	1	0	7	2
+Cryptosporangiales	Cryptosporangiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	25	0	0	0	0		25	4	18	0	0	2	1
+Actinopolysporales	Actinopolysporales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	20	0	0	0	0		20	2	11	1	6	0	0
+Candidatus_Actinomarinales	Candidatus Actinomarinales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	13	0	0	0	0		13	2	1	10	0	0	0
+Acidothermales	Acidothermales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	9	0	0	0	0		8	2	4	0	2	0	0
+Actinomycetes_no_finer_call	Actinomycetes (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	20284	0	0	0	0		2442	784	1073	259	89	184	53
+Acidimicrobiales	Acidimicrobiales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	30858	0	0	0	0		1480	490	669	164	39	84	34
+Solirubrobacterales	Solirubrobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	750	0	0	0	0		380	133	196	12	9	14	16
+Gaiellales	Gaiellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	210	0	0	0	0		116	28	70	5	1	5	7
+Thermoleophilales	Thermoleophilales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	17	0	0	0	0		16	9	4	0	0	1	2
+Thermoleophilia_no_finer_call	Thermoleophilia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	25	0	0	0	0		21	4	13	1	1	2	0
+Euzebyales	Euzebyales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	469	0	0	0	0		313	106	169	17	6	10	5
+Egibacterales	Egibacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	230	0	0	0	0		169	37	99	25	0	4	4
+Egicoccales	Egicoccales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	165	0	0	0	0		134	41	55	19	8	8	3
+Nitriliruptoria_no_finer_call	Nitriliruptoria (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	105	0	0	0	0		85	18	59	2	1	4	1
+Eggerthellales	Eggerthellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	267	0	0	0	0		215	59	115	2	18	11	10
+Coriobacteriales	Coriobacteriales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	180	0	0	0	0		158	33	96	4	5	17	3
+Coriobacteriia_no_finer_call	Coriobacteriia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	118	0	0	0	0		112	45	50	7	1	5	4
+Rubrobacterales	Rubrobacterales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	258	0	0	0	0		163	55	73	7	11	6	11
+Candidatus_Hakubellales	Candidatus Hakubellales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	148	0	0	0	0		104	40	49	7	4	3	1
+Actinomycetota_no_finer_call	Actinomycetota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	9016	0	0	0	0		1728	618	768	195	35	76	36
+Caryophanales	Caryophanales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	14342	0	0	0	0		2215	726	1056	154	86	134	59
+Lactobacillales	Lactobacillales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1816	0	0	0	0		885	243	410	78	56	64	34
+Thermicanales	Thermicanales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	8	0	0	0	0		8	0	8	0	0	0	0
+Bacilli_no_finer_call	Bacilli (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	855	0	0	0	0		590	194	296	12	36	31	21
+Eubacteriales	Eubacteriales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	6662	0	0	0	0		1481	488	693	76	74	101	49
+Lachnospirales	Lachnospirales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2911	0	0	0	0		903	314	436	18	47	46	42
+Peptostreptococcales	Peptostreptococcales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	850	0	0	0	0		449	156	218	13	20	20	22
+Halanaerobiales	Halanaerobiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	832	0	0	0	0		410	130	226	11	20	10	13
+Thermoanaerobacterales	Thermoanaerobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	300	0	0	0	0		208	75	108	5	11	4	5
+Neomoorellales	Neomoorellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	191	0	0	0	0		154	36	90	8	8	8	4
+Monoglobales	Monoglobales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	133	0	0	0	0		118	49	53	0	3	6	7
+Christensenellales	Christensenellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	130	0	0	0	0		121	27	37	0	25	30	2
+Acetivibrionales	Acetivibrionales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	116	0	0	0	0		60	23	33	1	1	2	0
+Thermosediminibacterales	Thermosediminibacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	90	0	0	0	0		73	30	37	2	2	1	1
+Mahellales	Mahellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	52	0	0	0	0		44	15	28	0	0	1	0
+Natranaerobiales	Natranaerobiales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	44	0	0	0	0		39	17	15	1	2	3	1
+Lutisporales	Lutisporales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	16	0	0	0	0		12	3	8	0	1	0	0
+Caldicoprobacterales	Caldicoprobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	15	0	0	0	0		13	4	8	0	1	0	0
+Koleobacterales	Koleobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	13	0	0	0	0		10	3	7	0	0	0	0
+Clostridia_no_finer_call	Clostridia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2584	0	0	0	0		893	269	437	29	65	62	31
+Selenomonadales	Selenomonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	758	0	0	0	0		459	135	251	6	21	23	23
+Veillonellales	Veillonellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	161	0	0	0	0		136	45	65	3	9	6	8
+Acidaminococcales	Acidaminococcales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	70	0	0	0	0		69	31	30	1	1	2	4
+Negativicutes_no_finer_call	Negativicutes (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	234	0	0	0	0		174	48	93	1	9	10	13
+Tissierellales	Tissierellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	708	0	0	0	0		510	151	246	38	24	30	21
+Tissierellia_no_finer_call	Tissierellia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	32	0	0	0	0		32	4	24	0	3	0	1
+Erysipelotrichales	Erysipelotrichales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	357	0	0	0	0		229	54	105	2	17	23	28
+Desulfuribacillales	Desulfuribacillales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	224	0	0	0	0		149	39	85	0	3	8	14
+Limnochordales	Limnochordales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	147	0	0	0	0		96	37	40	3	1	4	11
+Caldicellulosiruptorales	Caldicellulosiruptorales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	62	0	0	0	0		57	18	26	7	2	2	2
+Dethiobacterales	Dethiobacterales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	28	0	0	0	0		26	3	18	0	3	2	0
+Culicoidibacterales	Culicoidibacterales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	13	0	0	0	0		13	2	2	0	7	2	0
+Bacillota_no_finer_call	Bacillota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	9873	0	0	0	0		1914	659	823	197	79	106	50
+Synechococcales	Synechococcales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	16422	0	0	0	0		1777	561	724	310	67	80	35
+Oscillatoriales	Oscillatoriales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3924	0	0	0	0		640	202	308	9	45	42	34
+Chroococcales	Chroococcales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2713	0	0	0	0		876	327	377	21	53	69	29
+Nostocales	Nostocales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2062	0	0	0	0		839	255	400	21	66	62	35
+Coleofasciculales	Coleofasciculales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1838	0	0	0	0		950	355	421	34	50	55	35
+Leptolyngbyales	Leptolyngbyales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	443	0	0	0	0		324	77	168	5	33	27	14
+Acaryochloridales	Acaryochloridales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	436	0	0	0	0		224	57	136	1	7	12	11
+Oculatellales	Oculatellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	403	0	0	0	0		242	84	121	3	1	17	16
+Pseudanabaenales	Pseudanabaenales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	374	0	0	0	0		297	138	118	2	10	11	18
+Aerosakkonematales	Aerosakkonematales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	368	0	0	0	0		247	97	124	2	10	9	5
+Pleurocapsales	Pleurocapsales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	291	0	0	0	0		191	89	73	2	5	11	11
+Desertifilales	Desertifilales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	132	0	0	0	0		108	53	43	0	7	2	3
+Chroococcidiopsidales	Chroococcidiopsidales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	99	0	0	0	0		88	30	34	2	10	8	4
+Nodosilineales	Nodosilineales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	99	0	0	0	0		83	31	39	2	3	4	4
+Gomontiellales	Gomontiellales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	87	0	0	0	0		81	25	41	0	4	8	3
+Gloeomargaritales	Gloeomargaritales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	81	0	0	0	0		77	13	34	2	25	2	1
+Neosynechococcales	Neosynechococcales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	54	0	0	0	0		44	22	20	0	2	0	0
+Gloeobacterales	Gloeobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	47	0	0	0	0		45	17	19	2	0	6	1
+Spirulinales	Spirulinales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	47	0	0	0	0		46	20	18	0	1	4	3
+Thermostichales	Thermostichales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	15	0	0	0	0		15	5	6	0	0	0	4
+Geitlerinematales	Geitlerinematales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	10	0	0	0	0		10	4	3	0	1	1	1
+Prochlorotrichales	Prochlorotrichales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	7	0	0	0	0		7	2	3	0	0	1	1
+Cyanophyceae_no_finer_call	Cyanophyceae (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	5329	0	0	0	0		1377	458	650	67	77	79	46
+Cyanobacteriota_no_finer_call	Cyanobacteriota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	560	0	0	0	0		360	119	189	9	15	14	14
+Candidatus_Lucifugimonadales	Candidatus Lucifugimonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4095	0	0	0	0		444	184	200	9	9	16	26
+Dehalococcoidales	Dehalococcoidales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	913	0	0	0	0		264	114	118	5	7	11	9
+Dehalococcoidia_no_finer_call	Dehalococcoidia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	56	0	0	0	0		51	36	10	0	0	2	3
+Anaerolineales	Anaerolineales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2558	0	0	0	0		469	134	261	23	15	21	15
+Chloroflexales	Chloroflexales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	590	0	0	0	0		294	76	140	9	24	32	13
+Herpetosiphonales	Herpetosiphonales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	349	0	0	0	0		280	74	141	18	20	12	15
+Candidatus_Chloroheliales	Candidatus Chloroheliales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	176	0	0	0	0		142	43	75	2	11	6	5
+Thermobaculales_SeqCode	Thermobaculales (SeqCode)	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	123	0	0	0	0		99	47	44	1	0	2	5
+Chloroflexia_no_finer_call	Chloroflexia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	154	0	0	0	0		113	34	36	5	17	14	7
+Ktedonobacterales	Ktedonobacterales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	941	0	0	0	0		528	133	283	20	22	42	28
+Thermogemmatisporales	Thermogemmatisporales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	58	0	0	0	0		50	23	18	0	6	2	1
+Ktedonobacteria_no_finer_call	Ktedonobacteria (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	66	0	0	0	0		57	18	30	3	2	2	2
+Caldilineales	Caldilineales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	963	0	0	0	0		362	120	202	13	5	11	11
+Tepidiformales	Tepidiformales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	897	0	0	0	0		306	107	148	6	11	22	12
+Promineifilales_SeqCode	Promineifilales (SeqCode)	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	663	0	0	0	0		316	104	163	13	6	21	9
+Ardenticatenales	Ardenticatenales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	219	0	0	0	0		132	51	55	6	5	9	6
+Ardenticatenia_no_finer_call	Ardenticatenia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	11	0	0	0	0		11	3	5	0	0	1	2
+Phototrophicales	Phototrophicales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	451	0	0	0	0		163	51	86	12	0	7	7
+Thermoflexales	Thermoflexales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	301	0	0	0	0		106	50	45	5	1	3	2
+Chloroflexota_no_finer_call	Chloroflexota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	2426	0	0	0	0		482	173	240	26	6	11	26
+Acholeplasmatales	Acholeplasmatales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	516	0	0	0	0		219	77	103	1	25	13	0
+Candidatus_Izemoplasmatales	Candidatus Izemoplasmatales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	472	0	0	0	0		51	20	24	0	4	1	2
+Entomoplasmatales	Entomoplasmatales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	233	0	0	0	0		207	38	134	12	1	13	9
+Mycoplasmatales	Mycoplasmatales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	148	0	0	0	0		139	35	65	0	26	11	2
+Haloplasmatales	Haloplasmatales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	19	0	0	0	0		17	4	5	1	3	3	1
+Anaeroplasmatales	Anaeroplasmatales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	4	0	0	0	0		3	2	0	0	1	0	0
+Mollicutes_no_finer_call	Mollicutes (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	67	0	0	0	0		46	8	31	0	4	3	0
+Mycoplasmoidales	Mycoplasmoidales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	282	0	0	0	0		233	65	104	4	32	21	7
+Mycoplasmatota_no_finer_call	Mycoplasmatota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	88	0	0	0	0		82	35	35	0	5	2	5
+Minisyncoccales	Minisyncoccales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	718	0	0	0	0		172	45	89	11	19	3	5
+Nanosynbacterales	Nanosynbacterales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	52	0	0	0	0		46	18	26	0	0	1	1
+Capsulimonadales	Capsulimonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	189	0	0	0	0		160	65	75	1	8	9	2
+Armatimonadales	Armatimonadales	taxon	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	167	0	0	0	0		113	47	55	1	2	4	4
+Armatimonadia_no_finer_call	Armatimonadia (no finer call)	unresolved	5	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	9	0	0	0	0		9	3	6	0	0	0	0
+Fimbriimonadales	Fimbriimonadales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	122	0	0	0	0		80	28	42	0	3	4	3
+Chthonomonadales	Chthonomonadales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	119	0	0	0	0		82	26	48	5	1	2	0
+Armatimonadota_no_finer_call	Armatimonadota (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	49	0	0	0	0		30	13	14	1	0	2	0
+Candidatus_Termititenacales	Candidatus Termititenacales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	104	0	0	0	0		84	34	33	1	5	3	8
+Candidatus_Dormibacterales	Candidatus Dormibacterales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	77	0	0	0	0		61	10	35	3	6	4	3
+Vulcanimicrobiales	Vulcanimicrobiales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	17	0	0	0	0		16	7	9	0	0	0	0
+Bacillati_no_finer_call	Bacillati (no finer call)	unresolved	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	11918	0	0	0	0		2213	773	926	251	84	127	52
+Thermales	Thermales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1121	0	0	0	0		506	147	291	14	18	16	20
+Deinococcales	Deinococcales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1108	0	0	0	0		620	176	306	23	36	50	29
+Trueperales	Trueperales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	178	0	0	0	0		127	35	82	4	1	4	1
+Deinococci_no_finer_call	Deinococci (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	172	0	0	0	0		149	62	64	10	0	4	9
+Thermotogales	Thermotogales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1772	0	0	0	0		165	52	89	6	4	6	8
+Petrotogales	Petrotogales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	419	0	0	0	0		280	77	128	14	23	31	7
+Kosmotogales	Kosmotogales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	109	0	0	0	0		79	25	44	2	2	3	3
+Thermotogae_no_finer_call	Thermotogae (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	100	0	0	0	0		77	17	48	2	4	1	5
+Synergistales	Synergistales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	295	0	0	0	0		222	82	102	6	11	10	11
+Thermotogati_no_finer_call	Thermotogati (no finer call)	unresolved	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	12	0	0	0	0		12	3	5	2	0	0	2
+Bradymonadales	Bradymonadales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	3424	0	0	0	0		567	178	290	35	24	23	17
+Deltaproteobacteria_no_finer_call	Deltaproteobacteria (no finer call)	unresolved	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	61	0	0	0	0		51	14	30	1	2	1	3
+Candidatus_Uhriibacteriota	Candidatus Uhriibacteriota	taxon	2	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1802	0	0	0	0		230	63	136	12	14	5	0
+candidate_division_CSSED10-310	candidate division CSSED10-310	taxon	2	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	1039	0	0	0	0		505	137	261	18	29	40	20
+Candidatus_Absconditibacteriota	Candidatus Absconditibacteriota	taxon	2	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	812	0	0	0	0		194	37	111	1	18	25	2
+Candidatus_Vecturitrichales	Candidatus Vecturitrichales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	322	0	0	0	0		186	51	107	7	9	6	6
+Candidatus_Moduliflexales	Candidatus Moduliflexales	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	311	0	0	0	0		238	63	110	1	24	34	6
+Candidatus_Moduliflexota_no_finer_call	Candidatus Moduliflexota (no finer call)	unresolved	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	123	0	0	0	0		89	22	57	4	2	2	2
+Fusobacteriales	Fusobacteriales	taxon	2	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	741	0	0	0	0		490	163	238	10	38	26	15
+Saccharimonadales_SeqCode	Saccharimonadales (SeqCode)	taxon	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	248	0	0	0	0		90	31	43	1	9	3	3
+Candidatus_Nanosyncoccales	Candidatus Nanosyncoccales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	55	0	0	0	0		39	18	20	0	1	0	0
+Candidatus_Nanogingivales	Candidatus Nanogingivales	taxon	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	12	0	0	0	0		11	4	4	2	1	0	0
+Candidatus_Nanosyncoccalia_no_finer_call	Candidatus Nanosyncoccalia (no finer call)	unresolved	4	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	7	0	0	0	0		7	2	5	0	0	0	0
+Candidatus_Saccharimonadota_no_finer_call	Candidatus Saccharimonadota (no finer call)	unresolved	3	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	392	0	0	0	0		163	52	87	3	9	11	1
+Methylomirabilales_SeqCode	Methylomirabilales (SeqCode)	taxon	2	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	347	0	0	0	0		190	63	98	10	4	11	4
+Candidatus_Eiseniibacteriota	Candidatus Eiseniibacteriota	taxon	2	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	320	0	0	0	0		176	70	86	4	4	8	4
+Fervidibacterales	Fervidibacterales	taxon	2	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	225	0	0	0	0		85	29	44	4	1	3	4
+Bipolaricaulales_SeqCode	Bipolaricaulales (SeqCode)	taxon	2	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	137	0	0	0	0		54	10	35	6	2	1	0
+Candidatus_Babeliales	Candidatus Babeliales	taxon	2	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	122	0	0	0	0		96	40	39	0	10	4	3
+Candidatus_Mcinerneyibacteriales	Candidatus Mcinerneyibacteriales	taxon	2	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	61	0	0	0	0		46	15	26	3	0	1	1
+Bacteria_no_finer_call	Bacteria (no finer call)	unresolved	2	Bacteria	Bacteria	Bacteria	#1baf7a	FALSE	245001	0	0	0	0		3601	1266	1493	433	101	238	70
+Pantevenvirales	Pantevenvirales	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	370877	0	0	0	0		2709	960	1146	276	85	192	50
+Autographivirales	Autographivirales	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	37385	0	0	0	0		2381	827	998	250	92	167	47
+Crassvirales	Crassvirales	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	3239	0	0	0	0		732	224	350	5	64	68	21
+Grandevirales	Grandevirales	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	2361	0	0	0	0		462	109	251	4	41	43	14
+Magrovirales	Magrovirales	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	2212	0	0	0	0		277	59	183	1	5	14	15
+Juravirales	Juravirales	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	1373	0	0	0	0		278	103	135	9	11	8	12
+Thumleimavirales	Thumleimavirales	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	219	0	0	0	0		145	26	91	0	2	11	15
+Nakonvirales	Nakonvirales	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	40	0	0	0	0		33	0	20	1	0	3	9
+Kirjokansivirales	Kirjokansivirales	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	28	0	0	0	0		26	2	22	1	0	0	1
+Methanobavirales	Methanobavirales	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	16	0	0	0	0		16	3	13	0	0	0	0
+Caudoviricetes_no_finer_call	Caudoviricetes (no finer call)	unresolved	4	Viruses	Viruses	Viruses	#eda100	FALSE	357284	0	0	0	0		3279	1203	1382	312	97	224	61
+Herpesvirales	Herpesvirales	taxon	3	Viruses	Viruses	Viruses	#eda100	FALSE	33	0	0	0	0		30	9	13	2	4	2	0
+Algavirales	Algavirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	208125	0	0	0	0		1561	500	753	28	87	153	40
+Imitervirales	Imitervirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	204733	0	0	0	0		1701	528	865	41	85	139	43
+Pimascovirales	Pimascovirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	10132	0	0	0	0		763	214	387	5	77	59	21
+Megaviricetes_no_finer_call	Megaviricetes (no finer call)	unresolved	6	Viruses	Viruses	Viruses	#eda100	FALSE	3813	0	0	0	0		804	295	351	0	61	76	21
+Chitovirales	Chitovirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	169	0	0	0	0		128	41	66	0	12	9	0
+Asfuvirales	Asfuvirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	128	0	0	0	0		77	31	39	0	1	5	1
+Nucleocytoviricota_no_finer_call	Nucleocytoviricota (no finer call)	unresolved	5	Viruses	Viruses	Viruses	#eda100	FALSE	34	0	0	0	0		28	12	11	0	0	4	1
+other_Nucleocytoviricota	other Nucleocytoviricota	folded	5	Viruses	Viruses	Viruses	#eda100	FALSE	1	0	0	0	0		1	1	0	0	0	0	0
+Priklausovirales	Priklausovirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	332	0	0	0	0		196	65	89	0	20	15	7
+Mividavirales	Mividavirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	34	0	0	0	0		24	6	13	0	3	1	1
+Lavidavirales	Lavidavirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	11	0	0	0	0		11	3	6	0	2	0	0
+Virophaviricetes_no_finer_call	Virophaviricetes (no finer call)	unresolved	6	Viruses	Viruses	Viruses	#eda100	FALSE	2	0	0	0	0		2	2	0	0	0	0	0
+Amphintovirales	Amphintovirales	taxon	5	Viruses	Viruses	Viruses	#eda100	FALSE	5	0	0	0	0		4	1	1	0	2	0	0
+Archintovirales	Archintovirales	taxon	5	Viruses	Viruses	Viruses	#eda100	FALSE	5	0	0	0	0		1	0	1	0	0	0	0
+Kalamavirales	Kalamavirales	taxon	5	Viruses	Viruses	Viruses	#eda100	FALSE	3	0	0	0	0		3	1	2	0	0	0	0
+other_Preplasmiviricota	other Preplasmiviricota	folded	5	Viruses	Viruses	Viruses	#eda100	FALSE	2	0	0	0	0		2	1	0	0	0	1	0
+Coyopavirales	Coyopavirales	taxon	3	Viruses	Viruses	Viruses	#eda100	FALSE	21	0	0	0	0		13	0	10	0	2	0	1
+Lefavirales	Lefavirales	taxon	3	Viruses	Viruses	Viruses	#eda100	FALSE	80	0	0	0	0		60	26	32	0	1	0	1
+Naldaviricetes_no_finer_call	Naldaviricetes (no finer call)	unresolved	3	Viruses	Viruses	Viruses	#eda100	FALSE	98	0	0	0	0		88	20	35	0	28	3	2
+Jormunvirales	Jormunvirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	16	0	0	0	0		15	0	6	0	7	1	1
+Cremevirales	Cremevirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	9	0	0	0	0		9	4	3	0	1	1	0
+Gredzevirales	Gredzevirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	7	0	0	0	0		7	1	4	1	0	0	1
+Baphyvirales	Baphyvirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	5	0	0	0	0		5	0	5	0	0	0	0
+Cirlivirales	Cirlivirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	4	0	0	0	0		4	0	1	1	2	0	0
+Mulpavirales	Mulpavirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	4	0	0	0	0		4	0	1	0	0	3	0
+Arfiviricetes_no_finer_call	Arfiviricetes (no finer call)	unresolved	6	Viruses	Viruses	Viruses	#eda100	FALSE	4	0	0	0	0		4	1	1	0	0	1	1
+other_Arfiviricetes	other Arfiviricetes	folded	6	Viruses	Viruses	Viruses	#eda100	FALSE	2	0	0	0	0		2	0	2	0	0	0	0
+Geplafuvirales	Geplafuvirales	taxon	5	Viruses	Viruses	Viruses	#eda100	FALSE	7	0	0	0	0		2	0	2	0	0	0	0
+Cressdnaviricota_no_finer_call	Cressdnaviricota (no finer call)	unresolved	5	Viruses	Viruses	Viruses	#eda100	FALSE	21	0	0	0	0		20	1	0	0	19	0	0
+Piccovirales	Piccovirales	taxon	5	Viruses	Viruses	Viruses	#eda100	FALSE	36	0	0	0	0		15	0	15	0	0	0	0
+Zurhausenvirales	Zurhausenvirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	22	0	0	0	0		4	2	2	0	0	0	0
+Sepolyvirales	Sepolyvirales	taxon	6	Viruses	Viruses	Viruses	#eda100	FALSE	4	0	0	0	0		1	0	0	0	0	0	1
+Tubulavirales	Tubulavirales	taxon	3	Viruses	Viruses	Viruses	#eda100	FALSE	6	0	0	0	0		2	0	0	2	0	0	0
+other_Floreoviria	other Floreoviria	folded	3	Viruses	Viruses	Viruses	#eda100	FALSE	1	0	0	0	0		1	0	1	0	0	0	0
+Reovirales	Reovirales	taxon	5	Viruses	Viruses	Viruses	#eda100	FALSE	24	0	0	0	0		23	15	7	0	1	0	0
+other_Duplornaviricota	other Duplornaviricota	folded	5	Viruses	Viruses	Viruses	#eda100	FALSE	1	0	0	0	0		1	0	1	0	0	0	0
+Picornavirales	Picornavirales	taxon	5	Viruses	Viruses	Viruses	#eda100	FALSE	15	0	0	0	0		9	0	8	1	0	0	0
+other_Pisuviricota	other Pisuviricota	folded	5	Viruses	Viruses	Viruses	#eda100	FALSE	4	0	0	0	0		3	0	3	0	0	0	0
+Jingchuvirales	Jingchuvirales	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	6	0	0	0	0		6	1	3	1	0	0	1
+Alsuviricetes	Alsuviricetes	taxon	4	Viruses	Viruses	Viruses	#eda100	FALSE	3	0	0	0	0		2	1	1	0	0	0	0
+Orthornavirae_no_finer_call	Orthornavirae (no finer call)	unresolved	4	Viruses	Viruses	Viruses	#eda100	FALSE	1	0	0	0	0		1	0	1	0	0	0	0
+Ortervirales	Ortervirales	taxon	3	Viruses	Viruses	Viruses	#eda100	FALSE	20	0	0	0	0		19	5	2	0	11	0	1
+Tokiviricetes	Tokiviricetes	taxon	2	Viruses	Viruses	Viruses	#eda100	FALSE	3	0	0	0	0		2	1	0	0	0	0	1
+Viruses_no_finer_call	Viruses (no finer call)	unresolved	2	Viruses	Viruses	Viruses	#eda100	FALSE	5353	0	0	0	0		1393	449	659	52	81	112	40
+Nitrosopumilales	Nitrosopumilales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	7097	0	0	0	0		666	249	329	18	29	17	24
+Nitrosotaleales	Nitrosotaleales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	730	0	0	0	0		290	109	150	6	5	10	10
+Nitrososphaerales	Nitrososphaerales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	636	0	0	0	0		325	118	157	7	16	18	9
+Candidatus_Nitrosocaldales	Candidatus Nitrosocaldales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	67	0	0	0	0		43	5	29	2	0	1	6
+Nitrososphaeria_no_finer_call	Nitrososphaeria (no finer call)	unresolved	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	322	0	0	0	0		156	64	68	10	7	4	3
+Candidatus_Cenarchaeales	Candidatus Cenarchaeales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	386	0	0	0	0		221	97	105	7	1	8	3
+Conexivisphaerales	Conexivisphaerales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	52	0	0	0	0		26	5	19	1	0	0	1
+Nitrososphaerota_no_finer_call	Nitrososphaerota (no finer call)	unresolved	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	39735	0	0	0	0		1003	404	454	46	34	31	34
+Desulfurococcales	Desulfurococcales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	391	0	0	0	0		261	112	114	5	5	17	8
+Sulfolobales	Sulfolobales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	386	0	0	0	0		253	120	83	8	17	11	14
+Thermoproteales	Thermoproteales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	196	0	0	0	0		165	78	73	7	3	0	4
+Thermofilales	Thermofilales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	165	0	0	0	0		72	30	36	2	1	1	2
+Acidilobales	Acidilobales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	25	0	0	0	0		25	9	16	0	0	0	0
+Fervidicoccales	Fervidicoccales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	8	0	0	0	0		6	2	2	0	1	1	0
+Thermoprotei_no_finer_call	Thermoprotei (no finer call)	unresolved	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	162	0	0	0	0		80	23	52	1	1	2	1
+Candidatus_Korarchaeales	Candidatus Korarchaeales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	50	0	0	0	0		42	6	31	2	2	0	1
+Candidatus_Korarchaeia_no_finer_call	Candidatus Korarchaeia (no finer call)	unresolved	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	94	0	0	0	0		63	19	38	3	3	0	0
+Thermoproteota_no_finer_call	Thermoproteota (no finer call)	unresolved	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	222	0	0	0	0		114	41	64	2	0	2	5
+Candidatus_Bathyarchaeota	Candidatus Bathyarchaeota	taxon	3	Archaea	Archaea	Archaea	#e87ba4	FALSE	34	0	0	0	0		13	1	11	0	0	1	0
+Thermoproteati_no_finer_call	Thermoproteati (no finer call)	unresolved	3	Archaea	Archaea	Archaea	#e87ba4	FALSE	431	0	0	0	0		263	124	108	10	4	9	8
+Halobacteriales	Halobacteriales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	6453	0	0	0	0		1421	493	681	93	58	54	42
+Halorutilales	Halorutilales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	74	0	0	0	0		18	4	13	0	0	0	1
+Halobacteria_no_finer_call	Halobacteria (no finer call)	unresolved	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	194	0	0	0	0		155	56	73	13	2	3	8
+Methanosarcinales	Methanosarcinales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	2090	0	0	0	0		763	232	387	43	36	39	26
+Methanomicrobiales	Methanomicrobiales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	1380	0	0	0	0		660	228	334	27	23	29	19
+Methanocellales	Methanocellales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	349	0	0	0	0		229	81	114	19	7	5	3
+Methanotrichales	Methanotrichales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	299	0	0	0	0		202	77	102	15	3	1	4
+Methanomicrobia_no_finer_call	Methanomicrobia (no finer call)	unresolved	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	871	0	0	0	0		476	172	209	31	33	18	13
+Thermococcales	Thermococcales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	1437	0	0	0	0		601	201	290	24	35	36	15
+Methanobacteriales	Methanobacteriales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	1271	0	0	0	0		570	171	297	25	27	22	28
+Methanococcales	Methanococcales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	802	0	0	0	0		432	137	219	24	30	11	11
+Archaeoglobales	Archaeoglobales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	612	0	0	0	0		316	99	180	8	5	10	14
+Methanonatronarchaeales	Methanonatronarchaeales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	209	0	0	0	0		147	48	86	4	3	2	4
+Methanopyrales	Methanopyrales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	47	0	0	0	0		39	8	28	0	0	1	2
+Methanobacteriota_no_finer_call	Methanobacteriota (no finer call)	unresolved	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	12474	0	0	0	0		1640	589	752	96	77	82	44
+Candidatus_Poseidoniales	Candidatus Poseidoniales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	7630	0	0	0	0		567	208	258	39	25	23	14
+Methanomassiliicoccales	Methanomassiliicoccales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	1932	0	0	0	0		762	306	327	75	17	22	15
+Thermoplasmatales	Thermoplasmatales	taxon	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	567	0	0	0	0		373	160	163	17	11	12	10
+Thermoplasmata_no_finer_call	Thermoplasmata (no finer call)	unresolved	5	Archaea	Archaea	Archaea	#e87ba4	FALSE	121	0	0	0	0		106	41	44	11	7	0	3
+Thermoplasmatota_no_finer_call	Thermoplasmatota (no finer call)	unresolved	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	2992	0	0	0	0		921	357	411	82	24	31	16
+Candidatus_Syntropharchaeales	Candidatus Syntropharchaeales	taxon	3	Archaea	Archaea	Archaea	#e87ba4	FALSE	302	0	0	0	0		185	48	83	2	14	34	4
+Methanobacteriati_no_finer_call	Methanobacteriati (no finer call)	unresolved	3	Archaea	Archaea	Archaea	#e87ba4	FALSE	7929	0	0	0	0		1215	452	543	114	36	43	27
+Candidatus_Naiadarchaeales	Candidatus Naiadarchaeales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	457	0	0	0	0		220	98	95	7	4	6	10
+Candidatus_Undinarchaeales	Candidatus Undinarchaeales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	364	0	0	0	0		136	59	57	2	11	4	3
+Candidatus_Undinarchaeia_no_finer_call	Candidatus Undinarchaeia (no finer call)	unresolved	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	149	0	0	0	0		59	26	28	1	1	2	1
+Candidatus_Nanohalobiales	Candidatus Nanohalobiales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	179	0	0	0	0		116	42	68	3	0	0	3
+Candidatus_Nanohalarchaeota_no_finer_call	Candidatus Nanohalarchaeota (no finer call)	unresolved	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	442	0	0	0	0		145	44	84	5	5	3	4
+Nanoarchaeales	Nanoarchaeales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	218	0	0	0	0		86	40	40	1	4	1	0
+Nanobdellales	Nanobdellales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	38	0	0	0	0		33	15	12	2	1	1	2
+Nanobdellota_no_finer_call	Nanobdellota (no finer call)	unresolved	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	261	0	0	0	0		77	32	35	1	4	3	2
+Candidatus_Micrarchaeales	Candidatus Micrarchaeales	taxon	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	58	0	0	0	0		43	17	22	1	2	0	1
+Microcaldota_no_finer_call	Microcaldota (no finer call)	unresolved	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	52	0	0	0	0		41	14	24	2	1	0	0
+other_Microcaldota	other Microcaldota	folded	4	Archaea	Archaea	Archaea	#e87ba4	FALSE	1	0	0	0	0		1	1	0	0	0	0	0
+Nanobdellati_no_finer_call	Nanobdellati (no finer call)	unresolved	3	Archaea	Archaea	Archaea	#e87ba4	FALSE	91	0	0	0	0		52	26	20	1	3	1	1
+Promethearchaeales	Promethearchaeales	taxon	2	Archaea	Archaea	Archaea	#e87ba4	FALSE	1095	0	0	0	0		499	157	256	22	20	22	22
+Archaea_no_finer_call	Archaea (no finer call)	unresolved	2	Archaea	Archaea	Archaea	#e87ba4	FALSE	9541	0	0	0	0		1301	500	589	105	36	43	28

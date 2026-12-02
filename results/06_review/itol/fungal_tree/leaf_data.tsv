@@ -1,0 +1,1380 @@
+id	label	kind	depth	group	lineage	lineage_legend	lineage_color	highlight	proteins	supported	weak	single_hit	nonfungal_hits	median_identity	assemblies	basin_Atlantic	basin_Pacific	basin_Indian	basin_Southern	basin_Arctic	basin_Mediterranean
+Ogataea_polymorpha	Ogataea polymorpha	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	3337	1	3336	3318	232	0.5520	621	200	257	4	60	83	17
+Ogataea_philodendri	Ogataea philodendri	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2790	3	2787	2768	197	0.5330	534	191	217	1	60	52	13
+Ogataea_angusta	Ogataea angusta	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	57	0	57	57	1	0.4210	55	1	5	0	23	25	1
+Ogataea_haglerorum	Ogataea haglerorum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	15	0	15	15	3	0.3770	15	11	1	0	0	3	0
+Candida_boidinii	[Candida] boidinii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	3	2	0.4310	5	3	1	0	1	0	0
+Ogataea_arabinofermentans	Ogataea arabinofermentans	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	3	0.4920	4	0	3	0	0	1	0
+Ogataea_no_finer_call	Ogataea (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	569	6	563	0	9	0.5360	273	99	99	1	33	38	3
+Pichia_inconspicua	Pichia inconspicua	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	75	0	75	75	0	0.6790	43	36	6	0	0	1	0
+Pichia_membranifaciens	Pichia membranifaciens	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	8	2	0.4190	10	3	6	0	0	0	1
+Pichia_californica	Pichia californica	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.4700	3	0	2	0	0	0	1
+Pichia_kluyveri	Pichia kluyveri	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4090	1	0	1	0	0	0	0
+Pichia_no_finer_call	Pichia (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	13	2	11	0	4	0.5770	11	4	7	0	0	0	0
+Kuraishia_capsulata	Kuraishia capsulata	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	78	0	78	78	7	0.5050	77	11	19	0	20	27	0
+Komagataella_phaffii	Komagataella phaffii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.7640	3	1	0	0	0	0	2
+Komagataella_no_finer_call	Komagataella (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	14	0	14	0	6	0.4350	14	0	11	0	0	2	1
+Brettanomyces_bruxellensis	Brettanomyces bruxellensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	2	0.4870	3	1	1	0	1	0	0
+Brettanomyces_naardenensis	Brettanomyces naardenensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3090	1	0	1	0	0	0	0
+Brettanomyces_no_finer_call	Brettanomyces (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	0	2	0.5130	5	2	2	0	0	0	1
+Ambrosiozyma_monospora	Ambrosiozyma monospora	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	7	1	6	4	4	0.3280	7	2	1	0	3	1	0
+Pichiaceae_no_finer_call	Pichiaceae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	2	0.3285	2	0	1	0	0	1	0
+Candida_albicans	Candida albicans	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	79	1	78	0	13	0.5650	77	21	42	1	5	5	3
+Candida_tropicalis	Candida tropicalis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	16	0	16	16	0	0.5000	15	2	10	0	2	0	1
+Candida_maltosa	Candida maltosa	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	7	0.2930	9	5	2	0	0	1	1
+Candida_no_finer_call	Candida (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	97	2	95	0	0	0.5310	83	37	32	1	2	10	1
+Lodderomyces_elongisporus	Lodderomyces elongisporus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	119	0	119	119	0	0.4110	75	27	41	0	5	1	1
+Lodderomyces_theae	Lodderomyces theae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	40	0	40	40	1	0.8380	40	34	5	0	0	1	0
+Lodderomyces_parapsilosis	Lodderomyces parapsilosis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	2	5	0.3030	5	3	0	0	2	0	0
+Lodderomyces_oxycetoniae	Lodderomyces oxycetoniae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3975	2	0	2	0	0	0	0
+Lodderomyces_jiufengensis	Lodderomyces jiufengensis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4090	1	1	0	0	0	0	0
+Lodderomyces_orthopsilosis	Lodderomyces orthopsilosis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3230	1	0	1	0	0	0	0
+Lodderomyces_no_finer_call	Lodderomyces (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	0	0	0.2930	7	4	1	0	1	1	0
+Meyerozyma_guilliermondii	Meyerozyma guilliermondii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	54	0	54	54	36	0.4690	49	30	14	0	0	3	2
+Scheffersomyces_coipomensis	Scheffersomyces coipomensis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	33	0	33	33	3	0.6190	33	26	4	0	3	0	0
+Scheffersomyces_xylosifermentans	Scheffersomyces xylosifermentans	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	10	0.3160	10	3	0	0	0	7	0
+Scheffersomyces_amazonensis	Scheffersomyces amazonensis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	5	5	0.2840	7	3	2	0	2	0	0
+Scheffersomyces_stipitis	Scheffersomyces stipitis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.4440	3	2	1	0	0	0	0
+Suhomyces_tanzawaensis	Suhomyces tanzawaensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	50	0	50	50	2	0.4870	49	22	16	0	0	9	2
+Hyphopichia_burtonii	Hyphopichia burtonii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	43	0	43	43	4	0.8500	40	33	3	0	0	4	0
+Debaryomyces_hansenii	Debaryomyces hansenii	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	27	0	27	27	1	0.8520	17	13	4	0	0	0	0
+Debaryomyces_fabryi	Debaryomyces fabryi	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3970	1	0	1	0	0	0	0
+Yamadazyma_jaroonii	Yamadazyma jaroonii	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.2200	4	3	1	0	0	0	0
+Yamadazyma_tenuis	Yamadazyma tenuis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.6560	1	0	0	0	1	0	0
+Spathaspora_passalidarum	Spathaspora passalidarum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	1	0.4690	5	1	3	0	0	0	1
+Lizanozyma_spartinae	Lizanozyma spartinae	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	1	0.9240	5	0	4	0	1	0	0
+Insectozyma_verbasci	Insectozyma verbasci	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	2	0.3300	4	2	2	0	0	0	0
+Dujonia_railenensis	Dujonia railenensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.3250	3	0	1	0	1	0	1
+Diutina_rugosa	Diutina rugosa	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3070	2	2	0	0	0	0	0
+Hemisphaericaspora_subhashii	Hemisphaericaspora subhashii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3710	1	0	1	0	0	0	0
+Millerozyma_farinosa	Millerozyma farinosa	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5810	1	0	1	0	0	0	0
+Debaryomycetaceae_no_finer_call	Debaryomycetaceae (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	78	24	54	0	6	0.7430	59	43	10	0	5	1	0
+Clavispora_lusitaniae	Clavispora lusitaniae	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	388	0	388	388	13	0.5000	221	77	81	1	22	36	4
+Metschnikowia_aff._pulcherrima	Metschnikowia aff. pulcherrima	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	16	0	16	16	4	0.5460	15	6	7	0	0	1	1
+Metschnikowia_bicuspidata	Metschnikowia bicuspidata	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	15	0	15	15	11	0.3590	15	6	6	0	1	0	2
+Metschnikowia_no_finer_call	Metschnikowia (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.3470	1	0	0	0	1	0	0
+Candidozyma_haemuli	Candidozyma haemuli	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	5	0.3885	6	6	0	0	0	0	0
+Candidozyma_auris	Candidozyma auris	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	0	0.4170	5	0	3	0	0	2	0
+Candidozyma_no_finer_call	Candidozyma (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	1	0.3370	1	0	1	0	0	0	0
+Australozyma_saopauloensis	Australozyma saopauloensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	1	0.4880	7	1	5	0	1	0	0
+Sungouiella_intermedia	Sungouiella intermedia	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	1	1	0.5695	2	1	0	0	0	1	0
+Metschnikowiaceae_no_finer_call	Metschnikowiaceae (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	0	0.3320	2	0	0	0	1	1	0
+Babjeviella_inositovora	Babjeviella inositovora	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	1	0.3470	6	4	1	0	0	1	0
+Serinales_no_finer_call	Serinales (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	39	9	30	0	12	0.6270	38	20	10	0	6	0	2
+Pachysolen_tannophilus	Pachysolen tannophilus	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.5470	3	3	0	0	0	0	0
+Pichiomycetes_no_finer_call	Pichiomycetes (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	133	1	132	0	7	0.4960	111	32	29	0	21	27	2
+Waltiozyma_pijperi	Waltiozyma pijperi	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2952	1	2951	2942	397	0.5430	601	182	244	3	58	101	13
+Waltiozyma_mucosa	Waltiozyma mucosa	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	866	0	866	866	75	0.5520	486	182	195	10	38	43	18
+Waltiozyma_no_finer_call	Waltiozyma (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	242	1	241	0	78	0.5660	180	42	78	0	20	33	7
+Hansenula_anomala	Hansenula anomala	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	11	0	11	11	0	0.3020	11	0	11	0	0	0	0
+Hansenula_ciferrii	Hansenula ciferrii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	2	0.3855	4	1	3	0	0	0	0
+Williopsis_jadinii	Williopsis jadinii	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	14	0	14	14	4	0.5920	14	6	8	0	0	0	0
+Petasospora_fabianii	Petasospora fabianii	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3290	1	1	0	0	0	0	0
+Wickerhamomycetaceae_no_finer_call	Wickerhamomycetaceae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	11	0	11	0	2	0.4180	11	4	6	0	1	0	0
+Saccharomyces_cerevisiae	Saccharomyces cerevisiae	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	383	0	383	380	20	0.6110	274	58	128	0	44	40	4
+Saccharomyces_cerevisiae_x_Saccharomyces_kudriavzevii	Saccharomyces cerevisiae x Saccharomyces kudriavzevii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	0	0.8210	8	0	7	1	0	0	0
+Saccharomyces_mikatae	Saccharomyces mikatae	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3920	1	1	0	0	0	0	0
+Saccharomyces_no_finer_call	Saccharomyces (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	111	1	110	0	7	0.5300	95	22	22	0	23	26	2
+Kluyveromyces_dobzhanskii	Kluyveromyces dobzhanskii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	1	1	0.5035	2	0	0	0	1	1	0
+Kluyveromyces_lactis	Kluyveromyces lactis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5800	1	0	1	0	0	0	0
+Kluyveromyces_no_finer_call	Kluyveromyces (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	26	0	26	0	1	0.2430	26	3	0	0	19	4	0
+Maudiozyma_humilis	Maudiozyma humilis	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	16	0	16	16	1	0.4410	16	15	0	0	1	0	0
+Lachancea_nothofagi	Lachancea nothofagi	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.3430	3	1	0	0	2	0	0
+Lachancea_mirantina	Lachancea mirantina	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.2515	2	0	2	0	0	0	0
+Lachancea_fermentati	Lachancea fermentati	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3045	2	2	0	0	0	0	0
+Lachancea_meyersii	Lachancea meyersii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.6625	2	1	0	0	1	0	0
+Lachancea_dasiensis	Lachancea dasiensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4760	1	1	0	0	0	0	0
+Lachancea_lanzarotensis	Lachancea lanzarotensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2390	1	0	0	0	1	0	0
+Lachancea_quebecensis	Lachancea quebecensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4000	1	0	0	0	1	0	0
+Lachancea_no_finer_call	Lachancea (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	0	0	0.3800	3	3	0	0	0	0	0
+Zygotorulaspora_mrakii	Zygotorulaspora mrakii	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	5	0.2800	6	0	6	0	0	0	0
+Torulaspora_globosa	Torulaspora globosa	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	3	0.4560	5	1	4	0	0	0	0
+Monosporozyma_unispora	Monosporozyma unispora	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.3700	4	3	1	0	0	0	0
+Monosporozyma_servazzii	Monosporozyma servazzii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.6280	1	0	0	0	1	0	0
+Zygosaccharomyces_mellis	Zygosaccharomyces mellis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	4	0.6595	4	1	3	0	0	0	0
+Zygosaccharomyces_bailii	Zygosaccharomyces bailii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3610	1	1	0	0	0	0	0
+Kazachstania_africana	Kazachstania africana	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.4810	3	0	2	0	0	0	1
+Naumovozyma_castellii	Naumovozyma castellii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3385	2	2	0	0	0	0	0
+Naumovozyma_dairenensis	Naumovozyma dairenensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3020	1	0	0	0	0	0	1
+Eremothecium_sinecaudum	Eremothecium sinecaudum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3640	2	2	0	0	0	0	0
+Eremothecium_cymbalariae	Eremothecium cymbalariae	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3000	1	1	0	0	0	0	0
+Arxiozyma_heterogenica	Arxiozyma heterogenica	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.8910	3	3	0	0	0	0	0
+Tetrapisispora_phaffii	Tetrapisispora phaffii	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.4615	2	0	0	0	1	1	0
+Nakaseomyces_bracarensis	Nakaseomyces bracarensis	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.5380	1	0	1	0	0	0	0
+Vanderwaltozyma_polyspora	Vanderwaltozyma polyspora	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3230	1	1	0	0	0	0	0
+Saccharomycetaceae_no_finer_call	Saccharomycetaceae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	23	0	23	0	14	0.4300	23	13	9	0	0	0	1
+Ascoidea_rubescens	Ascoidea rubescens	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	7	0.3890	10	1	5	0	4	0	0
+Saccharomycopsis_crataegensis	Saccharomycopsis crataegensis	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	2	0.4110	3	1	2	0	0	0	0
+Ascoideales_no_finer_call	Ascoideales (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.4010	1	0	0	0	0	1	0
+Hanseniaspora_osmophila	Hanseniaspora osmophila	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	2	0.3540	4	3	1	0	0	0	0
+Hanseniaspora_no_finer_call	Hanseniaspora (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	5	1	4	0	1	0.2540	5	2	1	0	0	2	0
+Saccharomycodes_ludwigii	Saccharomycodes ludwigii	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.2650	3	1	2	0	0	0	0
+Saccharomycetes_no_finer_call	Saccharomycetes (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	40	0	40	0	19	0.6050	38	19	13	0	3	1	2
+Sugiyamaella_lignohabitans	Sugiyamaella lignohabitans	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	634	0	634	634	24	0.5940	346	121	128	1	34	54	8
+Blastobotrys_ciferrii	Blastobotrys ciferrii	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	13	0	13	13	13	0.4570	13	0	6	0	6	0	1
+Starmerella_bacillaris	Starmerella bacillaris	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	4	0.3940	7	4	2	0	1	0	0
+Wickerhamiella_sorbophila	Wickerhamiella sorbophila	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.4880	2	2	0	0	0	0	0
+Trichomonascaceae_no_finer_call	Trichomonascaceae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.3010	1	0	0	0	0	1	0
+Magnusiomyces_paraingens	Magnusiomyces paraingens	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	25	0	25	25	6	0.2430	25	0	25	0	0	0	0
+Geotrichum_candidum	Geotrichum candidum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	2	0.3750	3	2	1	0	0	0	0
+Geotrichum_no_finer_call	Geotrichum (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.2330	1	1	0	0	0	0	0
+Yarrowia_lipolytica	Yarrowia lipolytica	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	7	6	0.2810	9	2	4	0	0	3	0
+Nadsonia_fulvescens	Nadsonia fulvescens	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	2	0.3130	5	3	2	0	0	0	0
+Dipodascales_no_finer_call	Dipodascales (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.4640	1	0	1	0	0	0	0
+Tortispora_caseinolytica	Tortispora caseinolytica	taxon	5	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	96	0	96	96	2	0.5060	84	16	22	0	16	29	1
+Lipomyces_tetrasporus	Lipomyces tetrasporus	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.5680	2	0	1	0	0	1	0
+Lipomyces_orientalis	Lipomyces orientalis	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2590	1	0	0	0	0	1	0
+Lipomyces_mesembrius	Lipomyces mesembrius	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2570	1	1	0	0	0	0	0
+Lipomyces_kononenkoae	Lipomyces kononenkoae	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.4390	1	0	0	0	0	1	0
+Lipomyces_no_finer_call	Lipomyces (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	22	1	21	0	15	0.4410	21	14	4	0	3	0	0
+Myxozyma_melibiosi	Myxozyma melibiosi	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	2	0.4570	3	2	1	0	0	0	0
+Lipomycetaceae_no_finer_call	Lipomycetaceae (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	0	5	0.3370	5	2	1	0	2	0	0
+Saccharomycotina_no_finer_call	Saccharomycotina (no finer call)	unresolved	5	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1987	137	1850	0	321	0.5980	554	224	198	1	56	59	16
+Ophiocordyceps_sinensis	Ophiocordyceps sinensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	124	0	124	124	0	0.4970	105	23	34	0	18	29	1
+Ophiocordyceps_polyrhachis-furcata	Ophiocordyceps polyrhachis-furcata	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	121	0	121	121	0	0.4610	107	53	36	0	5	12	1
+Ophiocordyceps_unilateralis	Ophiocordyceps unilateralis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.4155	2	0	2	0	0	0	0
+Ophiocordyceps_camponoti-floridani	Ophiocordyceps camponoti-floridani	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3965	2	0	1	0	1	0	0
+Ophiocordyceps_australis	Ophiocordyceps australis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5850	1	0	0	0	0	0	1
+Ophiocordyceps_no_finer_call	Ophiocordyceps (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.2480	1	0	1	0	0	0	0
+Purpureocillium_lavendulum	Purpureocillium lavendulum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	97	1	96	96	4	0.4670	70	19	31	0	7	13	0
+Purpureocillium_lilacinum	Purpureocillium lilacinum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	12	1	11	11	1	0.9420	5	2	3	0	0	0	0
+Tolypocladium_capitatum	Tolypocladium capitatum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	13	0	13	13	0	0.3990	13	4	4	0	2	3	0
+Tolypocladium_ophioglossoides	Tolypocladium ophioglossoides	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	2	0.4385	7	2	4	0	0	1	0
+Tolypocladium_paradoxum	Tolypocladium paradoxum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.3260	2	1	1	0	0	0	0
+Tolypocladium_guangdongense	Tolypocladium guangdongense	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4430	1	0	0	0	0	0	1
+Tolypocladium_no_finer_call	Tolypocladium (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	0	0	0.4530	7	0	6	0	0	1	0
+Hirsutella_rhossiliensis	Hirsutella rhossiliensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	5	1	4	0	0	0.3060	5	1	2	0	0	2	0
+Hirsutella_minnesotensis	Hirsutella minnesotensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.3030	3	1	2	0	0	0	0
+Drechmeria_coniospora	Drechmeria coniospora	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4440	1	0	0	0	0	0	1
+Ophiocordycipitaceae_no_finer_call	Ophiocordycipitaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	93	3	90	0	15	0.2860	69	30	9	0	9	21	0
+Trichoderma_ghanense	Trichoderma ghanense	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	111	0	111	111	0	0.3720	89	35	28	0	9	16	1
+Trichoderma_cornu-damae	Trichoderma cornu-damae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	106	0	106	106	4	0.4155	62	16	25	0	9	10	2
+Trichoderma_harzianum	Trichoderma harzianum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	36	0	36	36	34	0.4320	36	1	1	0	18	16	0
+Trichoderma_cf._simile_WF8	Trichoderma cf. simile WF8	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	34	0	34	34	0	0.6220	34	16	13	0	2	2	1
+Trichoderma_atroviride	Trichoderma atroviride	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	16	0	16	16	4	0.7750	16	4	6	0	5	1	0
+Trichoderma_lentiforme	Trichoderma lentiforme	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	12	0	12	12	3	0.3570	12	3	3	0	4	1	1
+Trichoderma_simmonsii	Trichoderma simmonsii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	6	0.4020	6	1	5	0	0	0	0
+Trichoderma_gamsii	Trichoderma gamsii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	5	0.3600	5	0	5	0	0	0	0
+Trichoderma_parareesei	Trichoderma parareesei	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.2770	3	0	0	0	3	0	0
+Trichoderma_aggressivum	Trichoderma aggressivum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	2	0.2650	3	1	0	0	0	2	0
+Trichoderma_virens	Trichoderma virens	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3595	2	0	0	0	1	1	0
+Trichoderma_arundinaceum	Trichoderma arundinaceum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3800	1	0	0	0	0	1	0
+Trichoderma_citrinoviride	Trichoderma citrinoviride	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3060	1	0	0	0	1	0	0
+Trichoderma_no_finer_call	Trichoderma (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	12	2	10	0	5	0.4110	11	1	8	0	0	1	1
+Cladobotryum_mycophilum	Cladobotryum mycophilum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	6	1	5	5	2	0.4800	6	2	3	0	0	1	0
+Escovopsis_weberi	Escovopsis weberi	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3790	1	0	1	0	0	0	0
+Hypocreaceae_no_finer_call	Hypocreaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	0	0.3950	2	2	0	0	0	0	0
+Fusarium_proliferatum	Fusarium proliferatum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	16	0	16	16	0	0.3050	16	0	0	0	16	0	0
+Fusarium_poae	Fusarium poae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	16	0	16	16	6	0.4540	16	0	0	0	6	10	0
+Fusarium_sambucinum	Fusarium sambucinum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	0	0.3330	10	0	10	0	0	0	0
+Fusarium_odoratissimum	Fusarium odoratissimum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	3	0.3650	5	3	2	0	0	0	0
+Fusarium_culmorum	Fusarium culmorum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	3	0.4230	7	0	3	0	1	3	0
+Fusarium_austroamericanum	Fusarium austroamericanum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	4	0.4595	6	0	1	0	2	3	0
+Fusarium_beomiforme	Fusarium beomiforme	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	0	0.2770	5	3	2	0	0	0	0
+Fusarium_verticillioides	Fusarium verticillioides	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	5	2	3	0	0	0.4590	5	2	2	1	0	0	0
+Fusarium_euwallaceae	Fusarium euwallaceae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	2	0.3200	3	0	1	0	1	1	0
+Fusarium_oxysporum	Fusarium oxysporum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.4610	3	0	2	0	0	0	1
+Fusarium_tjaetaba	Fusarium tjaetaba	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.5250	2	0	2	0	0	0	0
+Fusarium_keratoplasticum	Fusarium keratoplasticum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.2690	2	0	2	0	0	0	0
+Fusarium_austroafricanum	Fusarium austroafricanum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.4470	2	2	0	0	0	0	0
+Fusarium_redolens	Fusarium redolens	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.2650	2	0	2	0	0	0	0
+Fusarium_irregulare	Fusarium irregulare	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3290	1	0	1	0	0	0	0
+Fusarium_longipes	Fusarium longipes	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.2850	2	2	0	0	0	0	0
+Fusarium_pseudograminearum	Fusarium pseudograminearum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.2910	1	0	1	0	0	0	0
+Fusarium_coffeatum	Fusarium coffeatum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4490	1	0	1	0	0	0	0
+Fusarium_venenatum	Fusarium venenatum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4150	1	0	1	0	0	0	0
+Fusarium_napiforme	Fusarium napiforme	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4730	1	0	1	0	0	0	0
+Fusarium_albosuccineum	Fusarium albosuccineum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.6280	1	0	1	0	0	0	0
+Fusarium_piperis	Fusarium piperis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3880	1	0	0	0	0	0	1
+Fusarium_falciforme	Fusarium falciforme	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4270	1	0	1	0	0	0	0
+Fusarium_equiseti	Fusarium equiseti	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3540	1	0	1	0	0	0	0
+Fusarium_sporotrichioides	Fusarium sporotrichioides	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3070	1	1	0	0	0	0	0
+Fusarium_sarcochroum	Fusarium sarcochroum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5290	1	0	1	0	0	0	0
+Fusarium_mundagurra	Fusarium mundagurra	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3960	1	0	0	0	1	0	0
+Fusarium_anthophilum	Fusarium anthophilum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3270	1	0	0	0	1	0	0
+Fusarium_globosum	Fusarium globosum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3970	1	0	0	0	1	0	0
+Fusarium_vanettenii	Fusarium vanettenii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2830	1	0	0	0	0	0	1
+Fusarium_no_finer_call	Fusarium (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	36	2	34	0	15	0.3850	34	16	13	0	3	2	0
+Neonectria_ditissima	Neonectria ditissima	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	2	0.3480	4	2	1	0	0	0	1
+Neonectria_punicea	Neonectria punicea	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.3850	3	3	0	0	0	0	0
+Neonectria_magnoliae	Neonectria magnoliae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.4640	3	0	3	0	0	0	0
+Dactylonectria_estremocensis	Dactylonectria estremocensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.2770	3	0	2	0	1	0	0
+Dactylonectria_macrodidyma	Dactylonectria macrodidyma	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.4680	3	0	0	0	2	1	0
+Dactylonectria_no_finer_call	Dactylonectria (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	1	0.7140	1	0	0	0	1	0	0
+Thelonectria_olida	Thelonectria olida	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	1	0.5580	6	1	0	0	4	0	1
+Nectriaceae_no_finer_call	Nectriaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	0	5	0.3940	6	4	0	1	0	0	1
+Clonostachys_solani	Clonostachys solani	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	39	0	39	39	1	0.3350	39	22	15	0	0	2	0
+Clonostachys_byssicola	Clonostachys byssicola	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	2	0.2860	10	8	2	0	0	0	0
+Clonostachys_rosea	Clonostachys rosea	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	0	0.4950	7	2	3	0	0	1	1
+Clonostachys_chloroleuca	Clonostachys chloroleuca	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3480	2	0	2	0	0	0	0
+Clonostachys_rhizophaga	Clonostachys rhizophaga	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.9900	1	0	0	0	0	0	1
+Clonostachys_no_finer_call	Clonostachys (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	30	1	29	0	6	0.3720	27	9	13	0	4	1	0
+Geosmithia_morbida	Geosmithia morbida	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	1	0.4520	6	0	2	0	3	0	1
+Hapsidospora_chrysogena	Hapsidospora chrysogena	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	5	0.3780	5	0	0	0	5	0	0
+Emericellopsis_atlantica	Emericellopsis atlantica	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4170	1	0	1	0	0	0	0
+Bionectriaceae_no_finer_call	Bionectriaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	16	15	1	0	1	0.4490	16	1	0	0	15	0	0
+Metarhizium_rileyi	Metarhizium rileyi	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	73	0	73	73	0	0.8670	73	71	2	0	0	0	0
+Metarhizium_brunneum	Metarhizium brunneum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	2	0.3820	4	4	0	0	0	0	0
+Metarhizium_anisopliae	Metarhizium anisopliae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.6290	1	0	0	0	1	0	0
+Metarhizium_no_finer_call	Metarhizium (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	11	1	10	0	9	0.2710	11	2	1	0	1	7	0
+Claviceps_pusilla	Claviceps pusilla	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3855	2	0	1	0	1	0	0
+Claviceps_no_finer_call	Claviceps (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	0	0.3260	2	0	2	0	0	0	0
+Pochonia_chlamydosporia	Pochonia chlamydosporia	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	2	0.3670	3	0	1	0	1	1	0
+Conoideocrella_luteorostrata	Conoideocrella luteorostrata	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.3475	2	0	1	0	1	0	0
+Torrubiella_hemipterigena	[Torrubiella] hemipterigena	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	1	1	0.3455	2	1	0	0	0	1	0
+Epichloe_bromicola	Epichloe bromicola	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.9550	1	1	0	0	0	0	0
+Epichloe_festucae	Epichloe festucae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2680	1	0	0	0	0	0	1
+Ustilaginoidea_virens	Ustilaginoidea virens	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4600	1	0	1	0	0	0	0
+Beauveria_brongniartii	Beauveria brongniartii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3180	1	0	0	1	0	0	0
+Beauveria_bassiana	Beauveria bassiana	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.8680	1	0	0	0	0	0	1
+Beauveria_no_finer_call	Beauveria (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	0	1	0.5080	5	1	1	0	2	1	0
+Cordyceps_javanica	Cordyceps javanica	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	4	2	2	2	2	0.4425	4	1	1	0	1	0	1
+Cordyceps_militaris	Cordyceps militaris	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.5970	2	1	0	0	0	0	1
+Niveomyces_insectorum	Niveomyces insectorum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3760	1	0	1	0	0	0	0
+Cordycipitaceae_no_finer_call	Cordycipitaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	0	0	0.9460	3	1	1	0	1	0	0
+Trichothecium_roseum	Trichothecium roseum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	12	0	12	12	12	0.4520	12	0	0	0	11	1	0
+Stachybotrys_elegans	Stachybotrys elegans	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	5	0.4200	6	0	4	0	2	0	0
+Stachybotrys_chartarum	Stachybotrys chartarum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.4400	2	0	1	0	1	0	0
+Sarocladium_strictum	Sarocladium strictum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	3	0.2635	4	0	1	0	2	1	0
+Hypocreales_no_finer_call	Hypocreales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	101	9	92	0	10	0.4630	92	30	40	0	17	4	1
+Colletotrichum_godetiae	Colletotrichum godetiae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	112	0	112	112	0	0.6165	101	31	41	0	28	1	0
+Colletotrichum_tanaceti	Colletotrichum tanaceti	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	102	0	102	102	0	0.4800	92	14	21	0	24	31	2
+Colletotrichum_liriopes	Colletotrichum liriopes	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	69	0	69	69	1	0.3900	59	14	31	0	1	12	1
+Colletotrichum_acutatum	Colletotrichum acutatum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	58	0	58	58	0	0.5120	57	30	27	0	0	0	0
+Colletotrichum_spaethianum	Colletotrichum spaethianum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	57	0	57	57	1	0.3220	50	14	23	0	7	6	0
+Colletotrichum_incanum	Colletotrichum incanum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	12	0	12	12	0	0.4070	12	3	6	0	2	1	0
+Colletotrichum_tofieldiae	Colletotrichum tofieldiae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	5	0.3400	8	2	4	0	0	2	0
+Colletotrichum_chrysophilum	Colletotrichum chrysophilum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	1	0.3750	6	1	4	0	1	0	0
+Colletotrichum_gloeosporioides	Colletotrichum gloeosporioides	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.3880	6	6	0	0	0	0	0
+Colletotrichum_truncatum	Colletotrichum truncatum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	3	1	0.3485	4	2	2	0	0	0	0
+Colletotrichum_kahawae	Colletotrichum kahawae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.4350	4	1	1	0	0	2	0
+Colletotrichum_chlorophyti	Colletotrichum chlorophyti	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	2	0.3930	3	1	0	0	0	2	0
+Colletotrichum_fructicola	Colletotrichum fructicola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.3590	3	1	1	0	1	0	0
+Colletotrichum_costaricense	Colletotrichum costaricense	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.3710	3	0	3	0	0	0	0
+Colletotrichum_karsti	Colletotrichum karsti	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3510	2	0	1	0	1	0	0
+Colletotrichum_lupini	Colletotrichum lupini	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3925	2	0	2	0	0	0	0
+Colletotrichum_musicola	Colletotrichum musicola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3490	2	2	0	0	0	0	0
+Colletotrichum_tabaci	Colletotrichum tabaci	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3720	2	1	1	0	0	0	0
+Colletotrichum_zoysiae	Colletotrichum zoysiae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.5520	2	0	0	0	1	1	0
+Colletotrichum_graminicola	Colletotrichum graminicola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.3685	2	1	0	0	0	0	1
+Colletotrichum_scovillei	Colletotrichum scovillei	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3800	1	0	0	0	1	0	0
+Colletotrichum_limetticola	Colletotrichum limetticola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3540	1	0	1	0	0	0	0
+Colletotrichum_sojae	Colletotrichum sojae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4510	1	1	0	0	0	0	0
+Colletotrichum_simmondsii	Colletotrichum simmondsii	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3160	1	1	0	0	0	0	0
+Colletotrichum_plurivorum	Colletotrichum plurivorum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.6900	1	0	1	0	0	0	0
+Colletotrichum_destructivum	Colletotrichum destructivum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3650	1	0	0	0	1	0	0
+Colletotrichum_salicis	Colletotrichum salicis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5280	1	0	0	0	0	0	1
+Colletotrichum_no_finer_call	Colletotrichum (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	72	5	67	0	16	0.4540	56	20	29	0	3	3	1
+Verticillium_longisporum	Verticillium longisporum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	60	0	60	60	28	0.5960	49	20	12	0	12	4	1
+Verticillium_dahliae	Verticillium dahliae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.3940	3	3	0	0	0	0	0
+Sodiomyces_alkalinus	Sodiomyces alkalinus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.2670	2	1	0	0	0	1	0
+Plectosphaerellaceae_no_finer_call	Plectosphaerellaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.5390	1	0	0	0	1	0	0
+Lomentospora_prolificans	Lomentospora prolificans	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	1	0.4380	9	2	4	0	2	0	1
+Cephalotrichum_gorgonifer	Cephalotrichum gorgonifer	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	1	0.4230	5	0	2	0	2	1	0
+Parascedosporium_putredinis	Parascedosporium putredinis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3830	1	0	1	0	0	0	0
+Thielaviopsis_punctulata	Thielaviopsis punctulata	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	3	0.4665	10	1	5	0	1	1	2
+Ceratocystis_lukuohia	Ceratocystis lukuohia	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	1	3	0.4020	3	0	2	0	1	0	0
+Ceratocystis_pirilliformis	Ceratocystis pirilliformis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2190	1	0	1	0	0	0	0
+Hypocreomycetidae_no_finer_call	Hypocreomycetidae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	206	28	178	0	2	0.3945	131	43	38	0	22	24	4
+Phialemonium_thermophilum	Phialemonium thermophilum	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	579	0	579	579	111	0.5580	260	74	98	0	39	44	5
+Diaporthe_vaccinii	Diaporthe vaccinii	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	275	0	275	275	107	0.5220	225	72	75	3	24	45	6
+Diaporthe_eres	Diaporthe eres	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.5445	4	0	1	0	1	0	2
+Diaporthe_helianthi	Diaporthe helianthi	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.3350	3	3	0	0	0	0	0
+Diaporthe_amygdali	Diaporthe amygdali	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.4560	2	0	2	0	0	0	0
+Diaporthe_no_finer_call	Diaporthe (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.4170	1	0	1	0	0	0	0
+Cytospora_chrysosperma	Cytospora chrysosperma	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	50	0	50	50	0	0.4350	50	22	19	0	2	6	1
+Cytospora_leucostoma	Cytospora leucostoma	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	48	0	48	48	0	0.3540	42	24	12	0	2	3	1
+Cytospora_mali	Cytospora mali	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	42	0	42	23	2	0.4930	38	9	19	0	1	8	1
+Cytospora_schulzeri	Cytospora schulzeri	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	13	0	13	13	1	0.3810	12	0	8	0	0	4	0
+Cytospora_paraplurivora	Cytospora paraplurivora	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.5800	1	0	0	0	0	0	1
+Cytospora_no_finer_call	Cytospora (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	9	1	8	0	1	0.3970	9	2	3	0	3	1	0
+Coniella_lustricola	Coniella lustricola	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	3	0.4370	7	3	3	0	0	1	0
+Cryphonectria_parasitica	Cryphonectria parasitica	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.4460	4	1	3	0	0	0	0
+Diaporthales_no_finer_call	Diaporthales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	11	0	11	0	2	0.4350	11	1	7	0	0	3	0
+Mycothermus_thermophilus	Mycothermus thermophilus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	59	0	59	59	33	0.5940	58	32	17	3	1	4	1
+Dichotomopilus_funicola	Dichotomopilus funicola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	23	0	23	23	6	0.3880	22	12	0	0	2	8	0
+Parathielavia_appendiculata	Parathielavia appendiculata	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	0	0.6190	9	2	7	0	0	0	0
+Parathielavia_hyrcaniae	Parathielavia hyrcaniae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.6040	1	1	0	0	0	0	0
+Parathielavia_no_finer_call	Parathielavia (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	1	0.4870	1	0	1	0	0	0	0
+Staphylotrichum_longicolle	Staphylotrichum longicolle	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	5	0.3220	6	1	4	0	0	1	0
+Chaetomidium_leptoderma	Chaetomidium leptoderma	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.3490	4	0	1	0	1	2	0
+Trichocladium_antarcticum	Trichocladium antarcticum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.5630	3	1	2	0	0	0	0
+Remersonia_thermophila	Remersonia thermophila	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.4645	2	1	1	0	0	0	0
+Chaetomium_strumarium	Chaetomium strumarium	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4280	1	0	0	0	1	0	0
+Chaetomium_no_finer_call	Chaetomium (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	1	0.4190	1	0	1	0	0	0	0
+Thermothelomyces_thermophilus	Thermothelomyces thermophilus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.5110	2	1	0	0	0	1	0
+Corynascus_novoguineensis	Corynascus novoguineensis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.4880	2	0	2	0	0	0	0
+Thermochaetoides_thermophila	Thermochaetoides thermophila	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3270	1	0	0	0	0	1	0
+Chaetomiaceae_no_finer_call	Chaetomiaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	3	1	2	0	0	0.7170	3	1	2	0	0	0	0
+Podospora_bellae-mahoneyi	Podospora bellae-mahoneyi	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	62	0	62	62	0	0.5000	60	23	24	0	1	11	1
+Podospora_aff._communis_PSN243	Podospora aff. communis PSN243	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	6	4	0.4210	7	3	0	0	3	1	0
+Podospora_fimiseda	Podospora fimiseda	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	3	0.4040	6	1	2	0	3	0	0
+Podospora_comata	Podospora comata	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3965	2	0	0	0	0	2	0
+Podospora_anserina	Podospora anserina	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.4355	2	1	0	0	0	1	0
+Podospora_didyma	Podospora didyma	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.4985	2	1	0	0	0	1	0
+Podospora_australis	Podospora australis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5000	1	0	0	0	0	1	0
+Podospora_pseudocomata	Podospora pseudocomata	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3710	1	0	1	0	0	0	0
+Podospora_no_finer_call	Podospora (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	15	0	15	0	1	0.5260	13	6	4	0	3	0	0
+Cladorrhinum_samala	Cladorrhinum samala	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.4145	2	1	1	0	0	0	0
+Triangularia_verruculosa	Triangularia verruculosa	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2190	1	1	0	0	0	0	0
+Cercophora_scortea	Cercophora scortea	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	18	0	18	18	16	0.3130	18	11	7	0	0	0	0
+Cercophora_newfieldiana	Cercophora newfieldiana	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.5380	3	0	2	0	0	0	1
+Cercophora_samala	Cercophora samala	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2750	1	0	1	0	0	0	0
+Lasiosphaeria_hispida	Lasiosphaeria hispida	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	5	2	0.5550	7	3	0	0	3	0	1
+Lasiosphaeria_ovina	Lasiosphaeria ovina	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3795	2	0	1	0	1	0	0
+Lasiosphaeria_miniovina	Lasiosphaeria miniovina	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3600	2	0	0	0	2	0	0
+Lasiosphaeria_no_finer_call	Lasiosphaeria (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	1	0.4395	2	1	1	0	0	0	0
+Lasiosphaeris_hirsuta	Lasiosphaeris hirsuta	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	3	0.4630	7	1	0	0	5	0	1
+Apiosordaria_backusii	Apiosordaria backusii	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.6310	1	0	0	1	0	0	0
+Bombardia_bombarda	Bombardia bombarda	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3450	1	0	1	0	0	0	0
+Lasiosphaeriaceae_no_finer_call	Lasiosphaeriaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	1	0.3670	1	1	0	0	0	0	0
+Schizothecium_vesticola	Schizothecium vesticola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	31	0	31	31	21	0.5730	28	8	16	0	0	4	0
+Echria_macrotheca	Echria macrotheca	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.5550	1	0	0	0	1	0	0
+Pseudoneurospora_amorphoporcata	Pseudoneurospora amorphoporcata	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	0	0.5600	8	7	0	0	0	1	0
+Neurospora_intermedia	Neurospora intermedia	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.2420	3	0	3	0	0	0	0
+Sordariaceae_no_finer_call	Sordariaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	0	2	0.5225	4	2	1	0	0	1	0
+Madurella_fahalii	Madurella fahalii	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	5	0.3930	5	0	0	0	3	2	0
+Madurella_mycetomatis	Madurella mycetomatis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.4530	2	0	2	0	0	0	0
+Diplogelasinospora_grovesii	Diplogelasinospora grovesii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	2	0.4660	3	0	2	0	0	0	1
+Rhypophila_decipiens	Rhypophila decipiens	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.5000	3	2	1	0	0	0	0
+Sordariales_no_finer_call	Sordariales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	15	1	14	0	3	0.3420	15	5	4	0	1	5	0
+Sporothrix_brasiliensis	Sporothrix brasiliensis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	104	0	104	104	0	0.5715	89	40	39	0	1	9	0
+Sporothrix_stenoceras	Sporothrix stenoceras	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3465	2	0	2	0	0	0	0
+Sporothrix_curviconia	Sporothrix curviconia	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4700	1	0	0	0	0	1	0
+Sporothrix_no_finer_call	Sporothrix (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	0	3	0.4750	3	0	3	0	0	0	0
+Ophiostoma_piceae	Ophiostoma piceae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	89	0	89	89	5	0.5660	76	29	29	0	8	7	3
+Ophiostoma_brevicolle	Ophiostoma brevicolle	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3090	1	0	1	0	0	0	0
+Leptographium_clavigerum	Leptographium clavigerum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.3570	3	1	1	0	1	0	0
+Pyricularia_grisea	Pyricularia grisea	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.3350	3	0	3	0	0	0	0
+Pyricularia_oryzae	Pyricularia oryzae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	1.0000	1	0	1	0	0	0	0
+Pyricularia_no_finer_call	Pyricularia (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	1	0.3850	2	2	0	0	0	0	0
+Gaeumannomyces_tritici	Gaeumannomyces tritici	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	2	0.4500	5	0	4	0	0	0	1
+Magnaporthiopsis_poae	Magnaporthiopsis poae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.4575	2	1	0	0	0	0	1
+Phyllachora_maydis	Phyllachora maydis	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	1	0.5400	9	4	1	0	1	2	1
+Coniochaeta_ligniaria	Coniochaeta ligniaria	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.2910	3	0	0	0	0	3	0
+Coniochaeta_pulveracea	Coniochaeta pulveracea	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3920	1	1	0	0	0	0	0
+Coniochaeta_hoffmannii	Coniochaeta hoffmannii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4620	1	0	1	0	0	0	0
+Coniochaeta_no_finer_call	Coniochaeta (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.4270	1	0	0	0	0	0	1
+Thyridium_curvatum	Thyridium curvatum	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	3	0.3685	3	0	2	0	1	0	0
+Pleurostoma_richardsiae	Pleurostoma richardsiae	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3960	2	0	2	0	0	0	0
+Phaeoacremonium_minimum	Phaeoacremonium minimum	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4100	1	1	0	0	0	0	0
+Sordariomycetidae_no_finer_call	Sordariomycetidae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	18	7	11	0	1	0.4420	16	2	7	0	6	0	1
+Xylaria_bambusicola	Xylaria bambusicola	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	245	0	245	245	87	0.5410	185	41	57	0	39	38	10
+Xylaria_arbuscula	Xylaria arbuscula	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	1	0.2760	6	0	1	0	0	5	0
+Xylaria_multiplex	Xylaria multiplex	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.4750	4	0	2	0	1	0	1
+Xylaria_flabelliformis	Xylaria flabelliformis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	2	0.2610	4	4	0	0	0	0	0
+Camillea_tinctor	Camillea tinctor	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.3000	6	5	0	0	0	0	1
+Anthostomella_pinea	Anthostomella pinea	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.4000	3	0	2	0	1	0	0
+Nemania_bipapillata	Nemania bipapillata	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.3220	3	1	2	0	0	0	0
+Rosellinia_necatrix	Rosellinia necatrix	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3500	1	0	1	0	0	0	0
+Xylariaceae_no_finer_call	Xylariaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	5	2	3	0	3	0.5130	4	0	3	0	0	0	1
+Eutypa_lata	Eutypa lata	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	5	0.2595	6	0	5	0	0	1	0
+Diatrype_stigma	Diatrype stigma	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.3920	2	1	1	0	0	0	0
+Monosporascus_cannonballus	Monosporascus cannonballus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.3180	3	3	0	0	0	0	0
+Monosporascus_ibericus	Monosporascus ibericus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.5530	3	0	1	0	0	2	0
+Hypoxylon_rubiginosum	Hypoxylon rubiginosum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	3	3	0.3945	4	1	1	0	2	0	0
+Daldinia_eschscholtzii	Daldinia eschscholtzii	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3390	1	0	1	0	0	0	0
+Microdochium_trichocladiopsis	Microdochium trichocladiopsis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.4140	4	3	1	0	0	0	0
+Microdochium_bolleyi	Microdochium bolleyi	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4160	1	1	0	0	0	0	0
+Xylariales_no_finer_call	Xylariales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.6820	1	0	0	0	0	0	1
+Seiridium_unicorne	Seiridium unicorne	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3560	1	0	0	0	0	0	1
+Seiridium_no_finer_call	Seiridium (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	48	0	48	0	0	0.4320	48	26	22	0	0	0	0
+Pestalotiopsis_fici	Pestalotiopsis fici	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	7	0.4900	8	1	7	0	0	0	0
+Sporocadaceae_no_finer_call	Sporocadaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	1	0.3250	1	0	0	1	0	0	0
+Apiospora_hydei	Apiospora hydei	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	10	0.3625	10	0	1	0	7	2	0
+Apiospora_marii	Apiospora marii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	6	0.5270	10	5	2	0	0	3	0
+Apiospora_arundinis	Apiospora arundinis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.4045	2	0	2	0	0	0	0
+Apiospora_saccharicola	Apiospora saccharicola	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.4680	2	1	0	0	1	0	0
+Apiospora_phragmitis	Apiospora phragmitis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3550	2	0	2	0	0	0	0
+Apiospora_kogelbergensis	Apiospora kogelbergensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5730	1	0	0	0	0	0	1
+Apiospora_no_finer_call	Apiospora (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	4	1	3	0	1	0.5150	4	0	2	0	0	1	1
+Neoarthrinium_moseri	Neoarthrinium moseri	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3690	1	0	1	0	0	0	0
+Pseudomassariella_vexata	Pseudomassariella vexata	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	7	0.4000	7	0	7	0	0	0	0
+Amphisphaeriales_no_finer_call	Amphisphaeriales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	0	0.2900	2	0	1	0	1	0	0
+Xylariomycetidae_no_finer_call	Xylariomycetidae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	1	1	0	0	0.3450	2	0	1	0	0	1	0
+Zalerion_maritima	Zalerion maritima	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.5550	3	0	3	0	0	0	0
+Sordariomycetes_no_finer_call	Sordariomycetes (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	180	27	153	0	46	0.3920	128	28	60	0	14	23	3
+Teratosphaeria_destructans	Teratosphaeria destructans	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	168	0	168	168	1	0.5120	143	53	41	1	14	31	3
+Teratosphaeria_nubilosa	Teratosphaeria nubilosa	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3520	1	0	0	0	0	0	1
+Baudoinia_panamericana	Baudoinia panamericana	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	62	0	62	62	0	0.7440	49	1	2	0	23	22	1
+Elasticomyces_elasticus	Elasticomyces elasticus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	13	1	12	7	4	0.4110	12	1	4	0	5	1	1
+Friedmanniomyces_simplex	Friedmanniomyces simplex	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.5255	2	0	1	0	1	0	0
+Friedmanniomyces_no_finer_call	Friedmanniomyces (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.5230	1	0	0	0	0	0	1
+Meristemomyces_frigidus	Meristemomyces frigidus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.4630	3	1	0	0	2	0	0
+Neohortaea_acidophila	Neohortaea acidophila	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3405	2	0	2	0	0	0	0
+Recurvomyces_mirabilis	Recurvomyces mirabilis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.3075	2	0	2	0	0	0	0
+Teratosphaeriaceae_no_finer_call	Teratosphaeriaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	8	3	5	0	1	0.4035	6	1	3	0	0	0	2
+Pseudocercospora_musae	Pseudocercospora musae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	25	0	25	25	1	0.3380	25	13	6	0	0	3	3
+Pseudocercospora_eumusae	Pseudocercospora eumusae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	25	0	25	25	7	0.5000	25	6	5	0	3	10	1
+Pseudocercospora_fuligena	Pseudocercospora fuligena	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	7	0.3810	8	4	3	0	0	1	0
+Pseudocercospora_fijiensis	Pseudocercospora fijiensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	2	0.3960	4	0	1	0	0	1	2
+Pseudocercospora_no_finer_call	Pseudocercospora (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	27	0	27	0	1	0.3330	27	0	1	0	11	15	0
+Cercospora_zeae-maydis	Cercospora zeae-maydis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	14	0	14	14	13	0.4030	14	12	2	0	0	0	0
+Cercospora_beticola	Cercospora beticola	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	13	0	13	13	1	0.2650	13	2	11	0	0	0	0
+Cercospora_berteroae	Cercospora berteroae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.4715	2	0	0	0	0	1	1
+Cercospora_kikuchii	Cercospora kikuchii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	2	0	0	0	0.3900	2	0	2	0	0	0	0
+Cercospora_no_finer_call	Cercospora (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	25	0	25	0	21	0.6090	25	5	11	0	4	4	1
+Zymoseptoria_tritici	Zymoseptoria tritici	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	2	0.6120	10	7	0	1	1	0	1
+Zymoseptoria_brevis	Zymoseptoria brevis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5100	1	0	1	0	0	0	0
+Zymoseptoria_no_finer_call	Zymoseptoria (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	2	0	0	0	0.4125	2	0	0	0	0	0	2
+Zasmidium_cellare	Zasmidium cellare	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	2	0.5710	8	2	0	0	4	0	2
+Sphaerulina_musiva	Sphaerulina musiva	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	2	0.3460	8	0	4	0	2	2	0
+Fulvia_fulva	Fulvia fulva	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	3	0.5100	7	2	3	0	1	1	0
+Dothistroma_septosporum	Dothistroma septosporum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	5	0.2480	7	0	7	0	0	0	0
+Lecanosticta_acicola	Lecanosticta acicola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3395	2	1	0	0	1	0	0
+Ramularia_collo-cygni	Ramularia collo-cygni	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.3345	2	1	0	0	0	0	1
+Mycosphaerellaceae_no_finer_call	Mycosphaerellaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	34	6	28	0	10	0.4200	29	3	16	0	4	4	2
+Vermiconidia_calcicola	Vermiconidia calcicola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	6	1	0.3645	8	3	3	0	0	0	2
+Extremus_antarcticus	Extremus antarcticus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	2	0.4155	4	0	0	0	2	1	1
+Saxophila_tyrrhenica	Saxophila tyrrhenica	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3450	1	0	0	0	0	0	1
+Extremaceae_no_finer_call	Extremaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	6	1	5	0	5	0.4300	6	5	0	0	0	0	1
+Dissoconium_aciculare	Dissoconium aciculare	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.3010	6	6	0	0	0	0	0
+Mycosphaerellales_no_finer_call	Mycosphaerellales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	14	7	7	0	3	0.3810	11	2	5	0	0	1	3
+Myriangium_duriaei	Myriangium duriaei	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	44	0	44	44	1	0.5780	37	7	12	0	14	3	1
+Elsinoe_australis	Elsinoe australis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5360	1	0	0	0	0	0	1
+Elsinoe_no_finer_call	Elsinoe (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	0	5	0.4380	5	0	0	0	5	0	0
+Sphaceloma_murrayae	Sphaceloma murrayae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.5895	2	0	0	0	0	0	2
+Elsinoaceae_no_finer_call	Elsinoaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.4800	1	0	0	0	0	0	1
+Myriangiales_no_finer_call	Myriangiales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	0	0.4290	2	1	0	0	0	0	1
+Aureobasidium_melanogenum	Aureobasidium melanogenum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	6	1	5	4	2	0.5170	6	2	0	0	3	0	1
+Aureobasidium_pullulans	Aureobasidium pullulans	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.4100	2	0	0	0	0	1	1
+Aureobasidium_uvarum	Aureobasidium uvarum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	0	0.3430	2	2	0	0	0	0	0
+Aureobasidium_mustum	Aureobasidium mustum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4230	1	0	1	0	0	0	0
+Aureobasidium_no_finer_call	Aureobasidium (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	10	6	4	0	1	0.4195	7	1	2	0	0	2	2
+Zalaria_obscura	Zalaria obscura	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.5070	1	0	0	0	0	0	1
+Neodothiora_populina	Neodothiora populina	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.3720	2	1	1	0	0	0	0
+Cladosporium_halotolerans	Cladosporium halotolerans	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	5	3	0.4275	6	2	2	0	1	0	1
+Cryoendolithus_antarcticus	Cryoendolithus antarcticus	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	1	0	0.3435	2	1	1	0	0	0	0
+Cladosporiaceae_no_finer_call	Cladosporiaceae (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	1	0.2620	1	0	0	0	0	1	0
+Polychaeton_citri	Polychaeton citri	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	0	0.4310	6	1	4	0	0	0	1
+Dothideomycetidae_no_finer_call	Dothideomycetidae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	35	19	16	0	2	0.3970	18	14	1	0	1	0	2
+Epicoccum_nigrum	Epicoccum nigrum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	39	0	39	39	1	0.5540	36	10	20	0	2	3	1
+Didymella_exigua	Didymella exigua	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	28	0	28	28	1	0.5005	27	6	15	2	1	1	2
+Didymella_heteroderae	Didymella heteroderae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.5000	3	3	0	0	0	0	0
+Boeremia_exigua	Boeremia exigua	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	0	0.3620	7	2	3	0	0	2	0
+Ascochyta_rabiei	Ascochyta rabiei	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	3	0.9515	2	0	1	0	0	0	1
+Macroventuria_anomochaeta	Macroventuria anomochaeta	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3280	1	0	1	0	0	0	0
+Pyrenophora_seminiperda	Pyrenophora seminiperda	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	12	0	12	12	0	0.4380	12	2	5	0	2	3	0
+Pyrenophora_tritici-repentis	Pyrenophora tritici-repentis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	1	2	0.4260	3	0	3	0	0	0	0
+Pyrenophora_teres	Pyrenophora teres	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.2940	2	2	0	0	0	0	0
+Pyrenophora_no_finer_call	Pyrenophora (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	2	0.6660	2	2	0	0	0	0	0
+Bipolaris_victoriae	Bipolaris victoriae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	0	0.5740	7	0	7	0	0	0	0
+Bipolaris_maydis	Bipolaris maydis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.6960	6	2	0	0	1	3	0
+Bipolaris_zeicola	Bipolaris zeicola	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3820	1	0	1	0	0	0	0
+Bipolaris_sorokiniana	Bipolaris sorokiniana	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.6150	1	0	1	0	0	0	0
+Bipolaris_oryzae	Bipolaris oryzae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.7050	1	0	1	0	0	0	0
+Bipolaris_no_finer_call	Bipolaris (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	1	0.4220	2	1	0	0	0	1	0
+Alternaria_arborescens	Alternaria arborescens	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	6	0.4220	6	4	2	0	0	0	0
+Alternaria_panax	Alternaria panax	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.4360	3	3	0	0	0	0	0
+Alternaria_burnsii	Alternaria burnsii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.4890	1	0	0	0	0	0	1
+Alternaria_tenuissima	Alternaria tenuissima	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4600	1	0	0	0	1	0	0
+Alternaria_no_finer_call	Alternaria (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	1	1	0	0	0.3915	2	1	0	0	1	0	0
+Stemphylium_lycopersici	Stemphylium lycopersici	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.3800	6	0	4	0	1	0	1
+Decorospora_gaudefroyi	Decorospora gaudefroyi	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	5	0.4130	5	1	3	0	1	0	0
+Curvularia_kusanoi	Curvularia kusanoi	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4560	1	0	1	0	0	0	0
+Exserohilum_turcicum	Exserohilum turcicum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.6990	1	0	0	0	0	0	1
+Pleosporaceae_no_finer_call	Pleosporaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	11	3	8	0	0	0.3360	8	0	0	0	6	0	2
+Paraconiothyrium_brasiliense	Paraconiothyrium brasiliense	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	37	0	37	37	37	0.3270	37	1	0	0	12	24	0
+Didymosphaeria_variabile	Didymosphaeria variabile	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	13	0	13	13	13	0.3070	13	13	0	0	0	0	0
+Karstenula_rhodostoma	Karstenula rhodostoma	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.3855	2	0	2	0	0	0	0
+Pseudopithomyces_chartarum	Pseudopithomyces chartarum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.5710	2	0	2	0	0	0	0
+Lophiostoma_macrostomum	Lophiostoma macrostomum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	46	0	46	46	0	0.6960	46	43	2	1	0	0	0
+Cucurbitaria_berberidis	Cucurbitaria berberidis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	15	0	15	15	0	0.3330	14	4	9	0	0	0	1
+Neocucurbitaria_cava	Neocucurbitaria cava	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	0	0.4340	7	0	0	0	7	0	0
+Periconia_digitata	Periconia digitata	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	0	0.5080	7	0	6	0	0	0	1
+Periconia_macrospinosa	Periconia macrospinosa	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	5	0.4540	6	4	0	0	1	0	1
+Periconia_no_finer_call	Periconia (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	0	7	0.6170	7	1	0	0	6	0	0
+Paraphoma_chrysanthemicola	Paraphoma chrysanthemicola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	1	0.3660	6	0	4	0	1	0	1
+Ampelomyces_quisqualis	Ampelomyces quisqualis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.5375	4	1	1	0	0	1	1
+Ophiobolus_disseminans	Ophiobolus disseminans	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3825	2	0	1	0	0	0	1
+Parastagonospora_nodorum	Parastagonospora nodorum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.5610	2	0	0	0	0	1	1
+Setomelanomma_holmii	Setomelanomma holmii	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4220	1	0	1	0	0	0	0
+Phaeosphaeriaceae_no_finer_call	Phaeosphaeriaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	1	1	0	1	0.4420	2	0	0	0	0	1	1
+Lophiotrema_nucula	Lophiotrema nucula	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	11	0	11	11	7	0.4700	11	0	3	0	7	0	1
+Byssothecium_circinans	Byssothecium circinans	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	4	0.4210	6	4	2	0	0	0	0
+Massarina_eburnea	Massarina eburnea	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.4590	2	0	2	0	0	0	0
+Corynespora_cassiicola	Corynespora cassiicola	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	0	0.4180	7	0	1	0	3	2	1
+Amniculicola_lignicola	Amniculicola lignicola	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	3	0.5280	7	5	1	0	0	0	1
+Clohesyomyces_aquaticus	Clohesyomyces aquaticus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	0	0.5650	4	0	3	0	0	0	1
+Lindgomyces_ingoldianus	Lindgomyces ingoldianus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.6800	1	0	0	0	0	0	1
+Melanomma_pulvis-pyrius	Melanomma pulvis-pyrius	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.5230	5	1	0	0	3	0	1
+Plenodomus_lingam	Plenodomus lingam	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.3440	4	3	1	0	0	0	0
+Plenodomus_tracheiphilus	Plenodomus tracheiphilus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4740	1	0	1	0	0	0	0
+Delitschia_confertaspora	Delitschia confertaspora	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	0	0.7300	1	0	0	0	0	0	1
+Sporormia_fimetaria	Sporormia fimetaria	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	2	0.6210	3	0	1	0	0	1	1
+Westerdykella_ornata	Westerdykella ornata	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3850	1	0	1	0	0	0	0
+Trematosphaeria_pertusa	Trematosphaeria pertusa	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	4	0.6700	4	4	0	0	0	0	0
+Dendryphion_nanum	Dendryphion nanum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.4790	3	2	0	0	0	0	1
+Lojkania_enalia	Lojkania enalia	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.4150	3	0	1	0	1	0	1
+Massariosphaeria_phaeospora	Massariosphaeria phaeospora	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.5730	2	1	0	0	0	0	1
+Pleomassaria_siparia	Pleomassaria siparia	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.4535	2	2	0	0	0	0	0
+Lentithecium_fluviatile	Lentithecium fluviatile	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.5060	2	1	0	0	1	0	0
+Aaosphaeria_arxii	Aaosphaeria arxii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.6295	2	0	1	0	0	0	1
+Polyplosphaeria_fusca	Polyplosphaeria fusca	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.5090	2	0	0	0	1	0	1
+Dothidotthia_symphoricarpi	Dothidotthia symphoricarpi	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.6870	1	1	0	0	0	0	0
+Clathrospora_elynae	Clathrospora elynae	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5170	1	0	0	0	0	0	1
+Pleosporales_no_finer_call	Pleosporales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	96	42	54	0	12	0.5415	44	15	19	0	5	3	2
+Aulographum_hederae	Aulographum hederae	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	16	1	15	14	5	0.5400	14	3	7	1	2	0	1
+Rhizodiscina_lignyota	Rhizodiscina lignyota	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	1	0.5315	4	2	0	0	0	1	1
+Glonium_stellatum	Glonium stellatum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	19	0	19	19	5	0.5680	11	2	3	0	4	0	2
+Cenococcum_geophilum	Cenococcum geophilum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.6580	1	0	0	0	0	0	1
+Venturia_effusa	Venturia effusa	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.4730	2	0	2	0	0	0	0
+Venturia_no_finer_call	Venturia (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	0	3	0.3120	9	2	5	0	1	1	0
+Verruconis_gallopava	Verruconis gallopava	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	0	0.4710	4	0	0	0	3	0	1
+Tothia_fuscella	Tothia fuscella	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.4070	3	1	1	0	0	0	1
+Mytilinidion_resinicola	Mytilinidion resinicola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	1	0.4070	2	1	0	0	0	0	1
+Lophium_mytilinum	Lophium mytilinum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.5090	3	0	1	0	0	0	2
+Mytilinidiaceae_no_finer_call	Mytilinidiaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.4020	1	0	0	0	0	0	1
+Lepidopterella_palustris	Lepidopterella palustris	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	2	0.3610	5	0	0	0	1	2	2
+Mytilinidiales_no_finer_call	Mytilinidiales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.6510	1	0	0	0	0	0	1
+Pleosporomycetidae_no_finer_call	Pleosporomycetidae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	53	38	15	0	2	0.5760	8	0	4	0	2	0	2
+Neofusicoccum_ribis	Neofusicoccum ribis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	4	0.3780	5	3	0	0	1	0	1
+Neofusicoccum_parvum	Neofusicoccum parvum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.8255	1	0	0	0	0	0	1
+Neofusicoccum_no_finer_call	Neofusicoccum (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	1	1	0	0	0.6490	1	0	0	0	0	0	1
+Macrophomina_phaseolina	Macrophomina phaseolina	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.5210	5	0	4	0	0	0	1
+Diplodia_intermedia	Diplodia intermedia	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3300	2	1	1	0	0	0	0
+Diplodia_corticola	Diplodia corticola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3420	1	0	0	0	0	0	1
+Diplodia_no_finer_call	Diplodia (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	1	1	0	1	0.4660	2	1	0	0	0	0	1
+Botryosphaeria_dothidea	Botryosphaeria dothidea	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	2	2	0.4545	4	0	2	0	0	1	1
+Botryosphaeriaceae_no_finer_call	Botryosphaeriaceae (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	24	13	11	0	9	0.3660	14	6	5	0	0	0	3
+Saccharata_proteae	Saccharata proteae	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	17	0	17	17	0	0.6660	13	4	6	0	1	1	1
+Phyllosticta_capitalensis	Phyllosticta capitalensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.5115	1	0	0	0	0	0	1
+Phyllosticta_citriasiana	Phyllosticta citriasiana	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4760	1	0	1	0	0	0	0
+Phyllosticta_no_finer_call	Phyllosticta (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	9	5	4	0	0	0.5000	5	3	1	0	0	0	1
+Aplosporella_prunicola	Aplosporella prunicola	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	1	0.6280	5	1	1	0	2	0	1
+Botryosphaeriales_no_finer_call	Botryosphaeriales (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	21	17	4	0	2	0.5140	5	3	0	0	0	0	2
+Coniosporium_apollinis	Coniosporium apollinis	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	11	4	7	7	1	0.5300	3	0	0	0	1	0	2
+Coniosporium_tulheliwenetii	Coniosporium tulheliwenetii	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.5195	1	0	0	0	0	0	1
+Coniosporium_uncinatum	Coniosporium uncinatum	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	2	0	0.5000	1	0	0	0	0	0	1
+Coniosporium_no_finer_call	Coniosporium (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	26	21	5	0	1	0.5385	4	0	0	0	0	2	2
+Cryomyces_minteri	Cryomyces minteri	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	18	3	15	15	0	0.4240	8	0	2	0	5	0	1
+Cryomyces_antarcticus	Cryomyces antarcticus	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.6865	1	0	0	0	0	0	1
+Cryomyces_no_finer_call	Cryomyces (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	6	6	0	0	0	0.5705	1	0	0	0	0	0	1
+Zopfia_rhizophila	Zopfia rhizophila	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	23	0	23	21	14	0.5370	21	1	7	0	7	5	1
+Patellaria_atrata	Patellaria atrata	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	15	0	15	15	2	0.5000	8	1	3	0	0	2	2
+Microthyrium_microscopicum	Microthyrium microscopicum	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	14	0	14	14	9	0.4360	12	5	2	0	1	3	1
+Viridothelium_virens	Viridothelium virens	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	13	0	13	13	1	0.6250	2	1	0	0	0	0	1
+Eremomyces_bilateralis	Eremomyces bilateralis	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	1	0.4770	5	1	2	0	0	1	1
+Lineolata_rhizophorae	Lineolata rhizophorae	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	2	0.4570	5	1	2	0	0	0	2
+Pseudovirgaria_hyperparasitica	Pseudovirgaria hyperparasitica	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	0	0.5000	3	1	1	0	0	0	1
+Trichodelitschia_bisporula	Trichodelitschia bisporula	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.4505	1	0	0	0	0	0	1
+Peltaster_fructicola	Peltaster fructicola	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.4805	2	1	0	0	1	0	0
+Dothideomycetes_no_finer_call	Dothideomycetes (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	979	836	143	0	12	0.5480	92	24	40	1	11	13	3
+Aspergillus_bombycis	Aspergillus bombycis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	71	0	71	71	0	1.0000	70	70	0	0	0	0	0
+Aspergillus_sydowii	Aspergillus sydowii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	63	0	63	63	3	0.9890	3	1	1	0	1	0	0
+Aspergillus_brasiliensis	Aspergillus brasiliensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	60	0	60	60	0	0.9200	58	54	2	0	0	0	2
+Aspergillus_nidulans	Aspergillus nidulans	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	57	1	56	56	1	0.4530	56	28	23	0	3	0	2
+Aspergillus_calidoustus	Aspergillus calidoustus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	42	0	42	42	40	0.3080	42	0	2	0	21	19	0
+Aspergillus_tubingensis	Aspergillus tubingensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	42	0	42	42	2	0.7980	42	41	1	0	0	0	0
+Aspergillus_steynii	Aspergillus steynii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	21	0	21	20	7	0.6890	20	7	5	2	3	3	0
+Aspergillus_cavernicola	Aspergillus cavernicola	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	17	0	17	17	1	0.5760	16	0	3	0	13	0	0
+Aspergillus_tamarii	Aspergillus tamarii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	16	0	16	16	0	0.9900	6	5	0	0	0	1	0
+Aspergillus_puulaauensis	Aspergillus puulaauensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	14	0	14	14	3	0.7975	6	2	4	0	0	0	0
+Aspergillus_oryzae	Aspergillus oryzae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	11	0	11	11	2	0.5040	11	7	4	0	0	0	0
+Aspergillus_terreus	Aspergillus terreus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	3	0.4690	10	2	1	0	6	0	1
+Aspergillus_brunneoviolaceus	Aspergillus brunneoviolaceus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	0	0.4500	8	0	8	0	0	0	0
+Aspergillus_campestris	Aspergillus campestris	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	7	0.6090	9	3	4	0	0	1	1
+Aspergillus_cristatus	Aspergillus cristatus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	7	0.3380	7	0	2	0	4	1	0
+Aspergillus_taichungensis	Aspergillus taichungensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	2	0.3160	6	4	2	0	0	0	0
+Aspergillus_nanangensis	Aspergillus nanangensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.3790	5	2	1	0	1	0	1
+Aspergillus_sclerotialis	Aspergillus sclerotialis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	2	0.3860	6	5	0	0	1	0	0
+Aspergillus_hiratsukae	Aspergillus hiratsukae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	1	0.6210	3	0	1	0	1	1	0
+Aspergillus_nomiae	Aspergillus nomiae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	3	0.3870	5	2	3	0	0	0	0
+Aspergillus_homomorphus	Aspergillus homomorphus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	0	0.2220	5	1	0	0	0	3	1
+Aspergillus_coremiiformis	Aspergillus coremiiformis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.5675	4	1	3	0	0	0	0
+Aspergillus_bertholletiae	Aspergillus bertholletiae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.4455	4	0	2	0	1	0	1
+Aspergillus_heteromorphus	Aspergillus heteromorphus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	3	1	0.3390	4	3	0	0	1	0	0
+Aspergillus_saccharolyticus	Aspergillus saccharolyticus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	2	0.4940	4	2	0	0	2	0	0
+Aspergillus_pseudotamarii	Aspergillus pseudotamarii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.8020	3	3	0	0	0	0	0
+Aspergillus_aculeatinus	Aspergillus aculeatinus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.5390	1	1	0	0	0	0	0
+Aspergillus_pseudoustus	Aspergillus pseudoustus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.3650	4	1	2	0	0	0	1
+Aspergillus_fumigatiaffinis	Aspergillus fumigatiaffinis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.3890	3	0	0	0	1	2	0
+Aspergillus_novofumigatus	Aspergillus novofumigatus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	2	0	0.8490	3	1	2	0	0	0	0
+Aspergillus_keveii	Aspergillus keveii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.3880	2	0	1	0	0	0	1
+Aspergillus_caelatus	Aspergillus caelatus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.3800	3	0	2	0	1	0	0
+Aspergillus_lucknowensis	Aspergillus lucknowensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.7000	1	0	1	0	0	0	0
+Aspergillus_versicolor	Aspergillus versicolor	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.7890	2	0	1	0	0	0	1
+Aspergillus_glaucus	Aspergillus glaucus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.5830	2	0	0	0	0	2	0
+Aspergillus_niger	Aspergillus niger	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	1	1	0.3640	2	0	2	0	0	0	0
+Aspergillus_alliaceus	Aspergillus alliaceus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3445	2	0	1	0	1	0	0
+Aspergillus_fischeri	Aspergillus fischeri	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.4260	2	2	0	0	0	0	0
+Aspergillus_udagawae	Aspergillus udagawae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.4000	2	2	0	0	0	0	0
+Aspergillus_pseudonomiae	Aspergillus pseudonomiae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.4470	2	2	0	0	0	0	0
+Aspergillus_parasiticus	Aspergillus parasiticus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.4615	2	0	1	0	0	1	0
+Aspergillus_sclerotiicarbonarius	Aspergillus sclerotiicarbonarius	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.2990	2	0	0	0	0	2	0
+Aspergillus_wentii	Aspergillus wentii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.4105	2	0	0	0	0	1	1
+Aspergillus_lentulus	Aspergillus lentulus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3730	1	0	1	0	0	0	0
+Aspergillus_luchuensis	Aspergillus luchuensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.2390	1	0	1	0	0	0	0
+Aspergillus_fijiensis	Aspergillus fijiensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.2680	1	1	0	0	0	0	0
+Aspergillus_sergii	Aspergillus sergii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.6660	1	1	0	0	0	0	0
+Aspergillus_transmontanensis	Aspergillus transmontanensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.7140	1	1	0	0	0	0	0
+Aspergillus_pseudocaelatus	Aspergillus pseudocaelatus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.8710	1	1	0	0	0	0	0
+Aspergillus_thermomutatus	Aspergillus thermomutatus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2900	1	0	0	0	0	1	0
+Aspergillus_novoparasiticus	Aspergillus novoparasiticus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3700	1	0	1	0	0	0	0
+Aspergillus_ibericus	Aspergillus ibericus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3590	1	0	1	0	0	0	0
+Aspergillus_tanneri	Aspergillus tanneri	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5040	1	0	1	0	0	0	0
+Aspergillus_pseudodeflectus	Aspergillus pseudodeflectus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.6820	1	0	1	0	0	0	0
+Aspergillus_mulundensis	Aspergillus mulundensis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3270	1	0	1	0	0	0	0
+Aspergillus_viridinutans	Aspergillus viridinutans	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4080	1	1	0	0	0	0	0
+Aspergillus_chevalieri	Aspergillus chevalieri	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3170	1	0	1	0	0	0	0
+Aspergillus_avenaceus	Aspergillus avenaceus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3520	1	0	0	0	1	0	0
+Aspergillus_leporis	Aspergillus leporis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3480	1	0	0	0	0	0	1
+Aspergillus_granulosus	Aspergillus granulosus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4080	1	0	0	0	0	0	1
+Aspergillus_no_finer_call	Aspergillus (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	248	141	107	0	18	0.9430	104	72	16	0	10	5	1
+Penicillium_salamii	Penicillium salamii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	75	0	75	75	1	0.8420	75	73	2	0	0	0	0
+Penicillium_arizonense	Penicillium arizonense	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	21	0	21	20	1	0.2620	19	0	0	0	19	0	0
+Penicillium_chermesinum	Penicillium chermesinum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	18	0	18	18	16	0.4525	16	1	1	0	4	10	0
+Penicillium_alfredii	Penicillium alfredii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	15	0	15	15	1	0.2910	15	2	11	0	0	0	2
+Penicillium_canescens	Penicillium canescens	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	5	5	0.2930	10	1	2	0	6	1	0
+Penicillium_canariense	Penicillium canariense	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	5	0.5000	7	0	1	0	1	5	0
+Penicillium_discolor	Penicillium discolor	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	0	0.4820	7	0	7	0	0	0	0
+Penicillium_decumbens	Penicillium decumbens	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	1	0.3270	6	0	6	0	0	0	0
+Penicillium_bialowiezense	Penicillium bialowiezense	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	4	0.5850	5	1	1	0	3	0	0
+Penicillium_polonicum	Penicillium polonicum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	1	0.2830	5	0	0	0	5	0	0
+Penicillium_freii	Penicillium freii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	1.0000	4	3	1	0	0	0	0
+Penicillium_antarcticum	Penicillium antarcticum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	4	0.4800	4	0	0	0	0	4	0
+Penicillium_bovifimosum	Penicillium bovifimosum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	2	0.4530	4	0	0	0	4	0	0
+Penicillium_brasilianum	Penicillium brasilianum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.4880	3	0	1	0	2	0	0
+Penicillium_cf._viridicatum	Penicillium cf. viridicatum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.3520	3	0	2	0	0	1	0
+Penicillium_angulare	Penicillium angulare	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.4190	3	0	2	0	0	0	1
+Penicillium_manginii	Penicillium manginii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.3600	3	1	2	0	0	0	0
+Penicillium_roqueforti	Penicillium roqueforti	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.5295	2	0	1	0	1	0	0
+Penicillium_cosmopolitanum	Penicillium cosmopolitanum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3970	1	0	0	0	1	0	0
+Penicillium_digitatum	Penicillium digitatum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.3550	1	0	1	0	0	0	0
+Penicillium_hordei	Penicillium hordei	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4440	1	0	1	0	0	0	0
+Penicillium_daleae	Penicillium daleae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3400	1	0	1	0	0	0	0
+Penicillium_cf._griseofulvum	Penicillium cf. griseofulvum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3150	1	0	1	0	0	0	0
+Penicillium_ucsense	Penicillium ucsense	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3100	1	0	0	0	0	1	0
+Penicillium_palitans	Penicillium palitans	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3380	1	0	1	0	0	0	0
+Penicillium_frequentans	Penicillium frequentans	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	1	0.2790	1	0	1	0	0	0	0
+Penicillium_griseofulvum	Penicillium griseofulvum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4570	1	0	1	0	0	0	0
+Penicillium_egyptiacum	Penicillium egyptiacum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.9200	1	1	0	0	0	0	0
+Penicillium_subrubescens	Penicillium subrubescens	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.3470	1	0	0	0	0	1	0
+Penicillium_sp._YT-2016	Penicillium sp. YT-2016	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.2760	1	0	0	0	0	0	1
+Penicillium_malachiteum	Penicillium malachiteum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3170	1	0	1	0	0	0	0
+Penicillium_pancosmium	Penicillium pancosmium	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.2800	1	0	1	0	0	0	0
+Penicillium_steckii	Penicillium steckii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4400	1	0	0	0	1	0	0
+Penicillium_vulpinum	Penicillium vulpinum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.6520	1	0	0	0	0	0	1
+Penicillium_atrosanguineum	Penicillium atrosanguineum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.6400	1	0	0	0	0	0	1
+Penicillium_glandicola	Penicillium glandicola	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4220	1	0	0	0	0	0	1
+Penicillium_no_finer_call	Penicillium (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	49	5	44	0	17	0.3630	39	12	13	1	5	7	1
+Penicilliopsis_zonata	Penicilliopsis zonata	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	77	0	77	77	1	0.4480	75	34	39	1	0	1	0
+Monascus_purpureus	Monascus purpureus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3390	1	0	0	0	1	0	0
+Aspergillaceae_no_finer_call	Aspergillaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	81	67	14	0	5	0.9110	62	52	8	1	0	0	1
+Rasamsonia_emersonii	Rasamsonia emersonii	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	63	0	63	63	9	0.5340	59	8	5	0	18	27	1
+Talaromyces_pinophilus	Talaromyces pinophilus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.5110	3	0	0	0	0	3	0
+Talaromyces_atroroseus	Talaromyces atroroseus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.3340	2	0	1	0	1	0	0
+Talaromyces_rugulosus	Talaromyces rugulosus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3235	2	0	1	0	1	0	0
+Talaromyces_stipitatus	Talaromyces stipitatus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3360	1	0	1	0	0	0	0
+Talaromyces_amestolkiae	Talaromyces amestolkiae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.2820	1	1	0	0	0	0	0
+Talaromyces_marneffei	Talaromyces marneffei	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3740	1	1	0	0	0	0	0
+Talaromyces_no_finer_call	Talaromyces (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	5	1	4	0	2	0.3370	5	2	2	0	1	0	0
+Paecilomyces_variotii	Paecilomyces variotii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	2	8	0.4060	8	0	1	0	1	6	0
+Elaphomyces_granulatus	Elaphomyces granulatus	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.2990	1	0	1	0	0	0	0
+Eurotiales_no_finer_call	Eurotiales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	15	8	7	0	2	0.4300	9	3	3	0	2	0	1
+Trichophyton_rubrum	Trichophyton rubrum	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	208	0	208	208	1	0.4860	168	49	60	1	23	33	2
+Trichophyton_no_finer_call	Trichophyton (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	22	1	21	0	6	0.3500	19	1	9	0	7	1	1
+Nannizzia_gypsea	Nannizzia gypsea	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	4	0.3110	8	3	2	0	1	2	0
+Microsporum_canis	Microsporum canis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.5410	1	0	0	0	0	0	1
+Arthrodermataceae_no_finer_call	Arthrodermataceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.3650	1	0	1	0	0	0	0
+Histoplasma_ohiense	Histoplasma ohiense	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	14	0	14	14	0	0.3830	12	0	11	0	0	0	1
+Histoplasma_mississippiense	Histoplasma mississippiense	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2760	1	1	0	0	0	0	0
+Emergomyces_pasteurianus	Emergomyces pasteurianus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.4350	3	1	1	0	0	1	0
+Emmonsia_crescens	[Emmonsia] crescens	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.4860	2	0	0	0	0	0	2
+Blastomyces_percursus	Blastomyces percursus	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.5505	2	1	1	0	0	0	0
+Blastomyces_no_finer_call	Blastomyces (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	0	0.4155	2	2	0	0	0	0	0
+Helicocarpus_griseus	Helicocarpus griseus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.8650	2	1	0	0	0	0	1
+Paracoccidioides_brasiliensis	Paracoccidioides brasiliensis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4070	1	1	0	0	0	0	0
+Ajellomycetaceae_no_finer_call	Ajellomycetaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	7	1	6	0	5	0.4790	7	0	5	0	1	0	1
+Uncinocarpus_reesii	Uncinocarpus reesii	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.6760	2	0	0	0	2	0	0
+Ophidiomyces_ophidiicola	Ophidiomyces ophidiicola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3170	1	0	1	0	0	0	0
+Coccidioides	Coccidioides	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.4920	1	0	0	0	0	0	1
+Onygenaceae_no_finer_call	Onygenaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	0	0.4490	2	0	0	0	2	0	0
+Ascosphaera_apis	Ascosphaera apis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.3645	4	2	0	0	1	0	1
+Emydomyces_testavorans	Emydomyces testavorans	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4900	1	1	0	0	0	0	0
+Onygenales_no_finer_call	Onygenales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	0	0	0.5210	2	0	0	0	1	0	1
+Eurotiomycetidae_no_finer_call	Eurotiomycetidae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	38	9	29	0	7	0.4690	28	9	14	0	3	1	1
+Exophiala_dermatitidis	Exophiala dermatitidis	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	67	0	67	67	0	0.7870	67	63	1	1	0	2	0
+Exophiala_viscosa	Exophiala viscosa	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	21	0	21	21	16	0.5430	21	0	9	0	12	0	0
+Exophiala_xenobiotica	Exophiala xenobiotica	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	1	0	0.5090	6	0	1	0	0	5	0
+Exophiala_mesophila	Exophiala mesophila	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.6290	3	0	1	0	0	0	2
+Exophiala_spinifera	Exophiala spinifera	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.4500	2	2	0	0	0	0	0
+Exophiala_bonariae	Exophiala bonariae	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2570	1	0	1	0	0	0	0
+Exophiala_sideris	Exophiala sideris	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2590	1	0	0	0	0	0	1
+Exophiala_no_finer_call	Exophiala (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	0	0	0.5345	2	0	2	0	0	0	0
+Cladophialophora_carrionii	Cladophialophora carrionii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	4	0.2870	6	4	1	0	0	0	1
+Cladophialophora_immunda	Cladophialophora immunda	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.3120	3	2	1	0	0	0	0
+Cladophialophora_chaetospira	Cladophialophora chaetospira	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.5500	1	0	0	0	1	0	0
+Cladophialophora_psammophila	Cladophialophora psammophila	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.2920	1	0	0	0	0	1	0
+Capronia_epimyces	Capronia epimyces	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.7510	2	0	0	0	0	0	2
+Capronia_coronata	Capronia coronata	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3390	1	0	0	0	1	0	0
+Rhinocladiella_mackenziei	Rhinocladiella mackenziei	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.5000	1	0	1	0	0	0	0
+Fonsecaea_nubica	Fonsecaea nubica	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.8100	1	0	0	0	0	0	1
+Herpotrichiellaceae_no_finer_call	Herpotrichiellaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	15	7	8	0	2	0.3350	12	7	2	0	0	2	1
+Cyphellophora_europaea	Cyphellophora europaea	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.4900	6	1	5	0	0	0	0
+Cyphellophora_attinorum	Cyphellophora attinorum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.6070	2	0	0	0	0	1	1
+Knufia_fluminis	Knufia fluminis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.2890	1	1	0	0	0	0	0
+Knufia_no_finer_call	Knufia (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.6670	1	0	0	0	0	0	1
+Neophaeococcomyces_mojaviensis	Neophaeococcomyces mojaviensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3320	1	0	1	0	0	0	0
+Chaetothyriales_no_finer_call	Chaetothyriales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	9	4	5	0	2	0.4310	7	2	1	0	2	1	1
+Endocarpon_pusillum	Endocarpon pusillum	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	45	1	44	38	9	0.3900	40	10	9	0	7	11	3
+Phaeomoniella_chlamydospora	Phaeomoniella chlamydospora	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.6980	2	0	0	0	0	0	2
+Chaetothyriomycetidae_no_finer_call	Chaetothyriomycetidae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	1	1	0	0	0.5775	1	0	0	0	0	0	1
+Eurotiomycetes_no_finer_call	Eurotiomycetes (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	53	2	51	0	2	0.5130	50	4	10	0	12	22	2
+Botrytis_paeoniae	Botrytis paeoniae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	29	0	29	29	5	0.6040	29	19	10	0	0	0	0
+Botrytis_porri	Botrytis porri	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	8	0.5970	9	5	4	0	0	0	0
+Botrytis_deweyae	Botrytis deweyae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.4800	3	1	2	0	0	0	0
+Botrytis_cinerea	Botrytis cinerea	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.5890	1	0	0	0	0	1	0
+Botrytis_no_finer_call	Botrytis (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	36	0	36	0	29	0.4660	33	14	14	0	4	1	0
+Monilinia_laxa	Monilinia laxa	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	13	0	13	13	1	0.6710	12	2	6	1	1	1	1
+Monilinia_fructigena	Monilinia fructigena	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	2	1	0.3290	4	0	4	0	0	0	0
+Monilinia_vaccinii-corymbosi	Monilinia vaccinii-corymbosi	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	0	0.3330	5	0	4	1	0	0	0
+Monilinia_fructicola	Monilinia fructicola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.4540	2	1	0	0	0	0	1
+Monilinia_no_finer_call	Monilinia (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	0	1	0.4200	8	6	2	0	0	0	0
+Botryotinia_narcissicola	Botryotinia narcissicola	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.4410	6	5	0	0	0	0	1
+Botryotinia_calthae	Botryotinia calthae	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3220	2	1	1	0	0	0	0
+Botryotinia_convoluta	Botryotinia convoluta	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.4790	2	0	0	0	2	0	0
+Sclerotinia_borealis	Sclerotinia borealis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.5000	3	0	1	0	1	0	1
+Sclerotinia_nivalis	Sclerotinia nivalis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	1	0.8000	3	0	0	0	0	3	0
+Sclerotinia_sclerotiorum	Sclerotinia sclerotiorum	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.7240	2	0	1	0	0	0	1
+Sclerotinia_no_finer_call	Sclerotinia (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	1	0.5100	1	0	1	0	0	0	0
+Sclerotiniaceae_no_finer_call	Sclerotiniaceae (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	35	1	34	0	26	0.4320	35	1	11	0	17	5	1
+Lachnellula_hyalina	Lachnellula hyalina	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	48	0	48	48	24	0.6125	45	18	18	6	0	2	1
+Lachnellula_subtilissima	Lachnellula subtilissima	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	19	0	19	19	1	0.7390	19	18	0	0	0	1	0
+Lachnellula_suecica	Lachnellula suecica	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	6	0.3880	7	0	7	0	0	0	0
+Lachnellula_arida	Lachnellula arida	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3300	1	0	1	0	0	0	0
+Lachnellula_no_finer_call	Lachnellula (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	9	1	8	0	5	0.6860	9	5	3	0	0	0	1
+Hyaloscypha_variabilis	Hyaloscypha variabilis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	33	0	33	33	22	0.5210	32	21	9	0	1	0	1
+Hyaloscypha_bicolor	Hyaloscypha bicolor	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	14	0	14	14	1	0.4460	14	0	11	0	2	0	1
+Hyaloscypha_hepaticicola	Hyaloscypha hepaticicola	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4460	1	0	1	0	0	0	0
+Hyaloscypha_no_finer_call	Hyaloscypha (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	21	0	21	0	0	0.4140	21	8	8	1	1	0	3
+Hymenoscyphus_fraxineus	Hymenoscyphus fraxineus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	3	0.7580	10	10	0	0	0	0	0
+Hymenoscyphus_albidus	Hymenoscyphus albidus	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4650	1	1	0	0	0	0	0
+Hymenoscyphus_no_finer_call	Hymenoscyphus (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	3	1	2	0	2	0.4220	3	2	0	0	0	0	1
+Cudoniella_acicularis	Cudoniella acicularis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	12	0	12	12	4	0.2995	11	4	3	0	3	0	1
+Glarea_lozoyensis	Glarea lozoyensis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	0	0.2610	10	0	9	0	0	0	1
+Erysiphe_necator	Erysiphe necator	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.3260	6	0	6	0	0	0	0
+Erysiphe_pulchra	Erysiphe pulchra	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.2725	2	1	1	0	0	0	0
+Erysiphe_no_finer_call	Erysiphe (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.3620	1	0	1	0	0	0	0
+Golovinomyces_cichoracearum	Golovinomyces cichoracearum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	0	0.8600	9	7	2	0	0	0	0
+Blumeria_hordei	Blumeria hordei	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	2	2	0.3400	3	1	2	0	0	0	0
+Phialocephala_subalpina	Phialocephala subalpina	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	7	0	7	7	3	0.4000	7	1	4	0	1	1	0
+Mollisia_scopiformis	Mollisia scopiformis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.7240	2	2	0	0	0	0	0
+Oculimacula_yallundae	Oculimacula yallundae	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.5230	4	4	0	0	0	0	0
+Cadophora_malorum	Cadophora malorum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.4555	2	0	1	0	1	0	0
+Rhynchosporium_agropyri	Rhynchosporium agropyri	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.5950	1	1	0	0	0	0	0
+Ploettnerulaceae_no_finer_call	Ploettnerulaceae (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.3970	1	0	0	0	1	0	0
+Amorphotheca_resinae	Amorphotheca resinae	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.3255	4	2	0	0	1	1	0
+Coleophoma_crateriformis	Coleophoma crateriformis	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4850	1	1	0	0	0	0	0
+Coleophoma_no_finer_call	Coleophoma (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	1	1	0	1	0.5395	2	1	0	0	0	0	1
+Dermateaceae_no_finer_call	Dermateaceae (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.2880	1	0	1	0	0	0	0
+Amylocarpus_encephaloides	Amylocarpus encephaloides	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.3660	3	0	2	0	0	0	1
+Calycina_marina	Calycina marina	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3970	2	2	0	0	0	0	0
+Hyphodiscus_hymeniophilus	Hyphodiscus hymeniophilus	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4360	1	0	1	0	0	0	0
+Venustampulla_echinocandica	Venustampulla echinocandica	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.3000	1	0	1	0	0	0	0
+Helotiales_no_finer_call	Helotiales (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	14	5	9	0	2	0.3890	10	5	3	0	1	0	1
+Oidiodendron_maius	Oidiodendron maius	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.3600	5	1	3	0	0	0	1
+Scytalidium_lignicola	Scytalidium lignicola	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	3	0.2920	5	0	1	0	3	0	1
+Pseudogymnoascus_verrucosus	Pseudogymnoascus verrucosus	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.2560	1	0	1	0	0	0	0
+Pseudogymnoascus_no_finer_call	Pseudogymnoascus (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.5330	1	0	0	0	0	0	1
+Leotiomycetes_no_finer_call	Leotiomycetes (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	8	3	5	0	3	0.5035	6	2	2	0	1	0	1
+Drechslerella_dactyloides	Drechslerella dactyloides	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	71	0	71	71	1	0.5210	54	21	22	0	3	8	0
+Drechslerella_stenobrocha	Drechslerella stenobrocha	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.3000	3	3	0	0	0	0	0
+Orbilia_ellipsospora	Orbilia ellipsospora	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	13	0	13	13	1	0.5100	13	7	5	0	1	0	0
+Orbilia_brochopaga	Orbilia brochopaga	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	1	0.5950	5	0	1	0	4	0	0
+Orbilia_blumenaviensis	Orbilia blumenaviensis	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	5	0.3470	5	0	5	0	0	0	0
+Orbilia_oligospora	Orbilia oligospora	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	2	0.3550	2	0	0	0	2	0	0
+Orbilia_no_finer_call	Orbilia (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	1	0.3850	1	1	0	0	0	0	0
+Dactylellina_haptotyla	Dactylellina haptotyla	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	16	0	16	16	13	0.3920	15	4	3	0	7	1	0
+Arthrobotrys_conoides	Arthrobotrys conoides	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	3	0.3860	4	0	3	0	1	0	0
+Arthrobotrys_musiformis	Arthrobotrys musiformis	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	0	0.3965	2	2	0	0	0	0	0
+Arthrobotrys_megalospora	Arthrobotrys megalospora	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3130	1	0	1	0	0	0	0
+Arthrobotrys_flagrans	Arthrobotrys flagrans	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4410	1	0	1	0	0	0	0
+Orbiliaceae_no_finer_call	Orbiliaceae (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	69	3	66	0	10	0.2410	65	12	47	0	4	2	0
+Ascobolus_immersus	Ascobolus immersus	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	48	0	48	48	1	0.7500	48	1	0	0	23	24	0
+Tuber_borchii	Tuber borchii	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	12	0	12	12	1	0.3400	12	0	9	0	0	2	1
+Tuber_aestivum	Tuber aestivum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	11	0	11	11	9	0.6490	11	8	0	0	2	0	1
+Tuber_magnatum	Tuber magnatum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	0	0.3605	6	1	1	0	3	1	0
+Tuber_melanosporum	Tuber melanosporum	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	0	0.5280	3	1	1	0	0	1	0
+Choiromyces_venosus	Choiromyces venosus	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.3055	2	2	0	0	0	0	0
+Tuberaceae_no_finer_call	Tuberaceae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	0	0	0.3520	1	0	1	0	0	0	0
+Terfezia_boudieri	Terfezia boudieri	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	29	0	29	29	5	0.2330	28	10	10	0	1	4	3
+Maublancomyces_gigas	Maublancomyces gigas	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	26	0	26	26	22	0.4120	23	4	8	0	9	1	1
+Pyronema_omphalodes	Pyronema omphalodes	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	13	0	13	13	6	0.3250	13	5	4	0	1	2	1
+Sphaerosporella_brunnea	Sphaerosporella brunnea	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	3	0.5250	5	0	2	0	2	1	0
+Morchella_conica	Morchella conica	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	6	0	6	6	2	0.3965	6	3	3	0	0	0	0
+Ascodesmis_nigricans	Ascodesmis nigricans	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.2535	4	1	2	0	1	0	0
+Pezizales_no_finer_call	Pezizales (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	5	1	4	0	0	0.7010	3	0	2	0	0	0	1
+Letharia_columbiana	Letharia columbiana	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	38	0	38	38	5	0.3930	36	25	9	0	0	2	0
+Letharia_no_finer_call	Letharia (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	1	1	0	0	0.4340	2	0	0	0	0	1	1
+Alectoria_fallacina	Alectoria fallacina	taxon	9	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	0	0.3445	3	1	0	0	0	0	2
+Parmeliaceae_no_finer_call	Parmeliaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.4480	1	0	0	0	0	0	1
+Lepraria_finkii	Lepraria finkii	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	13	0	13	13	9	0.4840	11	4	2	0	0	4	1
+Lepraria_neglecta	Lepraria neglecta	taxon	10	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	5	0.3470	4	0	1	0	0	3	0
+Lepraria_no_finer_call	Lepraria (no finer call)	unresolved	10	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.4790	1	0	0	0	0	0	1
+Stereocaulaceae_no_finer_call	Stereocaulaceae (no finer call)	unresolved	9	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1	1	0	0	0	0.6660	1	0	0	0	0	0	1
+Cladonia_borealis	Cladonia borealis	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	5	0	5	5	2	0.3360	5	0	1	0	1	3	0
+Ramalina_farinacea	Ramalina farinacea	taxon	8	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.3225	4	0	1	0	1	1	1
+Lecanorales_no_finer_call	Lecanorales (no finer call)	unresolved	8	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	1	1	0	1	0.3260	2	0	1	0	0	0	1
+Xanthoria_parietina	Xanthoria parietina	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	4	0	4	4	1	0.3180	4	2	1	0	0	0	1
+Heterodermia_speciosa	Heterodermia speciosa	taxon	7	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.3560	3	0	1	0	0	1	1
+Lecanoromycetidae_no_finer_call	Lecanoromycetidae (no finer call)	unresolved	7	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	2	0	0	0	0.5130	1	0	0	0	0	0	1
+Gomphillus_americanus	Gomphillus americanus	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	22	0	22	22	21	0.3820	16	1	1	0	11	3	0
+Lasallia_pustulata	Lasallia pustulata	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	5	1	4	3	1	0.4900	4	2	0	0	1	0	1
+Lecanoromycetes_no_finer_call	Lecanoromycetes (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	3	2	1	0	0	0.8420	1	0	0	0	0	0	1
+Glutinoglossum_americanum	Glutinoglossum americanum	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	73	0	73	73	15	0.4040	68	21	17	0	7	20	3
+Trichoglossum_hirsutum	Trichoglossum hirsutum	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	23	0	23	23	12	0.3920	20	1	8	0	7	4	0
+Geoglossaceae_no_finer_call	Geoglossaceae (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	2	2	0	0	0	0.3805	1	0	0	0	0	0	1
+Xylona_heveae	Xylona heveae	taxon	5	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	9	0	9	9	1	0.3730	7	6	0	0	0	0	1
+Pezizomycotina_no_finer_call	Pezizomycotina (no finer call)	unresolved	5	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	3114	1814	1300	0	298	0.4870	511	173	215	5	55	52	11
+Saitoella_complicata	Saitoella complicata	taxon	5	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	190	0	190	180	35	0.5010	155	46	44	1	24	38	2
+Schizosaccharomyces_japonicus	Schizosaccharomyces japonicus	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	8	5	0.4790	8	2	3	0	3	0	0
+Schizosaccharomyces_pombe	Schizosaccharomyces pombe	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	2	0	2	2	1	0.3635	2	0	1	0	1	0	0
+Schizosaccharomyces_cryophilus	Schizosaccharomyces cryophilus	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.3330	1	0	0	0	0	1	0
+Schizosaccharomyces_octosporus	Schizosaccharomyces octosporus	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.2890	1	0	1	0	0	0	0
+Schizosaccharomyces_no_finer_call	Schizosaccharomyces (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	67	0	67	0	59	0.4940	67	32	27	0	1	5	2
+Neolecta_irregularis	Neolecta irregularis	taxon	5	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	27	0	27	27	4	0.5000	26	19	2	0	5	0	0
+Protomyces_lactucae-debilis	Protomyces lactucae-debilis	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	10	0	10	10	3	0.6580	10	1	5	0	0	4	0
+Taphrina_deformans	Taphrina deformans	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	0	0.4510	1	0	0	0	1	0	0
+Taphrinales_no_finer_call	Taphrinales (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	0	2	0.4350	3	0	3	0	0	0	0
+Pneumocystis_jirovecii	Pneumocystis jirovecii	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	3	0	3	3	3	0.7410	3	0	2	0	0	1	0
+Pneumocystis_murina	Pneumocystis murina	taxon	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	1	0	1	1	1	0.4050	1	1	0	0	0	0	0
+Pneumocystis_no_finer_call	Pneumocystis (no finer call)	unresolved	6	Fungi	Ascomycota	Ascomycota	#1baf7a	FALSE	8	0	8	0	3	0.3795	8	7	0	0	0	1	0
+Ascomycota_no_finer_call	Ascomycota (no finer call)	unresolved	4	Fungi	Ascomycota	Ascomycota	#1baf7a	TRUE	1097	79	1018	0	105	0.5020	386	161	114	4	52	48	7
+Mycena_citricolor	Mycena citricolor	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	251	0	251	208	65	0.5130	193	67	63	1	35	27	0
+Mycena_chlorophos	Mycena chlorophos	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	63	0	63	57	45	0.3020	55	3	16	0	2	33	1
+Mycena_maculata	Mycena maculata	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	16	0	16	16	4	0.4790	16	9	3	0	0	4	0
+Mycena_rosella	Mycena rosella	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	11	0	11	11	7	0.5940	11	4	4	0	3	0	0
+Mycena_albidolilacea	Mycena albidolilacea	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	5	3	0.5360	7	0	6	0	1	0	0
+Mycena_metata	Mycena metata	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	5	4	0.4380	6	0	2	0	4	0	0
+Mycena_sanguinolenta	Mycena sanguinolenta	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	1	1	0.3600	5	0	4	0	0	1	0
+Mycena_alexandri	Mycena alexandri	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	0	0.7230	5	1	3	0	0	1	0
+Mycena_indigotica	Mycena indigotica	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	3	1	0.4020	5	0	5	0	0	0	0
+Mycena_belliarum	Mycena belliarum	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	2	0.5140	3	0	0	0	2	1	0
+Mycena_pura	Mycena pura	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	1	0.5380	3	1	1	0	1	0	0
+Mycena_venus	Mycena venus	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	1	1	0.4035	2	0	1	0	1	0	0
+Mycena_no_finer_call	Mycena (no finer call)	unresolved	10	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	19	1	18	0	9	0.4110	19	3	10	0	3	0	3
+Roridomyces_roridus	Roridomyces roridus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	16	1	15	14	4	0.5230	16	1	1	0	5	9	0
+Favolaschia_claudopus	Favolaschia claudopus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	8	0	8	8	0	0.6290	8	2	5	0	0	1	0
+Mycenaceae_no_finer_call	Mycenaceae (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	15	0	15	0	3	0.4670	14	3	8	0	1	2	0
+Coprinopsis_marcescibilis	Coprinopsis marcescibilis	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	86	0	86	86	33	0.4690	60	10	5	0	17	28	0
+Coprinopsis_cinerea	Coprinopsis cinerea	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	12	0	12	11	3	0.3340	11	1	2	0	7	1	0
+Ephemerocybe_angulata	Ephemerocybe angulata	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	13	1	12	6	3	0.3820	13	8	4	0	1	0	0
+Candolleomyces_aberdarensis	Candolleomyces aberdarensis	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	7	7	0.2790	5	4	0	0	0	1	0
+Candolleomyces_eurysporus	Candolleomyces eurysporus	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.2520	1	0	1	0	0	0	0
+Candolleomyces_no_finer_call	Candolleomyces (no finer call)	unresolved	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	0	0	0.2460	3	1	1	0	0	0	1
+Coprinellus_micaceus	Coprinellus micaceus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	7	0	0.4210	7	0	4	0	2	1	0
+Psathyrellaceae_no_finer_call	Psathyrellaceae (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	0	3	0.6550	7	4	0	0	3	0	0
+Agrocybe_pediades	Agrocybe pediades	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	45	0	45	45	43	0.5620	45	2	2	0	19	22	0
+Agrocybe_chaxingu	Agrocybe chaxingu	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	0	0	0.3940	4	0	4	0	0	0	0
+Psilocybe_cubensis	Psilocybe cubensis	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	6	3	0.3955	6	5	1	0	0	0	0
+Psilocybe_cyanescens	Psilocybe cyanescens	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	0	0.4940	3	1	1	0	1	0	0
+Psilocybe_cf._subviscida	Psilocybe cf. subviscida	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.3870	2	0	0	0	0	2	0
+Paramarasmius_palmivorus	Paramarasmius palmivorus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	43	0	43	0	0	0.4650	43	0	0	0	19	24	0
+Marasmius_crinis-equi	Marasmius crinis-equi	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	3	0.3830	4	1	3	0	0	0	0
+Marasmius_oreades	Marasmius oreades	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	1	0.3555	2	1	0	0	1	0	0
+Marasmius_tenuissimus	Marasmius tenuissimus	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.5270	1	0	1	0	0	0	0
+Moniliophthora_roreri	Moniliophthora roreri	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	2	2	0.3325	4	0	4	0	0	0	0
+Armillaria_ostoyae	Armillaria ostoyae	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	3	0.4720	4	1	3	0	0	0	0
+Armillaria_novae-zelandiae	Armillaria novae-zelandiae	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	2	0.3630	2	2	0	0	0	0	0
+Armillaria_no_finer_call	Armillaria (no finer call)	unresolved	10	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	22	5	17	0	3	0.3330	22	15	6	0	0	1	0
+Cylindrobasidium_torrendii	Cylindrobasidium torrendii	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.3140	2	1	1	0	0	0	0
+Flammulina_velutipes	Flammulina velutipes	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.4500	1	0	0	1	0	0	0
+Guyanagaster_necrorhizus	Guyanagaster necrorhizus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.4570	1	1	0	0	0	0	0
+Desarmillaria_tabescens	Desarmillaria tabescens	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.3550	1	0	0	0	0	1	0
+Physalacriaceae_no_finer_call	Physalacriaceae (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	13	3	10	0	2	0.3520	13	2	9	0	0	2	0
+Gymnopilus_junonius	Gymnopilus junonius	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	29	0	29	17	5	0.4420	27	16	10	0	0	1	0
+Gymnopilus_dilepis	Gymnopilus dilepis	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	6	4	0.4920	6	2	3	0	0	1	0
+Galerina_marginata	Galerina marginata	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	5	2	0.4955	6	0	4	0	2	0	0
+Lentinula_edodes	Lentinula edodes	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	3	0.9040	4	2	1	0	0	1	0
+Lentinula_raphanica	Lentinula raphanica	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	2	0.2880	3	0	3	0	0	0	0
+Lentinula_lateritia	Lentinula lateritia	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	2	0.3645	2	2	0	0	0	0	0
+Lentinula_boryana	Lentinula boryana	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.5940	1	0	0	0	0	1	0
+Lentinula_no_finer_call	Lentinula (no finer call)	unresolved	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	0	1	0.3840	3	0	2	0	1	0	0
+Collybiopsis_confluens	Collybiopsis confluens	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	4	0.4530	5	2	0	0	3	0	0
+Collybiopsis_luxurians	Collybiopsis luxurians	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	3	0.2680	3	2	0	0	0	1	0
+Gymnopus_androsaceus	Gymnopus androsaceus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	4	0	0.3830	5	2	1	0	1	1	0
+Rhodocollybia_butyracea	Rhodocollybia butyracea	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	0	0.3355	4	3	0	0	1	0	0
+Omphalotaceae_no_finer_call	Omphalotaceae (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	0	2	0.5290	2	0	2	0	0	0	0
+Stygiomarasmius_scandens	Stygiomarasmius scandens	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	17	0	17	16	3	0.4280	16	11	3	0	1	1	0
+Tetrapyrgos_nigripes	Tetrapyrgos nigripes	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	9	0	9	6	5	0.5160	9	0	4	0	5	0	0
+Lyophyllum_shimeji	Lyophyllum shimeji	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	4	1	0.4740	5	0	4	0	0	1	0
+Sphagnurus_paluster	Sphagnurus paluster	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	1	0.4720	5	1	2	0	1	0	1
+Tricholomella_constricta	Tricholomella constricta	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	2	0.2690	4	0	1	0	3	0	0
+Termitomyces	Termitomyces	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	0	0.2500	1	0	1	0	0	0	0
+Hypsizygus_marmoreus	Hypsizygus marmoreus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	0	0.6060	1	0	1	0	0	0	0
+Lyophyllaceae_no_finer_call	Lyophyllaceae (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	1	0.3270	1	0	1	0	0	0	0
+Pleurotus_eryngii	Pleurotus eryngii	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	6	0	0.7855	6	4	2	0	0	0	0
+Pleurotus_ostreatus	Pleurotus ostreatus	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	2	0.4090	2	0	2	0	0	0	0
+Pleurotus_cornucopiae	Pleurotus cornucopiae	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	2	0.2890	2	1	1	0	0	0	0
+Pleurotus_pulmonarius	Pleurotus pulmonarius	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.7830	1	1	0	0	0	0	0
+Pleurotus_no_finer_call	Pleurotus (no finer call)	unresolved	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	0	0.4800	1	0	1	0	0	0	0
+Hohenbuehelia_grisea	Hohenbuehelia grisea	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	2	0.4220	2	0	0	0	2	0	0
+Laccaria_bicolor	Laccaria bicolor	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	12	0	12	12	0	0.4720	12	7	5	0	0	0	0
+Laccaria_amethystina	Laccaria amethystina	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.2270	1	0	1	0	0	0	0
+Hypholoma_sublateritium	Hypholoma sublateritium	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	8	0	8	8	4	0.5125	8	2	2	0	4	0	0
+Pholiota_conissans	Pholiota conissans	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	0	0.5810	4	0	1	0	0	3	0
+Pluteus_cervinus	Pluteus cervinus	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	9	0	9	8	0	0.4190	8	2	3	0	0	3	0
+Pterulicium_gracile	Pterulicium gracile	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	7	2	0.3420	7	5	2	0	0	0	0
+Schizophyllum_amplum	Schizophyllum amplum	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	1	0.5820	4	0	2	0	2	0	0
+Schizophyllum_commune	Schizophyllum commune	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	2	0.4820	2	0	0	0	1	0	1
+Schizophyllum_no_finer_call	Schizophyllum (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	0	0.2860	1	0	0	0	0	1	0
+Leucocoprinus_birnbaumii	Leucocoprinus birnbaumii	taxon	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	2	2	0.3730	3	0	2	0	0	0	1
+Leucocoprinus_no_finer_call	Leucocoprinus (no finer call)	unresolved	10	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	1	0.4690	1	0	1	0	0	0	0
+Agaricus_bisporus	Agaricus bisporus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.4570	1	0	1	0	0	0	0
+Panaeolus_cyanescens	Panaeolus cyanescens	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	2	0.2310	5	2	3	0	0	0	0
+Amanita_thiersii	Amanita thiersii	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	3	0.2520	3	0	3	0	0	0	0
+Amanita_muscaria	Amanita muscaria	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	1	0.3690	2	0	1	0	1	0	0
+Cristinia_sonorae	Cristinia sonorae	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	0	0.5470	3	1	0	0	1	1	0
+Cyclocybe_aegerita	Cyclocybe aegerita	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	0	0.3090	3	0	2	0	1	0	0
+Crepidotus_variabilis	Crepidotus variabilis	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	3	0.3670	3	0	1	0	0	2	0
+Crucibulum_laeve	Crucibulum laeve	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	1	0.3900	3	0	2	0	1	0	0
+Fistulina_hepatica	Fistulina hepatica	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.6270	2	0	2	0	0	0	0
+Dendrothele_bispora	Dendrothele bispora	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.3450	1	1	0	0	0	0	0
+Hebeloma_cylindrosporum	Hebeloma cylindrosporum	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.2770	1	1	0	0	0	0	0
+Agaricales_no_finer_call	Agaricales (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	150	14	136	0	18	0.4450	120	32	27	0	29	32	0
+Paxillus_involutus	Paxillus involutus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	105	0	105	104	4	0.4820	97	25	27	0	14	30	1
+Paxillus_rubicundulus	Paxillus rubicundulus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	0	0.6660	3	1	0	0	2	0	0
+Pisolithus_tinctorius	Pisolithus tinctorius	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	40	0	40	39	2	0.7940	38	1	1	0	13	23	0
+Pisolithus_microcarpus	Pisolithus microcarpus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	1	0.5520	5	2	3	0	0	0	0
+Scleroderma_citrinum	Scleroderma citrinum	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	43	0	43	43	0	0.6110	43	22	18	0	1	1	1
+Scleroderma_no_finer_call	Scleroderma (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	0	0.7240	1	0	0	0	0	1	0
+Suillus_fuscotomentosus	Suillus fuscotomentosus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	0	0.5890	5	0	4	0	0	1	0
+Suillus_luteus	Suillus luteus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	4	0.5000	5	4	0	0	0	1	0
+Suillus_placidus	Suillus placidus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	1	0.5785	4	1	1	0	1	1	0
+Suillus_subaureus	Suillus subaureus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.4070	1	0	0	0	0	1	0
+Suillus_no_finer_call	Suillus (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	12	0	12	0	0	0.4000	11	0	3	0	1	5	2
+Hygrophoropsis_aurantiaca	Hygrophoropsis aurantiaca	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	11	0	11	11	2	0.2900	11	1	8	0	2	0	0
+Boletus_edulis	Boletus edulis	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	6	5	0.6010	6	5	0	0	1	0	0
+Boletus_reticuloceps	Boletus reticuloceps	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.3570	1	1	0	0	0	0	0
+Boletus_no_finer_call	Boletus (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	0	1	0.4735	2	1	1	0	0	0	0
+Leucogyrophana_mollusca	Leucogyrophana mollusca	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	6	1	5	5	3	0.4810	6	3	2	0	0	0	1
+Leucogyrophana_pinastri	Leucogyrophana pinastri	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.3240	2	1	1	0	0	0	0
+Rhizopogon_vinicolor	Rhizopogon vinicolor	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.6760	1	0	1	0	0	0	0
+Rhizopogon_vesiculosus	Rhizopogon vesiculosus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.4720	1	0	0	0	0	1	0
+Rhizopogon_no_finer_call	Rhizopogon (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	2	1	1	0	1	0.3675	2	0	1	0	0	0	1
+Coniophora_puteana	Coniophora puteana	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	1	0.4030	4	0	2	0	1	0	1
+Serpula_lacrymans	Serpula lacrymans	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	0	0.8510	3	1	0	0	1	1	0
+Boletales_no_finer_call	Boletales (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	39	1	38	0	1	0.8330	37	16	10	0	5	6	0
+Athelia_psychrophila	Athelia psychrophila	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	19	0	19	17	3	0.5960	19	2	15	0	1	0	1
+Piloderma_croceum	Piloderma croceum	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	13	0	13	12	9	0.4120	13	5	3	0	0	5	0
+Atheliaceae_no_finer_call	Atheliaceae (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	1	0.3090	1	0	1	0	0	0	0
+Jaapia_argillacea	Jaapia argillacea	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	4	0.4900	5	2	1	0	0	2	0
+Agaricomycetidae_no_finer_call	Agaricomycetidae (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	91	7	84	0	51	0.3840	81	14	14	0	28	24	1
+Trametes_sanguinea	Trametes sanguinea	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	75	0	75	74	2	0.5000	71	25	30	0	5	7	4
+Trametes_pubescens	Trametes pubescens	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	8	0	8	8	3	0.3210	8	2	3	0	2	1	0
+Trametes_cubensis	Trametes cubensis	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	2	4	0.4815	6	0	4	0	2	0	0
+Trametes_cinnabarina	Trametes cinnabarina	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	3	1	0.3640	4	1	2	0	0	1	0
+Trametes_coccinea	Trametes coccinea	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	0	0.3770	3	0	1	1	0	1	0
+Trametes_no_finer_call	Trametes (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	0	2	0.5165	2	1	1	0	0	0	0
+Ganoderma_sinense	Ganoderma sinense	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	73	0	73	73	2	0.4280	70	32	36	0	1	1	0
+Ganoderma_lucidum	Ganoderma lucidum	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.9000	1	0	0	0	0	0	1
+Lentinus_tigrinus	Lentinus tigrinus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	35	0	35	35	1	0.4160	34	0	2	0	14	18	0
+Lentinus_brumalis	Lentinus brumalis	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	1	0.6805	1	0	0	0	0	1	0
+Dichomitus_squalens	Dichomitus squalens	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	11	4	7	2	0	0.3060	10	0	8	0	2	0	0
+Polyporus_arcularius	Polyporus arcularius	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.4000	1	0	1	0	0	0	0
+Polyporaceae_no_finer_call	Polyporaceae (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	22	0	22	0	3	0.4565	19	8	7	0	0	4	0
+Phlebiopsis_gigantea	Phlebiopsis gigantea	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	61	0	61	61	1	0.7290	56	9	12	0	19	16	0
+Phanerochaete_sordida	Phanerochaete sordida	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	35	0	35	24	19	0.3720	35	6	15	0	12	2	0
+Phanerochaete_no_finer_call	Phanerochaete (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	1	0.5660	1	0	1	0	0	0	0
+Grifola_frondosa	Grifola frondosa	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	62	0	62	62	7	0.5970	61	2	9	2	22	26	0
+Hermanssonia_centrifuga	Hermanssonia centrifuga	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	32	1	31	28	2	0.5890	32	11	14	0	2	3	2
+Phlebicolorata_brevispora	Phlebicolorata brevispora	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	9	0	9	9	2	0.4640	8	3	3	0	2	0	0
+Meruliaceae_no_finer_call	Meruliaceae (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	0	0.2720	1	0	0	0	1	0	0
+Wolfiporia_cocos	Wolfiporia cocos	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	30	0	30	30	4	0.5760	23	0	12	0	9	2	0
+Meripilus_lineatus	Meripilus lineatus	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	19	0	19	11	10	0.5110	19	5	12	0	0	2	0
+Gelatoporia_subvermispora	Gelatoporia subvermispora	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	16	0	16	15	16	0.5640	16	6	7	1	2	0	0
+Obba_rivulosa	Obba rivulosa	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.3930	2	0	0	0	0	2	0
+Antrodiella_citrinella	Antrodiella citrinella	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	8	0	8	7	3	0.4470	8	1	6	0	1	0	0
+Steccherinum_ochraceum	Steccherinum ochraceum	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	2	2	0.5300	4	2	0	0	1	1	0
+Steccherinaceae_no_finer_call	Steccherinaceae (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	0	0.6040	1	0	1	0	0	0	0
+Cerrena_zonata	Cerrena zonata	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	7	3	0.3500	7	3	1	0	1	2	0
+Somion_occarium	Somion occarium	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	0	0.2920	3	0	3	0	0	0	0
+Sparassis_crispa	Sparassis crispa	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	9	0	9	5	4	0.3920	8	1	6	0	1	0	0
+Fomitopsis_schrenkii	Fomitopsis schrenkii	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	0	0.3690	3	3	0	0	0	0	0
+Fomitopsis_quercina	Fomitopsis quercina	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	1	0.4320	3	0	2	0	0	1	0
+Rhodofomes_roseus	Rhodofomes roseus	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	1	0.4230	1	0	0	0	1	0	0
+Fomitopsidaceae_no_finer_call	Fomitopsidaceae (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	2	2	0	0	0	0.5425	2	0	0	0	2	0	0
+Rhodonia_placenta	Rhodonia placenta	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	6	0	0.5875	6	1	3	1	0	1	0
+Abortiporus_biennis	Abortiporus biennis	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	0	0.3750	3	2	0	0	1	0	0
+Laetiporus_sulphureus	Laetiporus sulphureus	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.3765	2	1	0	0	0	0	1
+Taiwanofungus_camphoratus	Taiwanofungus camphoratus	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.3970	1	0	0	0	1	0	0
+Irpex_rosettiformis	Irpex rosettiformis	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.2880	1	0	1	0	0	0	0
+Polyporales_no_finer_call	Polyporales (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	57	0	57	0	19	0.5600	56	9	29	0	5	12	1
+Rhizoctonia_solani	Rhizoctonia solani	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	44	1	43	33	20	0.4560	41	13	13	0	13	2	0
+Ceratobasidium_theobromae	Ceratobasidium theobromae	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	18	0	18	18	1	0.6310	16	5	11	0	0	0	0
+Ceratobasidiaceae_no_finer_call	Ceratobasidiaceae (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	0	1	0.4170	2	0	1	0	0	1	0
+Botryobasidium_botryosum	Botryobasidium botryosum	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	22	0	22	19	17	0.5920	22	4	14	0	4	0	0
+Tulasnella_calospora	Tulasnella calospora	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	7	6	0.2410	6	6	0	0	0	0	0
+Hydnum_rufescens	Hydnum rufescens	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	2	0.5260	4	2	2	0	0	0	0
+Russula_earlei	Russula earlei	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	20	0	20	20	2	0.6605	18	5	11	0	0	0	2
+Russula_ochroleuca	Russula ochroleuca	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	6	6	0.4130	6	4	1	0	0	1	0
+Lactarius_akahatsu	Lactarius akahatsu	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	2	3	0.3540	3	1	2	0	0	0	0
+Dentipellis_fragilis	Dentipellis fragilis	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	14	0	14	14	13	0.3490	14	6	8	0	0	0	0
+Hericium_alpestre	Hericium alpestre	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	0	2	0.4380	2	0	2	0	0	0	0
+Hericiaceae_no_finer_call	Hericiaceae (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	0	0.4400	1	0	1	0	0	0	0
+Artomyces_pyxidatus	Artomyces pyxidatus	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	8	0	8	8	4	0.4870	8	3	1	0	4	0	0
+Auriscalpium_vulgare	Auriscalpium vulgare	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	8	0	8	8	3	0.3750	8	0	7	0	1	0	0
+Stereum_hirsutum	Stereum hirsutum	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	9	0	9	9	7	0.5370	9	0	7	0	2	0	0
+Heterobasidion_irregulare	Heterobasidion irregulare	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	2	2	0.3460	4	0	3	0	1	0	0
+Bondarzewia_mesenterica	Bondarzewia mesenterica	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	2	1	1	0	0	0.2480	2	1	1	0	0	0	0
+Vararia_minispora	Vararia minispora	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	1	0.4840	2	2	0	0	0	0	0
+Rickenella_mellea	Rickenella mellea	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	28	0	28	28	1	0.7070	28	7	17	0	0	4	0
+Schizopora_paradoxa	Schizopora paradoxa	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	22	0	22	21	2	0.5520	22	2	4	0	0	16	0
+Pyrrhoderma_noxium	Pyrrhoderma noxium	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	11	0	11	11	9	0.5270	11	7	3	0	1	0	0
+Phellinidium_pouzarii	Phellinidium pouzarii	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	1	0	0.3920	2	0	2	0	0	0	0
+Sanghuangporus_baumii	Sanghuangporus baumii	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.4060	2	0	2	0	0	0	0
+Fomitiporia_mediterranea	Fomitiporia mediterranea	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.4790	1	0	1	0	0	0	0
+Hymenochaetales_no_finer_call	Hymenochaetales (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	1	0.5050	1	0	1	0	0	0	0
+Exidia_glandulosa	Exidia glandulosa	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	39	0	39	37	11	0.5710	38	14	14	0	4	5	1
+Gloeophyllum_trabeum	Gloeophyllum trabeum	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	9	0	9	9	1	0.4860	8	3	0	0	4	1	0
+Heliocybe_sulcata	Heliocybe sulcata	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	5	0.4590	5	1	0	0	4	0	0
+Neolentinus_lepideus	Neolentinus lepideus	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	1	0.9570	3	2	1	0	0	0	0
+Gloeophyllaceae_no_finer_call	Gloeophyllaceae (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	0	1	0.2740	7	6	1	0	0	0	0
+Serendipita_vermifera	Serendipita vermifera	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	1	0.3200	4	1	2	0	0	0	1
+Serendipita_indica	Serendipita indica	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	3	0.4900	4	1	1	0	2	0	0
+Serendipita_no_finer_call	Serendipita (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	1	1	0	0	0	0.2920	1	1	0	0	0	0	0
+Sistotremastrum_suecicum	Sistotremastrum suecicum	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.2980	2	2	0	0	0	0	0
+Sertulicium_niveocremeum	Sertulicium niveocremeum	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.5090	1	0	1	0	0	0	0
+Sistotremastraceae_no_finer_call	Sistotremastraceae (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	0	3	0.6170	3	0	3	0	0	0	0
+Phallus_indusiatus	Phallus indusiatus	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.4440	2	1	0	0	0	1	0
+Clathrus_columnatus	Clathrus columnatus	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.5230	1	0	1	0	0	0	0
+Sphaerobolus_stellatus	Sphaerobolus stellatus	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.4185	2	1	1	0	0	0	0
+Punctularia_strigosozonata	Punctularia strigosozonata	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	2	0.6920	2	2	0	0	0	0	0
+Thelephora_ganbajun	Thelephora ganbajun	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.3310	2	0	0	0	2	0	0
+Agaricomycetes_no_finer_call	Agaricomycetes (no finer call)	unresolved	6	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	408	67	341	0	109	0.3910	231	66	87	4	43	28	3
+Kwoniella_dendrophila	Kwoniella dendrophila	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	1	0.4630	4	2	1	0	0	1	0
+Kwoniella_newhampshirensis	Kwoniella newhampshirensis	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	2	0.2500	3	1	1	0	1	0	0
+Kwoniella_shandongensis	Kwoniella shandongensis	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	3	0.3430	3	3	0	0	0	0	0
+Kwoniella_bestiolae	Kwoniella bestiolae	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	2	0.6750	2	0	0	0	2	0	0
+Kwoniella_heveanensis	Kwoniella heveanensis	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.3250	1	0	1	0	0	0	0
+Kwoniella_no_finer_call	Kwoniella (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	0	2	0.3515	4	1	3	0	0	0	0
+Cryptococcus_floricola	Cryptococcus floricola	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	1	0.2720	4	1	2	0	1	0	0
+Cryptococcus_depauperatus	Cryptococcus depauperatus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.5090	1	0	0	0	1	0	0
+Cryptococcus_neoformans	Cryptococcus neoformans	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.4050	1	0	0	0	1	0	0
+Cryptococcus_no_finer_call	Cryptococcus (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	0	0	0.2500	3	0	3	0	0	0	0
+Cryptococcaceae_no_finer_call	Cryptococcaceae (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	0	1	0.3555	2	1	1	0	0	0	0
+Saitozyma_podzolica	Saitozyma podzolica	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	14	0	14	14	7	0.4290	14	11	3	0	0	0	0
+Tremella_mesenterica	Tremella mesenterica	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	4	0.5890	5	0	1	0	3	0	1
+Tremella_fuciformis	Tremella fuciformis	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.3410	1	0	0	0	1	0	0
+Dioszegia_hungarica	Dioszegia hungarica	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	1	0.3690	3	0	0	0	1	2	0
+Papiliotrema_laurentii	Papiliotrema laurentii	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	1	0.3720	2	1	1	0	0	0	0
+Kockovaella_imperatae	Kockovaella imperatae	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.4690	1	0	1	0	0	0	0
+Tremellales_no_finer_call	Tremellales (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	39	2	37	0	4	0.2960	39	4	11	0	0	22	2
+Cutaneotrichosporon_cavernicola	Cutaneotrichosporon cavernicola	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	10	0	10	7	4	0.4120	9	2	7	0	0	0	0
+Cutaneotrichosporon_spelunceum	Cutaneotrichosporon spelunceum	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	0	0.5770	4	0	3	0	0	1	0
+Cutaneotrichosporon_oleaginosum	Cutaneotrichosporon oleaginosum	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	2	0.4650	3	2	1	0	0	0	0
+Cutaneotrichosporon_no_finer_call	Cutaneotrichosporon (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	7	4	3	0	3	0.6050	5	0	5	0	0	0	0
+Trichosporon_asahii	Trichosporon asahii	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	13	2	11	11	3	0.9210	5	0	5	0	0	0	0
+Vanrija_humicola	Vanrija humicola	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.3530	1	1	0	0	0	0	0
+Vanrija_pseudolonga	Vanrija pseudolonga	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.3260	1	0	1	0	0	0	0
+Trichosporonaceae_no_finer_call	Trichosporonaceae (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	10	0	10	0	4	0.4760	7	1	5	0	0	1	0
+Naganishia_liquefaciens	Naganishia liquefaciens	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	2	0.2845	2	1	1	0	0	0	0
+Naganishia_cerealis	Naganishia cerealis	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.5200	1	0	0	0	0	1	0
+Naganishia_adeliensis	Naganishia adeliensis	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.2960	1	0	1	0	0	0	0
+Naganishia_no_finer_call	Naganishia (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	0	2	0.4410	3	2	0	0	1	0	0
+Filobasidium_floriforme	Filobasidium floriforme	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	7	5	0.6130	6	2	2	0	1	0	1
+Filobasidiaceae_no_finer_call	Filobasidiaceae (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	0	0	0.2640	2	0	1	0	0	1	0
+Tremellomycetes_no_finer_call	Tremellomycetes (no finer call)	unresolved	6	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	27	1	26	0	7	0.4320	26	4	18	0	2	2	0
+Calocera_cornea	Calocera cornea	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	5	1	0.4870	5	3	1	0	1	0	0
+Calocera_viscosa	Calocera viscosa	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	1	0.4250	1	0	1	0	0	0	0
+Calocera_no_finer_call	Calocera (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	0	0	0.4000	2	0	2	0	0	0	0
+Dacryopinax_primogenitus	Dacryopinax primogenitus	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	2	0.5085	4	0	3	0	1	0	0
+Dacrymycetaceae_no_finer_call	Dacrymycetaceae (no finer call)	unresolved	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	0	1	0.8110	1	0	0	0	0	1	0
+Agaricomycotina_no_finer_call	Agaricomycotina (no finer call)	unresolved	5	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	90	14	76	0	23	0.3620	66	16	20	1	13	15	1
+Tilletiaria_anomala	Tilletiaria anomala	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	327	2	325	325	18	0.6110	4	0	1	2	0	1	0
+Ceraceosorus_guamensis	Ceraceosorus guamensis	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	3	0.4620	3	3	0	0	0	0	0
+Ceraceosorus_bombacis	Ceraceosorus bombacis	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.3630	1	0	1	0	0	0	0
+Ceraceosorus_no_finer_call	Ceraceosorus (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	43	1	42	0	42	0.5880	43	0	0	1	18	24	0
+Tilletia_indica	Tilletia indica	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	3	2	0.3000	4	1	1	0	2	0	0
+Tilletia_horrida	Tilletia horrida	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	4	1	3	3	1	0.2955	4	0	3	0	0	1	0
+Tilletia_controversa	Tilletia controversa	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	0	0.2500	4	1	2	0	0	1	0
+Tilletia_caries	Tilletia caries	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.2870	1	0	0	0	0	1	0
+Tilletia_walkeri	Tilletia walkeri	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.4500	1	0	1	0	0	0	0
+Tilletia_no_finer_call	Tilletia (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	25	10	15	0	9	0.4120	20	2	10	1	2	5	0
+Meira_miltonrushii	Meira miltonrushii	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	15	1	14	14	3	0.5560	8	1	3	3	1	0	0
+Acaromyces_ingoldii	Acaromyces ingoldii	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	9	0	9	9	2	0.5200	7	1	4	1	0	1	0
+Exobasidiales_no_finer_call	Exobasidiales (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	0	0	0.2580	3	0	2	1	0	0	0
+Jaminaea_angkorensis	Jaminaea angkorensis	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	20	0	20	20	0	0.8300	11	1	5	4	1	0	0
+Jaminaea_rosea	Jaminaea rosea	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	2	0.6100	4	0	1	1	2	0	0
+Microstroma_glucosiphilum	Microstroma glucosiphilum	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	1	0.5265	2	0	0	0	0	1	1
+Tilletiopsis_washingtonensis	Tilletiopsis washingtonensis	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	0	0.3200	3	3	0	0	0	0	0
+Exobasidiomycetes_no_finer_call	Exobasidiomycetes (no finer call)	unresolved	6	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	18	9	9	0	3	0.5850	11	5	3	3	0	0	0
+Testicularia_cyperi	Testicularia cyperi	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	49	0	49	49	0	0.3390	48	20	27	0	0	1	0
+Pseudozyma_flocculosa	Pseudozyma flocculosa	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	5	3	0.3350	6	1	1	2	2	0	0
+Pseudozyma_hubeiensis	Pseudozyma hubeiensis	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	0	0.5885	4	1	1	1	1	0	0
+Ustilago_trichophora	Ustilago trichophora	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	2	3	0.4160	3	0	3	0	0	0	0
+Ustilago_hordei	Ustilago hordei	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	2	1	1	1	0	0.3270	2	0	2	0	0	0	0
+Ustilago_no_finer_call	Ustilago (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	0	1	0.2920	2	0	2	0	0	0	0
+Moesziomyces_aphidis	Moesziomyces aphidis	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.3650	1	0	0	0	0	1	0
+Moesziomyces_antarcticus	Moesziomyces antarcticus	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.2950	1	0	0	0	1	0	0
+Moesziomyces_no_finer_call	Moesziomyces (no finer call)	unresolved	9	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	2	1	1	0	0	0.5225	2	0	2	0	0	0	0
+Sporisorium_reilianum	Sporisorium reilianum	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	1	0.3550	2	0	1	0	1	0	0
+Sporisorium_scitamineum	Sporisorium scitamineum	taxon	9	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	1	0	1	1	0	0.2540	1	0	1	0	0	0	0
+Ustilaginaceae_no_finer_call	Ustilaginaceae (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	15	6	9	0	6	0.4370	6	3	2	1	0	0	0
+Mycosarcoma_maydis	Mycosarcoma maydis	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	6	1	5	5	1	0.9345	3	0	0	0	2	1	0
+Melanopsichium_pennsylvanicum	Melanopsichium pennsylvanicum	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	1	0.5740	3	0	2	0	1	0	0
+Ustilaginales_no_finer_call	Ustilaginales (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	53	24	29	0	7	0.5250	25	5	15	4	1	0	0
+Violaceomyces_palustris	Violaceomyces palustris	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	11	0	11	11	5	0.4150	10	2	6	1	0	0	1
+Ustilaginomycetes_no_finer_call	Ustilaginomycetes (no finer call)	unresolved	6	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	10	7	3	0	2	0.5020	3	0	2	1	0	0	0
+Malassezia_pachydermatis	Malassezia pachydermatis	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	82	0	82	82	0	0.5220	78	20	20	0	15	22	1
+Malassezia_vespertilionis	Malassezia vespertilionis	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	2	0.3925	4	1	1	0	0	2	0
+Malassezia_obtusa	Malassezia obtusa	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	0	0.3090	4	0	0	0	0	4	0
+Malassezia_yamatoensis	Malassezia yamatoensis	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	3	0.4340	4	0	3	0	1	0	0
+Malassezia_japonica	Malassezia japonica	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	2	0.4670	3	0	3	0	0	0	0
+Malassezia_nana	Malassezia nana	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.3335	2	1	1	0	0	0	0
+Malassezia_sympodialis	Malassezia sympodialis	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.3720	2	1	1	0	0	0	0
+Malassezia_cuniculi	Malassezia cuniculi	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	2	0.3985	2	1	1	0	0	0	0
+Malassezia_no_finer_call	Malassezia (no finer call)	unresolved	6	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	7	2	5	0	2	0.3690	5	1	4	0	0	0	0
+Ustilaginomycotina_no_finer_call	Ustilaginomycotina (no finer call)	unresolved	5	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	120	72	48	0	21	0.6370	33	6	16	6	2	3	0
+Microbotryum_silenes-dioicae	Microbotryum silenes-dioicae	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	96	0	96	94	1	0.5340	82	33	36	0	7	5	1
+Microbotryum_saponariae	Microbotryum saponariae	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	19	0	19	19	0	0.5300	19	3	12	0	3	1	0
+Microbotryum_intermedium	Microbotryum intermedium	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	6	3	0.5580	6	3	1	0	2	0	0
+Microbotryum_no_finer_call	Microbotryum (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	121	1	120	0	76	0.5920	94	29	36	0	9	17	3
+Rhodotorula_diobovata	Rhodotorula diobovata	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	104	0	104	104	10	0.9690	8	2	3	0	2	1	0
+Rhodotorula_toruloides	Rhodotorula toruloides	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	14	0	14	14	7	0.3750	13	6	4	0	2	1	0
+Rhodotorula_glutinis	Rhodotorula glutinis	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	10	0	10	10	0	0.9685	5	0	3	0	2	0	0
+Rhodotorula_paludigena	Rhodotorula paludigena	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	7	0	0.2410	7	4	0	0	1	2	0
+Rhodotorula_graminis	Rhodotorula graminis	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	7	0	7	6	2	0.7160	3	0	1	0	1	1	0
+Rhodotorula_taiwanensis	Rhodotorula taiwanensis	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	6	0	0.5000	6	4	0	0	2	0	0
+Rhodotorula_mucilaginosa	Rhodotorula mucilaginosa	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	0	0.5165	1	0	0	0	1	0	0
+Rhodotorula_no_finer_call	Rhodotorula (no finer call)	unresolved	8	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	32	26	6	0	2	0.6965	12	0	4	1	4	3	0
+Sporobolomyces_sp.	Sporobolomyces sp.	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	31	0	31	31	14	0.9240	6	1	3	0	2	0	0
+Sporobolomyces_salmonicolor	Sporobolomyces salmonicolor	taxon	8	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	2	0	2	2	2	0.2700	2	2	0	0	0	0	0
+Sporidiobolaceae_no_finer_call	Sporidiobolaceae (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	12	10	2	0	2	0.8480	5	1	2	0	2	0	0
+Leucosporidium_creatinivorum	Leucosporidium creatinivorum	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	10	0	10	10	4	0.5360	10	0	1	0	8	1	0
+Microbotryomycetes_no_finer_call	Microbotryomycetes (no finer call)	unresolved	6	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	12	5	7	0	4	0.6025	10	1	6	0	2	1	0
+Puccinia_coronata	Puccinia coronata	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	74	0	74	74	2	0.6150	74	67	0	0	2	5	0
+Puccinia_striiformis	Puccinia striiformis	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	30	2	28	10	14	0.3970	29	14	7	0	7	1	0
+Puccinia_graminis	Puccinia graminis	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	15	0	15	10	12	0.4540	15	5	8	0	1	1	0
+Puccinia_triticina	Puccinia triticina	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	0	0	0.4890	6	0	1	0	0	5	0
+Puccinia_sorghi	Puccinia sorghi	taxon	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	3	0	3	3	3	0.4580	3	1	2	0	0	0	0
+Puccinia_no_finer_call	Puccinia (no finer call)	unresolved	7	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	5	0	5	0	4	0.3190	5	1	2	0	2	0	0
+Phakopsora_pachyrhizi	Phakopsora pachyrhizi	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	71	0	71	70	12	0.6490	65	17	11	2	7	25	3
+Melampsora_laricis-populina	Melampsora laricis-populina	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	61	1	60	25	36	0.6600	58	31	13	4	3	2	5
+Austropuccinia_psidii	Austropuccinia psidii	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	38	4	34	14	21	0.3275	32	6	14	0	9	3	0
+Cronartium_quercuum	Cronartium quercuum	taxon	6	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	11	0	11	10	10	0.2900	8	6	1	0	1	0	0
+Pucciniales_no_finer_call	Pucciniales (no finer call)	unresolved	6	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	39	6	33	0	24	0.6980	37	12	19	1	3	2	0
+Mixia_osmundae	Mixia osmundae	taxon	5	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	10	0	10	10	5	0.6030	10	4	5	0	1	0	0
+Pucciniomycotina_no_finer_call	Pucciniomycotina (no finer call)	unresolved	5	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	8	2	6	0	0	0.6725	8	4	3	1	0	0	0
+Wallemia_mellicola	Wallemia mellicola	taxon	5	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	6	0	6	6	5	0.3460	6	3	3	0	0	0	0
+Wallemia_hederae	Wallemia hederae	taxon	5	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	4	0.5410	4	0	4	0	0	0	0
+Wallemia_ichthyophaga	Wallemia ichthyophaga	taxon	5	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	4	2	0.3560	4	0	4	0	0	0	0
+Wallemia_no_finer_call	Wallemia (no finer call)	unresolved	5	Fungi	Basidiomycota	Basidiomycota	#eda100	FALSE	4	0	4	0	1	0.5220	4	3	1	0	0	0	0
+Basidiomycota_no_finer_call	Basidiomycota (no finer call)	unresolved	4	Fungi	Basidiomycota	Basidiomycota	#eda100	TRUE	208	30	178	0	59	0.4220	132	41	37	2	25	24	3
+Dikarya_no_finer_call	Dikarya (no finer call)	unresolved	3	Fungi	no phylum call	no phylum call	#dedcd5	TRUE	1399	175	1224	0	302	0.4580	612	180	255	32	63	64	18
+Rhizopus_delemar	Rhizopus delemar	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	1278	0	1278	1278	14	0.5530	618	192	261	22	53	74	16
+Rhizopus_arrhizus	Rhizopus arrhizus	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	347	0	347	347	6	0.6120	287	103	129	1	14	33	7
+Rhizopus_stolonifer	Rhizopus stolonifer	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	25	0	25	25	10	0.2760	25	13	8	0	1	2	1
+Rhizopus_azygosporus	Rhizopus azygosporus	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	1	0	1	1	0	0.3450	1	0	1	0	0	0	0
+Rhizopus_microsporus	Rhizopus microsporus	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	1	0	1	1	0	0.3190	1	1	0	0	0	0	0
+Rhizopus_no_finer_call	Rhizopus (no finer call)	unresolved	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	TRUE	39	5	34	0	22	0.3830	37	9	19	0	7	1	1
+Mucor_ambiguus	Mucor ambiguus	taxon	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	157	0	157	157	155	0.5470	153	48	89	9	1	5	1
+Mucor_saturninus	Mucor saturninus	taxon	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	8	0	8	7	3	0.3385	8	3	3	0	0	1	1
+Mucor_plumbeus	Mucor plumbeus	taxon	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	7	0	7	7	5	0.4390	6	3	3	0	0	0	0
+Mucor_flavus	Mucor flavus	taxon	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	3	0	3	3	2	0.5200	3	1	2	0	0	0	0
+Mucor_velutinosus	Mucor velutinosus	taxon	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	1	0	1	0	0	0.3070	1	0	1	0	0	0	0
+Mucor_lusitanicus	Mucor lusitanicus	taxon	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	1	0	1	1	1	0.3510	1	0	0	0	1	0	0
+Mucor_no_finer_call	Mucor (no finer call)	unresolved	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	10	0	10	0	7	0.5310	10	2	5	0	2	1	0
+Apophysomyces_ossiformis	Apophysomyces ossiformis	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	15	0	15	15	4	0.2920	15	0	11	0	2	2	0
+Parasitella_parasitica	Parasitella parasitica	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	12	0	12	12	8	0.5880	12	7	4	0	0	1	0
+Helicostylum_pulchrum	Helicostylum pulchrum	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	5	0	5	5	4	0.2810	5	1	4	0	0	0	0
+Thamnidium_elegans	Thamnidium elegans	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	2	0	2	2	2	0.5200	2	0	0	0	0	2	0
+Mucoraceae_no_finer_call	Mucoraceae (no finer call)	unresolved	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	TRUE	13	1	12	0	4	0.3450	10	4	6	0	0	0	0
+Lichtheimia_ornata	Lichtheimia ornata	taxon	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	9	0	9	8	5	0.4090	9	5	4	0	0	0	0
+Lichtheimia_corymbifera	Lichtheimia corymbifera	taxon	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	3	0	3	3	1	0.3110	3	1	2	0	0	0	0
+Lichtheimia_no_finer_call	Lichtheimia (no finer call)	unresolved	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	TRUE	17	1	16	0	11	0.4970	17	3	8	0	2	4	0
+Circinella_minor	Circinella minor	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	11	0	11	10	7	0.4800	11	1	5	0	2	3	0
+Phascolomyces_articulosus	Phascolomyces articulosus	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	4	0	4	3	3	0.3665	4	0	4	0	0	0	0
+Lichtheimiaceae_no_finer_call	Lichtheimiaceae (no finer call)	unresolved	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	13	0	13	0	10	0.4830	8	6	2	0	0	0	0
+Absidia_repens	Absidia repens	taxon	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	16	0	16	16	7	0.4760	15	5	8	0	1	1	0
+Absidia_glauca	Absidia glauca	taxon	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	5	0	5	5	1	0.4390	5	1	2	0	1	1	0
+Absidia_no_finer_call	Absidia (no finer call)	unresolved	6	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	5	0	5	0	5	0.4720	5	3	2	0	0	0	0
+Hesseltinella_vesiculosa	Hesseltinella vesiculosa	taxon	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	16	0	16	16	9	0.5750	16	6	8	0	1	1	0
+Cunninghamellaceae_no_finer_call	Cunninghamellaceae (no finer call)	unresolved	5	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	2	0	2	0	1	0.5990	2	0	0	0	1	1	0
+Phycomyces_blakesleeanus	Phycomyces blakesleeanus	taxon	4	Fungi	Mucoromycota	Mucoromycota	#e87ba4	TRUE	34	1	33	4	18	0.4550	34	21	6	0	5	1	1
+Syncephalastrum_racemosum	Syncephalastrum racemosum	taxon	4	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	8	0	8	8	3	0.3995	8	2	2	0	3	1	0
+Choanephora_cucurbitarum	Choanephora cucurbitarum	taxon	4	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	7	0	7	7	7	0.3520	7	2	3	0	1	1	0
+Mucorales_no_finer_call	Mucorales (no finer call)	unresolved	4	Fungi	Mucoromycota	Mucoromycota	#e87ba4	TRUE	125	14	111	0	59	0.3620	98	54	27	0	12	4	1
+Jimgerdemannia_flammicorona	Jimgerdemannia flammicorona	taxon	4	Fungi	Mucoromycota	Mucoromycota	#e87ba4	TRUE	912	36	876	435	60	0.5450	332	118	115	1	39	50	9
+Bifiguratus_adelaidae	Bifiguratus adelaidae	taxon	4	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	63	0	63	63	61	0.7680	63	49	12	0	2	0	0
+Umbelopsis_ramanniana	Umbelopsis ramanniana	taxon	4	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	60	0	60	60	4	0.6540	58	29	21	0	6	2	0
+Umbelopsis_vinacea	Umbelopsis vinacea	taxon	4	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	11	0	11	11	8	0.4860	11	1	8	0	0	2	0
+Umbelopsis_isabellina	Umbelopsis isabellina	taxon	4	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	9	0	9	9	3	0.4010	9	6	2	0	1	0	0
+Umbelopsis_no_finer_call	Umbelopsis (no finer call)	unresolved	4	Fungi	Mucoromycota	Mucoromycota	#e87ba4	FALSE	9	0	9	0	4	0.3240	8	3	2	0	3	0	0
+Mucoromycotina_no_finer_call	Mucoromycotina (no finer call)	unresolved	3	Fungi	Mucoromycota	Mucoromycota	#e87ba4	TRUE	60	10	50	0	18	0.3800	48	17	19	1	6	4	1
+Zancudomyces_culisetae	Zancudomyces culisetae	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	2437	0	2437	2212	44	0.5650	415	144	156	4	47	53	11
+Smittium_culicis	Smittium culicis	taxon	6	Fungi	Kickxellomycota	Kickxellomycota	#008300	TRUE	143	1	142	111	10	0.5000	123	49	44	0	17	12	1
+Smittium_mucronatum	Smittium mucronatum	taxon	6	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	51	0	51	51	0	0.5480	45	20	21	0	1	1	2
+Smittium_simulii	Smittium simulii	taxon	6	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	25	0	25	25	1	0.5400	25	8	8	0	0	8	1
+Smittium_angustum	Smittium angustum	taxon	6	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	15	0	15	13	3	0.3810	14	6	7	0	0	1	0
+Smittium_megazygosporum	Smittium megazygosporum	taxon	6	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	7	0	7	6	0	0.5390	7	0	4	0	1	2	0
+Smittium_no_finer_call	Smittium (no finer call)	unresolved	6	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	5	0	5	0	2	0.3570	5	3	2	0	0	0	0
+Legeriomycetaceae_no_finer_call	Legeriomycetaceae (no finer call)	unresolved	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	TRUE	4	4	0	0	0	0.2870	4	0	1	0	0	3	0
+Furculomyces_boomerangus	Furculomyces boomerangus	taxon	4	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	4	0	4	3	1	0.4405	4	3	1	0	0	0	0
+Harpellales_no_finer_call	Harpellales (no finer call)	unresolved	4	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	8	0	8	0	5	0.4770	8	4	4	0	0	0	0
+Coemansia_aciculifera	Coemansia aciculifera	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	42	0	42	42	1	0.3270	38	13	11	0	5	9	0
+Coemansia_reversa	Coemansia reversa	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	22	0	22	21	1	0.5475	21	6	15	0	0	0	0
+Coemansia_biformis	Coemansia biformis	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	15	0	15	15	5	0.6260	15	6	5	0	2	2	0
+Coemansia_umbellata	Coemansia umbellata	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	14	0	14	14	6	0.3540	14	6	6	0	1	1	0
+Coemansia_interrupta	Coemansia interrupta	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	13	0	13	13	3	0.2970	13	2	10	0	0	0	1
+Coemansia_thaxteri	Coemansia thaxteri	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	4	0	4	4	2	0.2840	4	2	2	0	0	0	0
+Coemansia_asiatica	Coemansia asiatica	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	4	0	4	4	0	0.3230	3	2	1	0	0	0	0
+Coemansia_erecta	Coemansia erecta	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	3	0	3	3	3	0.6060	3	2	1	0	0	0	0
+Coemansia_guatemalensis	Coemansia guatemalensis	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	3	0	3	3	1	0.5120	3	0	3	0	0	0	0
+Coemansia_linderi	Coemansia linderi	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	2	0	2	2	0	0.3650	2	0	2	0	0	0	0
+Coemansia_javaensis	Coemansia javaensis	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	2	0	2	2	0	0.3700	2	2	0	0	0	0	0
+Coemansia_brasiliensis	Coemansia brasiliensis	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	1	0	1	1	1	0.2950	1	1	0	0	0	0	0
+Coemansia_furcata	Coemansia furcata	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	1	0	1	1	1	0.4510	1	0	1	0	0	0	0
+Coemansia_spiralis	Coemansia spiralis	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	1	0	1	1	0	0.3580	1	0	0	0	1	0	0
+Coemansia_no_finer_call	Coemansia (no finer call)	unresolved	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	TRUE	90	5	85	0	26	0.3470	77	23	45	0	5	4	0
+Linderina_pennispora	Linderina pennispora	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	11	0	11	11	4	0.5310	11	7	1	0	2	1	0
+Linderina_macrospora	Linderina macrospora	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	10	0	10	10	1	0.5340	10	0	6	0	2	1	1
+Linderina_no_finer_call	Linderina (no finer call)	unresolved	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	TRUE	4	1	3	0	0	0.3170	4	1	3	0	0	0	0
+Mycoemilia_scoparia	Mycoemilia scoparia	taxon	4	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	13	0	13	12	10	0.4690	13	5	3	0	2	3	0
+Kickxella_alabastrina	Kickxella alabastrina	taxon	4	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	8	0	8	2	5	0.4170	8	0	7	0	1	0	0
+Spiromyces_aspiralis	Spiromyces aspiralis	taxon	4	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	5	0	5	5	4	0.4580	5	0	2	0	3	0	0
+Kickxellaceae_no_finer_call	Kickxellaceae (no finer call)	unresolved	4	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	25	0	25	0	17	0.3960	23	9	11	0	1	2	0
+Tieghemiomyces_parasiticus	Tieghemiomyces parasiticus	taxon	4	Fungi	Kickxellomycota	Kickxellomycota	#008300	TRUE	23	1	22	5	6	0.3430	23	3	17	0	2	1	0
+Dimargaris_cristalligena	Dimargaris cristalligena	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	18	0	18	18	13	0.5000	16	2	13	0	1	0	0
+Dimargaris_verticillata	Dimargaris verticillata	taxon	5	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	5	0	5	5	4	0.4470	5	1	4	0	0	0	0
+Dispira_parvispora	Dispira parvispora	taxon	4	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	21	0	21	21	21	0.2540	21	20	1	0	0	0	0
+Dimargaritaceae_no_finer_call	Dimargaritaceae (no finer call)	unresolved	4	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	2	0	2	0	2	0.5190	2	1	1	0	0	0	0
+Kickxellomycotina_no_finer_call	Kickxellomycotina (no finer call)	unresolved	3	Fungi	Kickxellomycota	Kickxellomycota	#008300	FALSE	10	0	10	0	4	0.3955	10	4	2	0	3	0	1
+Racocetra_persica	Racocetra persica	taxon	6	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	49	0	49	49	47	0.5670	48	14	24	2	7	0	1
+Racocetra_fulgida	Racocetra fulgida	taxon	6	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	40	0	40	40	24	0.7730	38	13	18	6	0	1	0
+Racocetra_no_finer_call	Racocetra (no finer call)	unresolved	6	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	1	0	1	0	1	0.3390	1	1	0	0	0	0	0
+Gigaspora_margarita	Gigaspora margarita	taxon	6	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	26	0	26	24	18	0.3780	26	12	7	0	5	2	0
+Gigaspora_rosea	Gigaspora rosea	taxon	6	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	24	4	20	12	1	0.3720	24	12	4	0	4	2	2
+Gigaspora_no_finer_call	Gigaspora (no finer call)	unresolved	6	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	8	0	8	0	3	0.2950	8	3	5	0	0	0	0
+Dentiscutata_erythropus	Dentiscutata erythropus	taxon	6	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	28	0	28	28	22	0.6380	26	11	14	1	0	0	0
+Dentiscutata_heterogama	Dentiscutata heterogama	taxon	6	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	2	0	2	2	1	0.5260	2	0	0	0	1	0	1
+Cetraspora_pellucida	Cetraspora pellucida	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	19	0	19	13	10	0.3260	19	10	6	0	2	1	0
+Scutellospora_calospora	Scutellospora calospora	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	10	0	10	9	2	0.7455	9	3	6	0	0	0	0
+Gigasporaceae_no_finer_call	Gigasporaceae (no finer call)	unresolved	5	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	148	12	136	0	54	0.4200	120	52	48	3	8	6	3
+Diversispora_epigaea	Diversispora epigaea	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	159	1	158	123	34	0.6880	136	96	22	1	12	2	3
+Diversispora_eburnea	Diversispora eburnea	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	6	0	6	6	3	0.4000	6	2	4	0	0	0	0
+Diversispora_no_finer_call	Diversispora (no finer call)	unresolved	5	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	21	0	21	0	6	0.7930	21	10	3	0	5	3	0
+Acaulospora_colombiana	Acaulospora colombiana	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	16	0	16	16	11	0.4685	16	5	8	0	1	2	0
+Acaulospora_morrowiae	Acaulospora morrowiae	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	12	1	11	11	10	0.3140	12	4	1	0	6	0	1
+Acaulospora_no_finer_call	Acaulospora (no finer call)	unresolved	5	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	2	0	2	0	2	0.4670	2	0	0	0	0	1	1
+Diversisporales_no_finer_call	Diversisporales (no finer call)	unresolved	4	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	91	6	85	0	23	0.4880	82	20	51	0	7	3	1
+Rhizophagus_irregularis	Rhizophagus irregularis	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	194	1	193	152	26	0.4590	177	86	42	1	28	16	4
+Rhizophagus_clarus	Rhizophagus clarus	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	24	5	19	16	10	0.2920	23	9	8	0	3	3	0
+Rhizophagus_sp._DAOM_213198	Rhizophagus sp. DAOM 213198	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	1	0	1	1	1	0.5610	1	0	1	0	0	0	0
+Rhizophagus_no_finer_call	Rhizophagus (no finer call)	unresolved	5	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	81	33	48	0	14	0.3000	67	14	11	1	14	27	0
+Funneliformis_geosporum	Funneliformis geosporum	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	117	0	117	115	103	0.7190	108	51	25	9	4	19	0
+Funneliformis_caledonium	Funneliformis caledonium	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	16	0	16	16	13	0.6015	16	8	6	1	1	0	0
+Funneliformis_mosseae	Funneliformis mosseae	taxon	5	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	5	0	5	5	1	0.5610	5	3	0	0	0	1	1
+Funneliformis_no_finer_call	Funneliformis (no finer call)	unresolved	5	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	22	2	20	0	14	0.6790	20	12	3	0	4	1	0
+Glomus_cerebriforme	Glomus cerebriforme	taxon	4	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	40	0	40	40	26	0.4990	36	14	20	0	0	2	0
+Glomeraceae_no_finer_call	Glomeraceae (no finer call)	unresolved	4	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	38	4	34	0	15	0.3800	34	10	20	0	2	2	0
+Ambispora_gerdemannii	Ambispora gerdemannii	taxon	4	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	112	0	112	112	6	0.6130	98	44	39	0	1	14	0
+Ambispora_leptoticha	Ambispora leptoticha	taxon	4	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	15	0	15	15	7	0.4730	14	8	4	0	2	0	0
+Ambispora_no_finer_call	Ambispora (no finer call)	unresolved	4	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	11	0	11	0	4	0.4280	11	3	7	0	1	0	0
+Paraglomus_occultum	Paraglomus occultum	taxon	4	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	35	0	35	35	16	0.3110	32	17	12	0	1	2	0
+Paraglomus_brasilianum	Paraglomus brasilianum	taxon	4	Fungi	Glomeromycota	Glomeromycota	#e34948	FALSE	24	0	24	24	18	0.4950	23	7	8	0	2	6	0
+Paraglomus_no_finer_call	Paraglomus (no finer call)	unresolved	4	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	50	7	43	0	3	0.3340	47	16	21	0	8	1	1
+Glomeromycetes_no_finer_call	Glomeromycetes (no finer call)	unresolved	3	Fungi	Glomeromycota	Glomeromycota	#e34948	TRUE	435	28	407	0	83	0.4170	306	92	150	2	18	36	8
+Boothiomyces_macroporosus	Boothiomyces macroporosus	taxon	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	261	0	261	255	197	0.4410	185	57	101	0	15	10	2
+Batrachochytrium_salamandrivorans	Batrachochytrium salamandrivorans	taxon	6	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	TRUE	22	2	20	13	7	0.3545	15	5	8	0	1	1	0
+Batrachochytrium_dendrobatidis	Batrachochytrium dendrobatidis	taxon	6	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	6	0	6	6	5	0.3080	6	3	2	0	1	0	0
+Batrachochytrium_no_finer_call	Batrachochytrium (no finer call)	unresolved	6	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	11	0	11	0	9	0.5080	11	2	5	0	1	3	0
+Polyrhizophydium_stewartii	Polyrhizophydium stewartii	taxon	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	27	0	27	23	12	0.4200	22	8	4	0	4	6	0
+Rhizophydiales_no_finer_call	Rhizophydiales (no finer call)	unresolved	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	TRUE	10	1	9	0	2	0.3880	10	2	6	0	2	0	0
+Blyttiomyces_helicus	Blyttiomyces helicus	taxon	4	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	TRUE	306	21	285	182	81	0.3310	158	72	78	0	1	4	3
+Rhizoclosmatium_globosum	Rhizoclosmatium globosum	taxon	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	TRUE	146	3	143	140	35	0.3960	123	25	42	0	23	32	1
+Physocladia_obscura	Physocladia obscura	taxon	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	52	0	52	49	27	0.4090	41	10	22	0	5	2	2
+Chytriomyces_confervae	Chytriomyces confervae	taxon	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	37	0	37	32	19	0.3680	34	17	10	0	5	2	0
+Chytriomycetaceae_no_finer_call	Chytriomycetaceae (no finer call)	unresolved	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	TRUE	34	4	30	0	10	0.3575	29	14	7	0	6	2	0
+Spizellomyces_punctatus	Spizellomyces punctatus	taxon	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	120	0	120	119	71	0.4020	100	22	50	2	13	6	7
+Geranomyces_variabilis	Geranomyces variabilis	taxon	6	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	85	0	85	83	46	0.3910	82	13	52	0	8	8	1
+Powellomyces_hirtus	Powellomyces hirtus	taxon	6	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	29	0	29	25	15	0.3530	26	5	13	0	7	1	0
+Powellomycetaceae_no_finer_call	Powellomycetaceae (no finer call)	unresolved	6	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	TRUE	6	2	4	0	1	0.4370	6	3	2	0	1	0	0
+Spizellomycetales_no_finer_call	Spizellomycetales (no finer call)	unresolved	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	TRUE	6	2	4	0	1	0.3655	6	1	2	0	2	1	0
+Clydaea_vesicula	Clydaea vesicula	taxon	4	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	TRUE	112	1	111	103	74	0.4590	68	12	47	0	5	2	2
+Rhizophlyctis_rosea	Rhizophlyctis rosea	taxon	4	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	TRUE	103	2	101	99	29	0.2910	93	30	21	0	35	7	0
+Synchytrium_microbalum	Synchytrium microbalum	taxon	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	53	0	53	50	34	0.4390	51	14	16	4	6	9	2
+Synchytrium_endobioticum	Synchytrium endobioticum	taxon	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	36	0	36	31	28	0.3810	36	13	12	0	0	11	0
+Synchytrium_no_finer_call	Synchytrium (no finer call)	unresolved	5	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	7	0	7	0	7	0.4340	6	1	2	0	1	2	0
+Chytridiomycetes_no_finer_call	Chytridiomycetes (no finer call)	unresolved	4	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	TRUE	176	6	170	0	130	0.3155	140	35	87	0	8	9	1
+Caulochytrium_protostelioides	Caulochytrium protostelioides	taxon	3	Fungi	Chytridiomycota	Chytridiomycota	#2a78d6	FALSE	13	0	13	13	8	0.3720	13	4	6	0	2	1	0
+Mitosporidium_daphniae	Mitosporidium daphniae	taxon	3	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	379	0	379	379	180	0.6660	342	161	107	21	17	28	8
+Encephalitozoon_hellem	Encephalitozoon hellem	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	10	0	10	10	6	0.4920	10	1	9	0	0	0	0
+Encephalitozoon_cuniculi	Encephalitozoon cuniculi	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	5	0	5	5	2	0.3500	5	3	2	0	0	0	0
+Encephalitozoon_intestinalis	Encephalitozoon intestinalis	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	3	0	3	3	3	0.3780	3	2	0	0	0	1	0
+Encephalitozoon_romaleae	Encephalitozoon romaleae	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	1	0	1	1	1	0.9870	1	0	1	0	0	0	0
+Encephalitozoon_no_finer_call	Encephalitozoon (no finer call)	unresolved	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	TRUE	106	2	104	0	104	0.4230	104	40	62	0	0	0	2
+Nosema_bombycis	Nosema bombycis	taxon	5	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	27	0	27	24	0	0.4270	24	13	10	0	0	1	0
+Nosema_granulosis	Nosema granulosis	taxon	5	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	15	0	15	15	9	0.4090	14	8	5	0	1	0	0
+Vairimorpha_necatrix	Vairimorpha necatrix	taxon	5	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	10	0	10	10	3	0.2830	10	9	1	0	0	0	0
+Vairimorpha_ceranae	Vairimorpha ceranae	taxon	5	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	7	0	7	7	4	0.4120	7	1	4	0	0	2	0
+Vairimorpha_bombi	Vairimorpha bombi	taxon	5	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	6	0	6	6	4	0.4310	6	5	0	0	0	1	0
+Vairimorpha_apis	Vairimorpha apis	taxon	5	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	4	0	4	4	3	0.4400	4	3	0	0	0	1	0
+Vairimorpha_no_finer_call	Vairimorpha (no finer call)	unresolved	5	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	5	0	5	0	5	0.3820	5	3	2	0	0	0	0
+Vittaforma_corneae	Vittaforma corneae	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	21	0	21	21	4	0.2710	17	10	5	0	0	2	0
+Nosematidae_no_finer_call	Nosematidae (no finer call)	unresolved	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	5	0	5	0	3	0.3510	5	3	2	0	0	0	0
+Hepatospora_eriocheir	Hepatospora eriocheir	taxon	3	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	42	0	42	42	3	0.5760	41	3	7	2	1	28	0
+Ecytonucleospora_hepatopenaei	Ecytonucleospora hepatopenaei	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	15	0	15	15	7	0.4880	14	6	8	0	0	0	0
+Enterospora_canceri	Enterospora canceri	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	11	0	11	10	3	0.6920	10	1	9	0	0	0	0
+Enterocytozoonidae_no_finer_call	Enterocytozoonidae (no finer call)	unresolved	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	1	0	1	0	0	0.5000	1	0	0	0	0	0	1
+Nematocida_displodere	Nematocida displodere	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	9	0	9	9	0	0.3660	9	4	4	1	0	0	0
+Nematocida_parisii	Nematocida parisii	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	7	0	7	7	1	0.3700	7	1	6	0	0	0	0
+Nematocida_no_finer_call	Nematocida (no finer call)	unresolved	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	TRUE	11	1	10	0	5	0.3660	11	3	6	1	0	1	0
+Anncaliia_algerae	Anncaliia algerae	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	10	0	10	10	7	0.4000	9	3	0	0	3	3	0
+Tubulinosema_ratisbonensis	Tubulinosema ratisbonensis	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	10	0	10	10	5	0.2515	9	4	5	0	0	0	0
+Tubulinosematidae_no_finer_call	Tubulinosematidae (no finer call)	unresolved	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	4	0	4	0	1	0.3680	4	1	3	0	0	0	0
+Vavraia_culicis	Vavraia culicis	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	8	0	8	8	6	0.4360	8	5	2	0	0	1	0
+Trachipleistophora_hominis	Trachipleistophora hominis	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	6	0	6	6	1	0.3070	6	0	5	0	0	0	1
+Pleistophoridae_no_finer_call	Pleistophoridae (no finer call)	unresolved	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	7	0	7	0	3	0.3790	7	3	3	0	0	0	1
+Astathelohania_contejeani	Astathelohania contejeani	taxon	3	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	19	0	19	19	13	0.4200	17	5	12	0	0	0	0
+Spraguea_lophii	Spraguea lophii	taxon	3	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	14	0	14	14	13	0.4270	14	11	2	0	0	1	0
+Edhazardia_aedis	Edhazardia aedis	taxon	3	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	11	0	11	11	4	0.3430	11	3	7	0	0	1	0
+Hamiltosporidium_magnivora	Hamiltosporidium magnivora	taxon	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	3	0	3	3	3	0.3420	3	2	1	0	0	0	0
+Hamiltosporidium_no_finer_call	Hamiltosporidium (no finer call)	unresolved	4	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	7	0	7	0	2	0.3570	7	3	4	0	0	0	0
+Pseudoloma_neurophilia	Pseudoloma neurophilia	taxon	3	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	9	0	9	9	7	0.4730	9	2	5	0	1	1	0
+Ordospora_colligata	Ordospora colligata	taxon	3	Fungi	Microsporidia	Microsporidia	#4a3aa7	FALSE	6	0	6	6	3	0.4650	6	2	2	0	1	1	0
+Microsporidia_no_finer_call	Microsporidia (no finer call)	unresolved	3	Fungi	Microsporidia	Microsporidia	#4a3aa7	TRUE	103	6	97	0	48	0.4540	85	29	25	1	16	13	1
+Olpidium_bornovanus	Olpidium bornovanus	taxon	2	Fungi	Olpidiomycota	other phyla	#b9b7b0	FALSE	745	0	745	743	96	0.5950	256	76	91	0	41	45	3
+Linnemannia_elongata	Linnemannia elongata	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	22	0	22	22	16	0.3900	21	6	14	0	1	0	0
+Linnemannia_gamsii	Linnemannia gamsii	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	20	0	20	18	13	0.3950	20	7	10	1	2	0	0
+Linnemannia_schmuckeri	Linnemannia schmuckeri	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	3	0	3	3	1	0.3960	3	1	2	0	0	0	0
+Linnemannia_hyalina	Linnemannia hyalina	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	3	0	3	3	1	0.3480	3	1	2	0	0	0	0
+Linnemannia_exigua	Linnemannia exigua	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	1	0	1	1	1	0.3900	1	0	1	0	0	0	0
+Linnemannia_no_finer_call	Linnemannia (no finer call)	unresolved	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	TRUE	10	3	7	0	2	0.3535	10	2	3	0	2	3	0
+Entomortierella_parvispora	Entomortierella parvispora	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	21	0	21	16	8	0.2600	21	5	7	0	8	1	0
+Entomortierella_chlamydospora	Entomortierella chlamydospora	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	12	0	12	10	4	0.3210	12	4	8	0	0	0	0
+Mortierella_alpina	Mortierella alpina	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	10	0	10	10	5	0.3210	9	4	4	0	1	0	0
+Mortierella_polycephala	Mortierella polycephala	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	6	0	6	6	2	0.2385	6	3	1	0	0	0	2
+Mortierella_hygrophila	Mortierella hygrophila	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	2	0	2	2	0	0.4800	2	0	0	0	2	0	0
+Actinomortierella_ambigua	Actinomortierella ambigua	taxon	3	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	17	0	17	16	13	0.3920	17	6	2	0	4	4	1
+Modicella_reniformis	Modicella reniformis	taxon	3	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	15	0	15	15	10	0.3210	15	5	2	0	3	5	0
+Dissophora_globulifera	Dissophora globulifera	taxon	3	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	12	0	12	12	10	0.4850	12	5	5	0	0	2	0
+Podila_minutissima	Podila minutissima	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	10	0	10	10	4	0.3300	9	4	2	0	1	2	0
+Podila_verticillata	Podila verticillata	taxon	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	1	0	1	1	0	0.6250	1	1	0	0	0	0	0
+Podila_no_finer_call	Podila (no finer call)	unresolved	4	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	1	0	1	0	1	0.4130	1	1	0	0	0	0	0
+Lobosporangium_transversale	Lobosporangium transversale	taxon	3	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	12	0	12	12	2	0.4300	9	7	0	1	1	0	0
+Lunasporangiospora_selenospora	Lunasporangiospora selenospora	taxon	3	Fungi	Mortierellomycota	other phyla	#b9b7b0	FALSE	6	0	6	6	4	0.3515	5	1	3	0	0	1	0
+Mortierellaceae_no_finer_call	Mortierellaceae (no finer call)	unresolved	3	Fungi	Mortierellomycota	other phyla	#b9b7b0	TRUE	90	8	82	0	44	0.3765	73	27	34	0	4	8	0
+Catenaria_anguillulae	Catenaria anguillulae	taxon	3	Fungi	Blastocladiomycota	other phyla	#b9b7b0	FALSE	158	0	158	149	44	0.4060	107	16	82	0	3	5	1
+Allomyces_macrogynus	Allomyces macrogynus	taxon	3	Fungi	Blastocladiomycota	other phyla	#b9b7b0	FALSE	64	0	64	14	19	0.2990	62	23	24	0	7	8	0
+Blastocladiales_no_finer_call	Blastocladiales (no finer call)	unresolved	3	Fungi	Blastocladiomycota	other phyla	#b9b7b0	TRUE	9	1	8	0	2	0.2890	9	3	4	0	1	1	0
+Gonapodya_prolifera	Gonapodya prolifera	taxon	2	Fungi	Monoblepharomycota	other phyla	#b9b7b0	TRUE	201	3	198	179	92	0.4360	172	49	58	0	29	35	1
+Basidiobolus_ranarum	Basidiobolus ranarum	taxon	3	Fungi	Basidiobolomycota	other phyla	#b9b7b0	FALSE	52	0	52	48	41	0.5535	48	28	12	0	4	3	1
+Basidiobolus_meristosporus	Basidiobolus meristosporus	taxon	3	Fungi	Basidiobolomycota	other phyla	#b9b7b0	FALSE	17	0	17	13	15	0.3720	15	2	8	0	3	2	0
+Basidiobolus_no_finer_call	Basidiobolus (no finer call)	unresolved	3	Fungi	Basidiobolomycota	other phyla	#b9b7b0	TRUE	22	2	20	0	13	0.3930	20	8	8	0	4	0	0
+Conidiobolus_coronatus	Conidiobolus coronatus	taxon	3	Fungi	Entomophthoromycota	other phyla	#b9b7b0	FALSE	49	0	49	48	31	0.6170	44	10	20	6	7	1	0
+Entomophthora_muscae	Entomophthora muscae	taxon	3	Fungi	Entomophthoromycota	other phyla	#b9b7b0	FALSE	30	0	30	10	18	0.3710	28	6	19	0	1	1	1
+Capillidium_heterosporum	Capillidium heterosporum	taxon	3	Fungi	Entomophthoromycota	other phyla	#b9b7b0	FALSE	5	0	5	5	4	0.7340	1	0	0	0	1	0	0
+Entomophthorales_no_finer_call	Entomophthorales (no finer call)	unresolved	3	Fungi	Entomophthoromycota	other phyla	#b9b7b0	TRUE	7	1	6	0	6	0.3960	4	0	3	0	1	0	0
+Rozella_allomycis	Rozella allomycis	taxon	3	Fungi	Rozellomycota	other phyla	#b9b7b0	TRUE	81	3	78	73	26	0.5060	54	15	33	0	2	3	1
+Paramicrosporidium_saccamoebae	Paramicrosporidium saccamoebae	taxon	3	Fungi	Rozellomycota	other phyla	#b9b7b0	FALSE	3	0	3	2	1	0.4950	3	1	1	0	0	1	0
+Anaeromyces_robustus	Anaeromyces robustus	taxon	3	Fungi	Neocallimastigomycota	other phyla	#b9b7b0	FALSE	34	0	34	28	13	0.4215	34	15	11	0	3	5	0
+Piromyces_finnis	Piromyces finnis	taxon	3	Fungi	Neocallimastigomycota	other phyla	#b9b7b0	FALSE	23	0	23	14	18	0.2970	20	2	17	0	1	0	0
+Caecomyces_sp.	Caecomyces sp.	taxon	3	Fungi	Neocallimastigomycota	other phyla	#b9b7b0	FALSE	1	0	1	1	0	0.3450	1	0	0	0	0	0	1
+Neocallimastigaceae_no_finer_call	Neocallimastigaceae (no finer call)	unresolved	3	Fungi	Neocallimastigomycota	other phyla	#b9b7b0	TRUE	19	2	17	0	8	0.4050	16	9	4	0	2	1	0
+Syncephalis_pseudoplumigaleata	Syncephalis pseudoplumigaleata	taxon	4	Fungi	Zoopagomycota	other phyla	#b9b7b0	FALSE	9	0	9	8	4	0.3430	8	2	1	0	3	2	0
+Piptocephalis_cylindrospora	Piptocephalis cylindrospora	taxon	4	Fungi	Zoopagomycota	other phyla	#b9b7b0	FALSE	8	0	8	8	3	0.4005	7	3	4	0	0	0	0
+Thamnocephalis_sphaerospora	Thamnocephalis sphaerospora	taxon	3	Fungi	Zoopagomycota	other phyla	#b9b7b0	FALSE	5	0	5	5	3	0.4210	5	1	3	0	0	1	0
+Zoopagales_no_finer_call	Zoopagales (no finer call)	unresolved	3	Fungi	Zoopagomycota	other phyla	#b9b7b0	FALSE	1	0	1	0	0	0.6070	1	0	1	0	0	0	0
+Fungi_no_finer_call	Fungi (no finer call)	unresolved	2	Fungi	no phylum call	no phylum call	#dedcd5	TRUE	3593	435	3158	0	1055	0.4220	817	306	341	10	71	68	21
