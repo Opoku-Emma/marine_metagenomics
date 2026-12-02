@@ -15,7 +15,7 @@ The diagram reads from the bottom up: from the assemblies to one annotated prote
 stage behind each step.
 
 <p align="center">
-  <img src="results/pipeline_overview/pipeline_overview.svg" alt="Pipeline overview: assemblies, EukRep, eukaryotic contigs, gene prediction, taxonomic assignment, groups and fungal flag, protein annotation, annotated protein set" width="340">
+  <img src="docs/pipeline_overview.svg" alt="Pipeline overview: assemblies, EukRep, eukaryotic contigs, gene prediction, taxonomic assignment, groups and fungal flag, protein annotation, annotated protein set" width="340">
 </p>
 
 | Stage | What it does | Tools |
@@ -196,7 +196,8 @@ Stage 06 can redraw its trees without redoing the review:
 
 ## Step 8. Make the figures
 
-Each figure script writes SVG and PDF files, plus the tables behind them, into `results/<name>/`.
+Each figure script writes SVG and PDF files, plus the tables behind them, into `results/<name>/`; the pipeline
+diagram goes to `docs/`.
 
 ```bash
 sbatch figures/pipeline_overview.sh      # the pipeline diagram
@@ -270,7 +271,7 @@ mfg/        my Python code, called as python -m mfg.<area>.<module>
 config/     every parameter, threshold, database path and the default thread count
 data/       manifests and run metadata (see data/README.md)
 envs/       the pixi manifests and lock files of the tool environments
-docs/       pipeline_at_a_glance.sh: each stage's tool call on one sample
-results/    figures (SVG + PDF) and summary tables from my run
+docs/       the pipeline diagram, and pipeline_at_a_glance.sh: each stage's tool call on one sample
+results/    figures (SVG + PDF) and summary tables, written by the runs; in my folder, not on GitHub
 ```
 

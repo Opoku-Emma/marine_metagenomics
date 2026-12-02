@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 OUTPUT = ROOT / "output"
 RESULTS = ROOT / "results"
+# The pipeline diagram lives here, tracked, since results/ is not (D77).
+DOCS = ROOT / "docs"
 # Every assembly directory, one per line; never edited by the pipeline.
 ALL_ASSEMBLIES = DATA / "contigs.txt"
 # The pipeline's manifest: a fixed list of 50 small or medium runs of the included sample types (D73, D75).

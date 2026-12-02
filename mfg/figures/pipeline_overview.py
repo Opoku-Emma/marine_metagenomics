@@ -1,4 +1,4 @@
-"""Conceptual pipeline overview for talks and papers (Transformer-figure style), into results/pipeline_overview/.
+"""Conceptual pipeline overview for talks and papers (Transformer-figure style), into docs/ (D77).
 Blocks are placed in figure inches on a fixed canvas; text carries the meaning, colour only groups.
 
 Usage: python -m mfg.figures.pipeline_overview (figures/pipeline_overview.sh)
@@ -8,11 +8,11 @@ import argparse
 
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
-from mfg.common.paths import RESULTS
+from mfg.common.paths import DOCS
 from mfg.common.plotting import BACKGROUND, INK_MUTED, INK_SECONDARY, plt, save
 
 ## === START: Output and style === ##
-OUT_DIR = RESULTS / "pipeline_overview"
+OUT_DIR = DOCS
 INK = "#1f1f1d"
 EDGE = "#3b3a37"
 SURFACE = BACKGROUND

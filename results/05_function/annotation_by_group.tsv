@@ -1,8 +1,0 @@
-group	proteins	pct_eggnog	pct_ko	pct_cog	pct_ec	pct_dbcan	pct_merops	pct_merops_inhibitor
-Eukaryotes	58901	86.73	46.01	75.65	20.0	1.72	2.93	0.05
-Bacteria	34630	94.26	48.38	84.26	27.2	3.22	2.69	0.04
-Archaea	2794	91.37	60.81	78.95	28.67	1.04	3.04	0.07
-Viruses	28667	79.69	8.3	49.84	5.06	0.68	1.42	0.0
-Cellular organisms only	10301	96.22	53.08	87.9	36.93	2.65	4.65	0.05
-Unclassified	29286	64.31	20.97	49.12	9.84	1.05	1.22	0.01
-Fungal-flagged (within Eukaryotes)	1221	55.36	19.74	39.15	9.42	0.74	0.41	0.0
