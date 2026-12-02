@@ -146,8 +146,7 @@ ls assemblies/SRR6344684/                      # SRR6344684_contigs.fasta.gz, pl
 ## Step 5. A quick test run
 
 Start with three small assemblies. They are the ones I used to check the code, and the second one is a useful edge
-case: it has no contig of 5 kb or longer, so there is nothing to classify. The pipeline records that in a
-`status.tsv` file and moves on; it is not an error. The three are listed in `data/test_runs.txt`. Submit the
+case: it has no contig of 5 kb or longer, so there is nothing to classify. The pipeline records that in a`status.tsv` file and moves on; it is not an error. The three are listed in `data/test_runs.txt`. Submit the
 test from this folder:
 
 ```bash
