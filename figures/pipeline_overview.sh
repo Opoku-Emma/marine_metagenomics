@@ -9,7 +9,7 @@
 #SBATCH --output=logs/slurm/%x_%j.out
 #SBATCH --error=logs/slurm/%x_%j.err
 
-# The conceptual pipeline diagram for talks and the paper. Usage: sbatch figures/pipeline_overview.sh
+# The conceptual pipeline diagram the README shows. Usage: sbatch figures/pipeline_overview.sh
 set -euo pipefail
 source pipeline/lib/stage.sh
 

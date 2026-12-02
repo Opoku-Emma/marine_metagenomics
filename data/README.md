@@ -6,7 +6,8 @@ Pipeline manifests and per-run metadata. Paths are defined in `mfg/common/paths.
 |---|---|---|
 | `contigs.txt` | Every assembly's run ID, one per line; each resolves to `<ASSEMBLY_ROOT>/<run>/<run>_contigs.fasta.gz` (`config/pipeline.sh`) | setup |
 | `contigs_included.txt` | The pipeline's manifest, used by every run: a fixed list of 50 small and medium assemblies (lower two thirds by `assembly_bp`) of `contigs.txt` whose sample type has `include` = yes (D61, D73, D75) | drawn once with seed 0 by the since-removed `mfg.metadata.manifest`; never rewritten (D75) |
-| `test_contigs.txt` | 100 runs for a test run (`MANIFEST=data/test_contigs.txt`); the README's quick test uses its first three | drawn once by the since-removed `mfg.metadata.manifest --sample` |
+| `test_runs.txt` | The README's quick test (`MANIFEST=data/test_runs.txt`): SRR6344684, SRR6344727 (no contig of 5 kb or longer, so unclassifiable, D8) and SRR12479647 | the first three lines of `test_contigs.txt`, the runs the code was checked on |
+| `test_contigs.txt` | 100 runs for a larger test run (`MANIFEST=data/test_contigs.txt`); its first three are `test_runs.txt` | drawn once by the since-removed `mfg.metadata.manifest --sample` |
 | `sample_metadata.csv` | ENA coordinates, dates and sequencing metadata, one row per pipeline run (5,514) | ENA Portal API, fetched once |
 | `cleaned_metadata.RDS` | Curated per-run metadata from R (environment, material, location, continent, notes), 5,609 runs | R, [gzahn/Marine_Fungi_SRA](https://github.com/gzahn/Marine_Fungi_SRA/blob/main/metadata/cleaned_metadata.RDS) (downloaded 2026-10-20) |
 | `joined_metadata.csv` | `cleaned_metadata.RDS` inner-joined to `sample_metadata.csv` on `run_accession` + `sample_accession`, 5,514 runs; shared columns suffixed `_cleaned` / `_ena`; the curated `latitude`/`longitude` are dropped, since they equal ENA's `lat`/`lon` (D72); `region` and `basin` from `results/site_map/run_basins.csv` (D50; empty without ENA coordinates); `contig_count`, `assembly_bp`, `mapped_reads`, `spades_read_pairs`, `mapped_fraction_raw` and `mapped_fraction_trimmed` from `results/assembly_stats/assembly_stats.tsv` (D59); `sample_type` from `filled_metadata.csv` and `analysis_include` from `sample_type_inclusion.csv` (D60) | `mfg.metadata.join`, since removed (D76) |
@@ -19,7 +20,6 @@ Pipeline manifests and per-run metadata. Paths are defined in `mfg/common/paths.
 
 95 runs in `cleaned_metadata.RDS` have no match in `sample_metadata.csv` and are not in
 `contigs.txt`. They were never
-in the pipeline's input set, so they have no assemblies or proteins, and they are left out of every
-analysis. They come from 36 BioProjects. Many share a BioSample with other runs, and many are flagged `check` or `oil`
+in the pipeline's input set. They come from 36 BioProjects. Many share a BioSample with other runs, and many are flagged `check` or `oil`
 in `notes`. The reason each one was left out of the input set is not recorded here.
 

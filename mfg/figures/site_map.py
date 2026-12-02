@@ -118,7 +118,7 @@ def make_static_map(sites: pd.DataFrame, located: pd.DataFrame):
         ax.text(lon, lat, f"{runs:,} runs · {n_sites:,} sites", transform=style.DATA_CRS,
                 ha="center", va="top", fontsize=8, color=style.INK_SECONDARY, zorder=4, path_effects=halo)
 
-    # No title: the caption carries it (user request, 2026-10-23).
+    # No title (user request, 2026-10-23).
     draw_latitude_strip(fig.add_subplot(grid[1]), ax, located)
 
     handles, labels = style.group_handles(GROUP_COLORS, located[COLOR_BY].value_counts().to_dict())

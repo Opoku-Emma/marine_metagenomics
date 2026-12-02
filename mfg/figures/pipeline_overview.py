@@ -1,4 +1,4 @@
-"""Conceptual pipeline overview for talks and papers (Transformer-figure style), into docs/ (D77).
+"""Conceptual pipeline overview shown in the README (Transformer-figure style), into docs/ (D77).
 Blocks are placed in figure inches on a fixed canvas; text carries the meaning, colour only groups.
 
 Usage: python -m mfg.figures.pipeline_overview (figures/pipeline_overview.sh)

@@ -1,2 +1,2 @@
-"""Figures and numbers for the paper and talks (figures/*.sh): site and classification maps, summary figures, the
-pipeline overview and the manuscript numbers."""
+"""Figures of the runs and their metadata (figures/*.sh): site and classification maps, summary figures and the
+pipeline overview."""

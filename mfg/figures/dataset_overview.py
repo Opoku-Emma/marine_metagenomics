@@ -316,7 +316,7 @@ def stat_tiles(fig, runs: pd.DataFrame) -> None:
 
 ## === START: Figures === ##
 def overview_figure(runs: pd.DataFrame, out_dir: Path) -> None:
-    """dataset_overview: headline numbers and eight panels (a-h), as the supplement's caption describes them."""
+    """dataset_overview: headline numbers and eight panels (a-h)."""
     fig = plt.figure(figsize=(13, 14))
     grid = fig.add_gridspec(4, 2, left=0.08, right=0.97, top=0.88, bottom=0.05, hspace=0.5, wspace=0.35)
     axes = [fig.add_subplot(grid[r, c]) for r in range(4) for c in range(2)]

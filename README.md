@@ -147,19 +147,19 @@ ls assemblies/SRR6344684/                      # SRR6344684_contigs.fasta.gz, pl
 
 Start with three small assemblies. They are the ones I used to check the code, and the second one is a useful edge
 case: it has no contig of 5 kb or longer, so there is nothing to classify. The pipeline records that in a
-`status.tsv` file and moves on; it is not an error.
-Submit it from this folder:
+`status.tsv` file and moves on; it is not an error. The three are listed in `data/test_runs.txt`. Submit the
+test from this folder:
 
 ```bash
-head -n 3 data/test_contigs.txt > my_test_runs.txt
-cat my_test_runs.txt                           # SRR6344684, SRR6344727, SRR12479647
+cat data/test_runs.txt                         # SRR6344684, SRR6344727, SRR12479647
 
-MANIFEST=my_test_runs.txt sbatch slurm/run_pipeline.sbatch
+MANIFEST=data/test_runs.txt sbatch slurm/run_pipeline.sbatch
 squeue -u $USER                                # is the job queued (PD) or running (R)?
 ```
 
 `MANIFEST` is the list of runs to process; the job sees it because `sbatch` passes your settings on to the job.
- When the job finishes you should have `output/01_inventory/`, `output/02_eukrep/`, with one folder per run inside.
+On `gz` this test took 1 h 45 min, about 50 min for each run with eukaryotic contigs, most of it loading UniProtKB.
+When the job finishes you should have `output/01_inventory/`, `output/02_eukrep/`, with one folder per run inside.
 
 ## Step 6. Main run
 
@@ -188,7 +188,7 @@ STAGES="03" sbatch slurm/run_pipeline.sbatch                                # on
 STAGES="03 04" sbatch slurm/run_pipeline.sbatch                             # protein prediction and taxonomy
 STAGES="04b 04c 04d" sbatch slurm/run_pipeline.sbatch                       # the database comparisons
 STAGES="06" sbatch slurm/run_pipeline.sbatch                                # the fungal evidence review and trees
-STAGES="04 05" MANIFEST=my_test_runs.txt sbatch slurm/run_pipeline.sbatch   # combine with any manifest
+STAGES="04 05" MANIFEST=data/test_runs.txt sbatch slurm/run_pipeline.sbatch # combine with any manifest
 ```
 
 Stage 06 can redraw its trees without redoing the review:
@@ -208,7 +208,6 @@ sbatch figures/metadata_summary.sh       # sample types, depth, temperature and 
 # These need stage 06 first:
 sbatch figures/summary_figures.sh        # where the fungal calls are, and the phyla and identities behind them
 sbatch figures/ggtree_trees.sh           # the circular taxonomy trees, redrawn in R with ggtree
-sbatch figures/manuscript_numbers.sh     # every number quoted in the manuscript, in results/manuscript_numbers.tsv
 ```
 
 ## Outputs
@@ -233,7 +232,8 @@ to process (no contig of 5 kb or longer, or no contig EukRep calls eukaryotic) g
 |---|---|
 | `data/contigs.txt` | every assembly (5,513 runs) |
 | `data/contigs_included.txt` | the main run: a fixed list of 50 runs of the included sample types (step 6) |
-| `data/test_contigs.txt` | 100 runs for testing; the first three make the quick test in step 5 |
+| `data/test_runs.txt` | the three runs of the quick test in step 5 |
+| `data/test_contigs.txt` | 100 runs for a larger test; its first three are `data/test_runs.txt` |
 | `data/sample_type_inclusion.csv` | which sample types the analysis includes; edit `include` to change it |
 
 ## Layout
